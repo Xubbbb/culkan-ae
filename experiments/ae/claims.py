@@ -255,7 +255,7 @@ def gaming_claims(results: Results):
     for name, end, p99, p99_on_a800 in (("lowest", min, 13.43, 15.05), ("highest", max, 15.83, 15.10)):
         results.claim(f"RTX 4090: {name}, ms", p99, 2, lambda: end(of("demanding", model, "q9", "frame_ms_p99") for model in small), 0.8)
         results.claim(f"A800: {name}, ms", p99_on_a800, 2, lambda: end(on_a800(model, "q12", "latency_ms_p99") for model in large))
-    results.says("Every measured RTX 4090 frame stays within the GPU budget, and A800 drops no frames with partitioning.")
+    results.says("Every RTX 4090 frame at these loads stays within the GPU budget, and A800 drops no frames with partitioning.")
     results.claim("RTX 4090: fewest frames in time, %", 100, 2, lambda: min(of("demanding", model, "q9", "frames_in_time_pct_min") for model in small), 1)
     results.claim("A800: fewest frames rendered, %", 100, 2, lambda: min(on_a800(model, "q12", "frames_rendered_pct_min") for model in large), 1)
     results.says("Culkan-full retains 42-63% of baseline prefill throughput across these four configurations.")

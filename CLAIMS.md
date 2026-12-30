@@ -155,7 +155,7 @@ Each sentence of section 7 with measured numbers, and how each of them follows f
 | A800: lowest, ms | 15.05 | 15.046 | 1.5 |
 | RTX 4090: highest, ms | 15.83 | 15.834 | 0.8 |
 | A800: highest, ms | 15.10 | 15.099 | 1.5 |
-| **Every measured RTX 4090 frame stays within the GPU budget, and A800 drops no frames with partitioning.** <br> [`gaming-rtx4090/derived/each_setup.csv`](results/gaming-rtx4090/derived/each_setup.csv), [`gaming-a800/derived/each_setup.csv`](results/gaming-a800/derived/each_setup.csv) | | | |
+| **Every RTX 4090 frame at these loads stays within the GPU budget, and A800 drops no frames with partitioning.** <br> [`gaming-rtx4090/derived/each_setup.csv`](results/gaming-rtx4090/derived/each_setup.csv), [`gaming-a800/derived/each_setup.csv`](results/gaming-a800/derived/each_setup.csv) | | | |
 | RTX 4090: fewest frames in time, % | 100.00 | 100.000 | 1 |
 | A800: fewest frames rendered, % | 100.00 | 100.000 | 1 |
 | **Culkan-full retains 42-63% of baseline prefill throughput across these four configurations.** <br> [`gaming-rtx4090/derived/each_setup.csv`](results/gaming-rtx4090/derived/each_setup.csv), [`gaming-a800/derived/each_setup.csv`](results/gaming-a800/derived/each_setup.csv) | | | |
