@@ -1,0 +1,1412 @@
+### PickCube-v1/time-sharing/1 (time-sharing, process 2898558)
+[2026-12-29 10:22:47.162] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/time-sharing/1: 13904.6 steps/s, 73.61 ms for all robots. The GPU is busy 95% of the time, with 125 W
+  Culkan: off,0,off,,
+  Measured from 1798568574.714 to 1798568596.808
+
+### PickCube-v1/redirect-only/1 (redirect-only, process 2912051)
+[2026-12-29 10:23:21.041] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/redirect-only/1: 21722.7 steps/s, 47.15 ms for all robots. The GPU is busy 96% of the time, with 151 W
+  Culkan: active,8,off,,
+  Measured from 1798568607.761 to 1798568621.903
+
+### PickCube-v1/q2/1 (q2, process 2925083)
+[2026-12-29 10:23:46.253] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q2/1: 20402.6 steps/s, 49.89 ms for all robots. The GPU is busy 94% of the time, with 146 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798568633.165 to 1798568648.222
+  [1798568623.961] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798568623.961] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568631.205] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798568649.607] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568649.607] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q4/1 (q4, process 2938310)
+[2026-12-29 10:24:12.668] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q4/1: 22304.4 steps/s, 45.17 ms for all robots. The GPU is busy 95% of the time, with 153 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798568659.181 to 1798568672.954
+  [1798568650.403] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798568650.404] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568657.332] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798568674.339] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568674.339] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q9/1 (q9, process 2951432)
+[2026-12-29 10:24:37.427] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q9/1: 22288.8 steps/s, 45.90 ms for all robots. The GPU is busy 96% of the time, with 153 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798568684.616 to 1798568698.398
+  [1798568675.074] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798568675.074] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568682.730] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798568699.768] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568699.768] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q20/1 (q20, process 2964691)
+[2026-12-29 10:25:02.811] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q20/1: 19925.3 steps/s, 51.26 ms for all robots. The GPU is busy 96% of the time, with 144 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798568709.959 to 1798568725.376
+  [1798568700.507] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798568700.507] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568707.864] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798568726.730] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568726.730] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q31/1 (q31, process 2977999)
+[2026-12-29 10:25:29.759] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q31/1: 16823.2 steps/s, 60.69 ms for all robots. The GPU is busy 97% of the time, with 135 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798568736.986 to 1798568755.247
+  [1798568727.472] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798568727.472] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568734.587] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798568756.659] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568756.660] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/time-sharing/1 (time-sharing, process 2991237)
+[2026-12-29 10:25:59.642] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/time-sharing/1: 14027.0 steps/s, 73.05 ms for all robots. The GPU is busy 96% of the time, with 126 W
+  Culkan: off,0,off,,
+  Measured from 1798568772.018 to 1798568793.918
+
+### PushCube-v1/redirect-only/1 (redirect-only, process 3004758)
+[2026-12-29 10:26:38.181] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/redirect-only/1: 22047.9 steps/s, 46.40 ms for all robots. The GPU is busy 98% of the time, with 151 W
+  Culkan: active,8,off,,
+  Measured from 1798568810.109 to 1798568824.043
+
+### PushCube-v1/q2/1 (q2, process 3018194)
+[2026-12-29 10:27:08.391] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q2/1: 20659.7 steps/s, 49.25 ms for all robots. The GPU is busy 96% of the time, with 147 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798568840.487 to 1798568855.357
+  [1798568826.069] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798568826.070] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568838.542] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798568856.836] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568856.836] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q4/1 (q4, process 3031399)
+[2026-12-29 10:27:39.890] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q4/1: 22678.3 steps/s, 44.52 ms for all robots. The GPU is busy 96% of the time, with 153 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798568871.780 to 1798568885.326
+  [1798568857.561] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798568857.561] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568869.959] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798568886.767] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568886.767] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q9/1 (q9, process 3044797)
+[2026-12-29 10:28:09.773] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q9/1: 22635.1 steps/s, 45.13 ms for all robots. The GPU is busy 97% of the time, with 154 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798568902.061 to 1798568915.633
+  [1798568887.495] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798568887.496] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568900.207] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798568917.071] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568917.071] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q20/1 (q20, process 3058112)
+[2026-12-29 10:28:40.076] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q20/1: 20156.0 steps/s, 50.65 ms for all robots. The GPU is busy 98% of the time, with 144 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798568932.252 to 1798568947.493
+  [1798568917.805] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798568917.806] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568930.316] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798568948.954] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568948.954] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q31/1 (q31, process 3071634)
+[2026-12-29 10:29:12.018] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q31/1: 16972.6 steps/s, 60.18 ms for all robots. The GPU is busy 98% of the time, with 136 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798568965.084 to 1798568983.184
+  [1798568949.689] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798568949.689] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568962.805] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798568984.558] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568984.559] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/time-sharing/1 (time-sharing, process 3085382)
+[2026-12-29 10:29:47.435] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/time-sharing/1: 2202.8 steps/s, 58.25 ms for all robots. The GPU is busy 94% of the time, with 168 W
+  Culkan: off,0,off,,
+  Measured from 1798568991.534 to 1798569008.967
+
+### StackCube-v1/redirect-only/1 (redirect-only, process 3087867)
+[2026-12-29 10:30:12.819] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/redirect-only/1: 3114.3 steps/s, 41.30 ms for all robots. The GPU is busy 93% of the time, with 205 W
+  Culkan: active,8,off,,
+  Measured from 1798569016.094 to 1798569028.425
+
+### StackCube-v1/q2/1 (q2, process 3090129)
+[2026-12-29 10:30:32.244] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q2/1: 3080.8 steps/s, 41.76 ms for all robots. The GPU is busy 93% of the time, with 204 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798569035.590 to 1798569048.054
+  [1798569030.140] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569030.141] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569034.045] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798569049.297] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569049.297] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q4/1 (q4, process 3092481)
+[2026-12-29 10:30:52.148] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q4/1: 3171.0 steps/s, 40.50 ms for all robots. The GPU is busy 92% of the time, with 209 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798569055.463 to 1798569067.573
+  [1798569050.032] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569050.032] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569053.970] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798569068.770] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569068.770] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q9/1 (q9, process 3094767)
+[2026-12-29 10:31:11.690] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q9/1: 3256.7 steps/s, 39.32 ms for all robots. The GPU is busy 93% of the time, with 214 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798569074.942 to 1798569086.733
+  [1798569069.502] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569069.502] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569073.626] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798569087.932] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569087.932] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q20/1 (q20, process 3097119)
+[2026-12-29 10:31:30.807] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q20/1: 3258.1 steps/s, 38.40 ms for all robots. The GPU is busy 94% of the time, with 219 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798569094.117 to 1798569105.903
+  [1798569088.664] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569088.664] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569093.055] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798569107.132] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569107.132] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q31/1 (q31, process 3099558)
+[2026-12-29 10:31:50.048] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q31/1: 2686.4 steps/s, 47.49 ms for all robots. The GPU is busy 96% of the time, with 200 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798569113.620 to 1798569127.914
+  [1798569107.872] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569107.872] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569112.120] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798569129.138] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569129.139] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/time-sharing/1 (time-sharing, process 3102178)
+[2026-12-29 10:32:11.968] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/time-sharing/1: 2051.5 steps/s, 62.40 ms for all robots. The GPU is busy 94% of the time, with 169 W
+  Culkan: off,0,off,,
+  Measured from 1798569138.010 to 1798569156.728
+
+### PickSingleYCB-v1/redirect-only/1 (redirect-only, process 3105001)
+[2026-12-29 10:32:40.637] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/redirect-only/1: 2852.9 steps/s, 44.72 ms for all robots. The GPU is busy 94% of the time, with 204 W
+  Culkan: active,8,off,,
+  Measured from 1798569165.881 to 1798569179.341
+
+### PickSingleYCB-v1/q2/1 (q2, process 3107729)
+[2026-12-29 10:33:03.260] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q2/1: 2802.6 steps/s, 45.46 ms for all robots. The GPU is busy 94% of the time, with 203 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798569188.619 to 1798569202.320
+  [1798569181.126] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569181.127] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569186.868] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798569203.560] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569203.560] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q4/1 (q4, process 3110429)
+[2026-12-29 10:33:26.517] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q4/1: 2882.2 steps/s, 44.18 ms for all robots. The GPU is busy 93% of the time, with 206 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798569211.826 to 1798569225.149
+  [1798569204.297] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569204.298] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569210.136] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798569226.372] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569226.372] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q9/1 (q9, process 3113125)
+[2026-12-29 10:33:49.259] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q9/1: 2952.8 steps/s, 43.02 ms for all robots. The GPU is busy 93% of the time, with 209 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798569234.508 to 1798569247.513
+  [1798569227.112] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569227.113] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569232.948] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798569248.750] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569248.750] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q20/1 (q20, process 3115794)
+[2026-12-29 10:34:11.639] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q20/1: 3000.9 steps/s, 41.47 ms for all robots. The GPU is busy 94% of the time, with 215 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798569256.921 to 1798569269.717
+  [1798569249.483] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569249.483] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569255.767] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798569270.938] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569270.938] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q31/1 (q31, process 3118509)
+[2026-12-29 10:34:33.821] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q31/1: 2599.8 steps/s, 49.02 ms for all robots. The GPU is busy 95% of the time, with 200 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798569279.300 to 1798569294.070
+  [1798569271.672] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569271.673] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569278.032] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798569295.335] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569295.335] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/time-sharing/2 (time-sharing, process 3121224)
+[2026-12-29 10:34:58.369] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/time-sharing/2: 13907.3 steps/s, 73.66 ms for all robots. The GPU is busy 96% of the time, with 125 W
+  Culkan: off,0,off,,
+  Measured from 1798569306.621 to 1798569328.710
+
+### PickCube-v1/redirect-only/2 (redirect-only, process 3134498)
+[2026-12-29 10:35:33.036] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/redirect-only/2: 21722.9 steps/s, 47.09 ms for all robots. The GPU is busy 96% of the time, with 154 W
+  Culkan: active,8,off,,
+  Measured from 1798569340.259 to 1798569354.401
+
+### PickCube-v1/q2/2 (q2, process 3147607)
+[2026-12-29 10:35:58.720] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q2/2: 20399.3 steps/s, 49.98 ms for all robots. The GPU is busy 94% of the time, with 149 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798569366.050 to 1798569381.110
+  [1798569356.444] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569356.445] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569364.086] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798569382.526] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569382.526] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q4/2 (q4, process 3160752)
+[2026-12-29 10:36:25.567] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q4/2: 22328.9 steps/s, 45.14 ms for all robots. The GPU is busy 95% of the time, with 155 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798569392.950 to 1798569406.708
+  [1798569383.270] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569383.271] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569391.120] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798569408.140] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569408.140] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q9/2 (q9, process 3173801)
+[2026-12-29 10:36:51.228] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q9/2: 22290.0 steps/s, 45.87 ms for all robots. The GPU is busy 96% of the time, with 155 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798569418.507 to 1798569432.289
+  [1798569408.881] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569408.881] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569416.605] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798569433.661] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569433.662] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q20/2 (q20, process 3186871)
+[2026-12-29 10:37:16.691] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q20/2: 19906.4 steps/s, 51.24 ms for all robots. The GPU is busy 97% of the time, with 146 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798569444.430 to 1798569459.863
+  [1798569434.414] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569434.414] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569442.336] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798569461.226] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569461.226] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q31/2 (q31, process 3199996)
+[2026-12-29 10:37:44.287] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q31/2: 16845.4 steps/s, 60.59 ms for all robots. The GPU is busy 97% of the time, with 136 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798569472.355 to 1798569490.591
+  [1798569462.002] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569462.002] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569470.025] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798569492.010] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569492.010] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/time-sharing/2 (time-sharing, process 3213466)
+[2026-12-29 10:38:15.025] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/time-sharing/2: 14035.7 steps/s, 73.02 ms for all robots. The GPU is busy 96% of the time, with 126 W
+  Culkan: off,0,off,,
+  Measured from 1798569507.848 to 1798569529.736
+
+### PushCube-v1/redirect-only/2 (redirect-only, process 3227320)
+[2026-12-29 10:38:53.984] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/redirect-only/2: 22047.5 steps/s, 46.39 ms for all robots. The GPU is busy 97% of the time, with 153 W
+  Culkan: active,8,off,,
+  Measured from 1798569545.386 to 1798569559.320
+
+### PushCube-v1/q2/2 (q2, process 3240804)
+[2026-12-29 10:39:23.715] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q2/2: 20650.3 steps/s, 49.42 ms for all robots. The GPU is busy 96% of the time, with 148 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798569575.856 to 1798569590.732
+  [1798569561.357] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569561.357] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569573.919] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798569592.172] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569592.172] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q4/2 (q4, process 3254511)
+[2026-12-29 10:39:55.240] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q4/2: 22646.9 steps/s, 44.55 ms for all robots. The GPU is busy 96% of the time, with 155 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798569606.768 to 1798569620.332
+  [1798569592.927] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569592.927] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569604.949] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798569621.768] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569621.768] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q9/2 (q9, process 3267664)
+[2026-12-29 10:40:24.827] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q9/2: 22638.7 steps/s, 45.08 ms for all robots. The GPU is busy 97% of the time, with 155 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798569636.515 to 1798569650.085
+  [1798569622.514] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569622.514] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569634.664] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798569651.492] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569651.492] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q20/2 (q20, process 3280829)
+[2026-12-29 10:40:54.567] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q20/2: 20146.5 steps/s, 50.65 ms for all robots. The GPU is busy 97% of the time, with 146 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798569666.306 to 1798569681.554
+  [1798569652.245] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569652.246] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569664.287] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798569683.020] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569683.020] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q31/2 (q31, process 3294053)
+[2026-12-29 10:41:26.061] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q31/2: 16969.8 steps/s, 60.16 ms for all robots. The GPU is busy 98% of the time, with 136 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798569698.100 to 1798569716.203
+  [1798569683.761] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569683.762] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569695.727] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798569717.608] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569717.608] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/time-sharing/2 (time-sharing, process 3307309)
+[2026-12-29 10:42:00.460] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/time-sharing/2: 2202.6 steps/s, 58.20 ms for all robots. The GPU is busy 94% of the time, with 169 W
+  Culkan: off,0,off,,
+  Measured from 1798569724.513 to 1798569741.947
+
+### StackCube-v1/redirect-only/2 (redirect-only, process 3309762)
+[2026-12-29 10:42:25.882] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/redirect-only/2: 3125.3 steps/s, 41.13 ms for all robots. The GPU is busy 93% of the time, with 207 W
+  Culkan: active,8,off,,
+  Measured from 1798569749.159 to 1798569761.446
+
+### StackCube-v1/q2/2 (q2, process 3312044)
+[2026-12-29 10:42:45.304] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q2/2: 3079.2 steps/s, 41.74 ms for all robots. The GPU is busy 94% of the time, with 207 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798569768.630 to 1798569781.101
+  [1798569763.190] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569763.191] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569767.090] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798569782.351] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569782.352] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q4/2 (q4, process 3314298)
+[2026-12-29 10:43:05.238] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q4/2: 3178.1 steps/s, 40.29 ms for all robots. The GPU is busy 92% of the time, with 211 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798569788.511 to 1798569800.594
+  [1798569783.092] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569783.092] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569787.036] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798569801.827] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569801.827] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q9/2 (q9, process 3316605)
+[2026-12-29 10:43:24.714] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q9/2: 3261.6 steps/s, 39.24 ms for all robots. The GPU is busy 92% of the time, with 217 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798569808.002 to 1798569819.775
+  [1798569802.576] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569802.577] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569806.790] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798569821.022] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569821.022] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q20/2 (q20, process 3318901)
+[2026-12-29 10:43:43.918] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q20/2: 3263.8 steps/s, 38.33 ms for all robots. The GPU is busy 94% of the time, with 221 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798569827.241 to 1798569839.007
+  [1798569821.758] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569821.759] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569826.099] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798569840.264] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569840.264] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q31/2 (q31, process 3321185)
+[2026-12-29 10:44:03.158] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q31/2: 2687.8 steps/s, 47.49 ms for all robots. The GPU is busy 96% of the time, with 201 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798569846.725 to 1798569861.012
+  [1798569841.002] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569841.002] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569845.229] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798569862.235] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569862.235] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/time-sharing/2 (time-sharing, process 3323649)
+[2026-12-29 10:44:25.115] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/time-sharing/2: 2055.3 steps/s, 62.26 ms for all robots. The GPU is busy 94% of the time, with 171 W
+  Culkan: off,0,off,,
+  Measured from 1798569871.124 to 1798569889.807
+
+### PickSingleYCB-v1/redirect-only/2 (redirect-only, process 3326558)
+[2026-12-29 10:44:53.710] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/redirect-only/2: 2858.9 steps/s, 44.57 ms for all robots. The GPU is busy 94% of the time, with 206 W
+  Culkan: active,8,off,,
+  Measured from 1798569898.934 to 1798569912.366
+
+### PickSingleYCB-v1/q2/2 (q2, process 3329262)
+[2026-12-29 10:45:16.243] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q2/2: 2806.3 steps/s, 45.36 ms for all robots. The GPU is busy 94% of the time, with 205 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798569921.585 to 1798569935.268
+  [1798569914.096] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569914.096] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569919.835] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798569936.504] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569936.504] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q4/2 (q4, process 3331929)
+[2026-12-29 10:45:39.408] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q4/2: 2874.4 steps/s, 44.18 ms for all robots. The GPU is busy 94% of the time, with 207 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798569944.714 to 1798569958.074
+  [1798569937.239] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569937.240] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569943.019] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798569959.332] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569959.332] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q9/2 (q9, process 3334937)
+[2026-12-29 10:46:02.252] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q9/2: 2954.9 steps/s, 43.09 ms for all robots. The GPU is busy 94% of the time, with 210 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798569967.480 to 1798569980.476
+  [1798569960.067] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569960.067] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569966.317] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798569981.726] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569981.726] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q20/2 (q20, process 3337644)
+[2026-12-29 10:46:24.615] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q20/2: 3001.2 steps/s, 41.32 ms for all robots. The GPU is busy 94% of the time, with 215 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798569989.899 to 1798570002.694
+  [1798569982.463] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798569982.464] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569988.747] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798570003.924] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570003.924] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q31/2 (q31, process 3340355)
+[2026-12-29 10:46:46.830] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q31/2: 2596.7 steps/s, 49.11 ms for all robots. The GPU is busy 95% of the time, with 200 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798570012.258 to 1798570027.046
+  [1798570004.652] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570004.653] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570011.226] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798570028.306] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570028.306] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/time-sharing/3 (time-sharing, process 3343058)
+[2026-12-29 10:47:11.298] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/time-sharing/3: 13896.8 steps/s, 73.64 ms for all robots. The GPU is busy 96% of the time, with 126 W
+  Culkan: off,0,off,,
+  Measured from 1798570038.645 to 1798570060.750
+
+### PickCube-v1/redirect-only/3 (redirect-only, process 3356305)
+[2026-12-29 10:47:44.974] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/redirect-only/3: 21714.6 steps/s, 47.10 ms for all robots. The GPU is busy 96% of the time, with 152 W
+  Culkan: active,8,off,,
+  Measured from 1798570071.511 to 1798570085.658
+
+### PickCube-v1/q2/3 (q2, process 3369337)
+[2026-12-29 10:48:09.944] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q2/3: 20390.7 steps/s, 49.99 ms for all robots. The GPU is busy 94% of the time, with 147 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798570096.675 to 1798570111.740
+  [1798570087.663] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570087.664] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570094.706] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798570113.142] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570113.142] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q4/3 (q4, process 3382433)
+[2026-12-29 10:48:36.152] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q4/3: 22324.4 steps/s, 45.18 ms for all robots. The GPU is busy 95% of the time, with 153 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798570122.566 to 1798570136.327
+  [1798570113.865] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570113.865] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570120.717] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798570137.730] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570137.730] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q9/3 (q9, process 3395497)
+[2026-12-29 10:49:00.777] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q9/3: 22283.4 steps/s, 45.83 ms for all robots. The GPU is busy 96% of the time, with 153 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798570147.245 to 1798570161.031
+  [1798570138.474] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570138.474] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570145.344] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798570162.381] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570162.381] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q20/3 (q20, process 3408521)
+[2026-12-29 10:49:25.460] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q20/3: 19921.7 steps/s, 51.24 ms for all robots. The GPU is busy 97% of the time, with 145 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798570172.192 to 1798570187.613
+  [1798570163.110] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570163.111] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570170.135] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798570188.943] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570188.943] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q31/3 (q31, process 3421621)
+[2026-12-29 10:49:51.975] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q31/3: 16825.2 steps/s, 60.68 ms for all robots. The GPU is busy 97% of the time, with 135 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798570199.025 to 1798570217.283
+  [1798570189.676] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570189.676] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570196.604] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798570218.703] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570218.703] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/time-sharing/3 (time-sharing, process 3434773)
+[2026-12-29 10:50:21.700] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/time-sharing/3: 14029.0 steps/s, 73.09 ms for all robots. The GPU is busy 96% of the time, with 125 W
+  Culkan: off,0,off,,
+  Measured from 1798570233.743 to 1798570255.641
+
+### PushCube-v1/redirect-only/3 (redirect-only, process 3448188)
+[2026-12-29 10:50:59.907] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/redirect-only/3: 22044.0 steps/s, 46.38 ms for all robots. The GPU is busy 97% of the time, with 152 W
+  Culkan: active,8,off,,
+  Measured from 1798570270.948 to 1798570284.883
+
+### PushCube-v1/q2/3 (q2, process 3461349)
+[2026-12-29 10:51:29.230] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q2/3: 20650.8 steps/s, 49.27 ms for all robots. The GPU is busy 95% of the time, with 147 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798570301.153 to 1798570316.029
+  [1798570286.949] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570286.949] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570299.218] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798570317.422] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570317.422] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q4/3 (q4, process 3474532)
+[2026-12-29 10:52:00.394] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q4/3: 22666.3 steps/s, 44.49 ms for all robots. The GPU is busy 96% of the time, with 154 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798570331.684 to 1798570345.237
+  [1798570318.158] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570318.159] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570329.859] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798570346.666] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570346.666] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q9/3 (q9, process 3487691)
+[2026-12-29 10:52:29.713] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q9/3: 22641.3 steps/s, 45.10 ms for all robots. The GPU is busy 97% of the time, with 153 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798570361.231 to 1798570374.799
+  [1798570347.402] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570347.402] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570359.363] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798570376.192] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570376.192] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q20/3 (q20, process 3500965)
+[2026-12-29 10:52:59.237] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q20/3: 20227.4 steps/s, 50.46 ms for all robots. The GPU is busy 98% of the time, with 149 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798570390.952 to 1798570406.139
+  [1798570376.933] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570376.934] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570388.895] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798570407.523] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570407.523] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q31/3 (q31, process 3514132)
+[2026-12-29 10:53:30.534] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q31/3: 17019.7 steps/s, 59.98 ms for all robots. The GPU is busy 98% of the time, with 138 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798570422.493 to 1798570440.542
+  [1798570408.253] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570408.254] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570420.219] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798570441.996] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570441.996] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/time-sharing/3 (time-sharing, process 3527482)
+[2026-12-29 10:54:04.853] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/time-sharing/3: 2206.8 steps/s, 58.01 ms for all robots. The GPU is busy 94% of the time, with 171 W
+  Culkan: off,0,off,,
+  Measured from 1798570448.889 to 1798570466.290
+
+### StackCube-v1/redirect-only/3 (redirect-only, process 3529956)
+[2026-12-29 10:54:30.159] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/redirect-only/3: 3122.6 steps/s, 41.03 ms for all robots. The GPU is busy 93% of the time, with 208 W
+  Culkan: active,8,off,,
+  Measured from 1798570473.414 to 1798570485.712
+
+### StackCube-v1/q2/3 (q2, process 3532246)
+[2026-12-29 10:54:49.616] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q2/3: 3072.6 steps/s, 41.87 ms for all robots. The GPU is busy 93% of the time, with 206 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798570492.930 to 1798570505.428
+  [1798570487.465] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570487.466] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570491.386] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798570506.641] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570506.642] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q4/3 (q4, process 3534522)
+[2026-12-29 10:55:09.487] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q4/3: 3185.5 steps/s, 40.22 ms for all robots. The GPU is busy 93% of the time, with 212 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798570512.785 to 1798570524.840
+  [1798570507.377] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570507.377] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570511.289] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798570526.102] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570526.102] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q9/3 (q9, process 3536830)
+[2026-12-29 10:55:29.034] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q9/3: 3264.5 steps/s, 39.23 ms for all robots. The GPU is busy 94% of the time, with 216 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798570532.309 to 1798570544.072
+  [1798570526.840] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570526.840] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570531.078] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798570545.317] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570545.317] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q20/3 (q20, process 3539103)
+[2026-12-29 10:55:48.188] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q20/3: 3255.2 steps/s, 38.41 ms for all robots. The GPU is busy 94% of the time, with 221 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798570551.480 to 1798570563.276
+  [1798570546.049] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570546.050] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570550.222] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798570564.483] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570564.483] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q31/3 (q31, process 3541370)
+[2026-12-29 10:56:07.360] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q31/3: 2690.1 steps/s, 47.46 ms for all robots. The GPU is busy 96% of the time, with 201 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798570570.896 to 1798570585.171
+  [1798570565.212] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570565.213] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570569.495] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798570586.408] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570586.409] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/time-sharing/3 (time-sharing, process 3543781)
+[2026-12-29 10:56:29.250] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/time-sharing/3: 2056.5 steps/s, 62.17 ms for all robots. The GPU is busy 94% of the time, with 170 W
+  Culkan: off,0,off,,
+  Measured from 1798570595.257 to 1798570613.930
+
+### PickSingleYCB-v1/redirect-only/3 (redirect-only, process 3546577)
+[2026-12-29 10:56:57.841] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/redirect-only/3: 2847.4 steps/s, 44.72 ms for all robots. The GPU is busy 93% of the time, with 205 W
+  Culkan: active,8,off,,
+  Measured from 1798570623.099 to 1798570636.585
+
+### PickSingleYCB-v1/q2/3 (q2, process 3549287)
+[2026-12-29 10:57:20.555] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q2/3: 2804.1 steps/s, 45.38 ms for all robots. The GPU is busy 94% of the time, with 205 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798570645.875 to 1798570659.569
+  [1798570638.375] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570638.375] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570644.133] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798570660.818] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570660.818] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q4/3 (q4, process 3551979)
+[2026-12-29 10:57:43.720] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q4/3: 2884.5 steps/s, 44.03 ms for all robots. The GPU is busy 93% of the time, with 207 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798570668.969 to 1798570682.282
+  [1798570661.550] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570661.550] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570667.275] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798570683.491] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570683.491] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q9/3 (q9, process 3554646)
+[2026-12-29 10:58:06.382] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q9/3: 2953.7 steps/s, 43.06 ms for all robots. The GPU is busy 93% of the time, with 211 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798570691.619 to 1798570704.620
+  [1798570684.225] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570684.225] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570690.203] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798570705.881] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570705.881] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q20/3 (q20, process 3557356)
+[2026-12-29 10:58:28.752] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q20/3: 2989.0 steps/s, 41.60 ms for all robots. The GPU is busy 94% of the time, with 214 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798570714.035 to 1798570726.882
+  [1798570706.612] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570706.613] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570713.037] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798570728.155] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570728.155] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q31/3 (q31, process 3560198)
+[2026-12-29 10:58:51.000] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q31/3: 2597.1 steps/s, 49.09 ms for all robots. The GPU is busy 95% of the time, with 200 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798570736.420 to 1798570751.206
+  [1798570728.897] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570728.898] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570735.290] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798570752.456] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570752.457] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/time-sharing/4 (time-sharing, process 3563084)
+[2026-12-29 10:59:15.419] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/time-sharing/4: 13900.9 steps/s, 73.71 ms for all robots. The GPU is busy 96% of the time, with 125 W
+  Culkan: off,0,off,,
+  Measured from 1798570762.754 to 1798570784.853
+
+### PickCube-v1/redirect-only/4 (redirect-only, process 3576311)
+[2026-12-29 10:59:49.057] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/redirect-only/4: 21716.3 steps/s, 47.08 ms for all robots. The GPU is busy 96% of the time, with 152 W
+  Culkan: active,8,off,,
+  Measured from 1798570795.455 to 1798570809.601
+
+### PickCube-v1/q2/4 (q2, process 3589614)
+[2026-12-29 11:00:13.950] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q2/4: 20376.7 steps/s, 49.99 ms for all robots. The GPU is busy 94% of the time, with 146 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798570820.448 to 1798570835.524
+  [1798570811.633] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570811.633] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570818.468] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798570836.912] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570836.912] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q4/4 (q4, process 3603211)
+[2026-12-29 11:00:39.940] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q4/4: 22325.8 steps/s, 45.23 ms for all robots. The GPU is busy 95% of the time, with 153 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798570846.382 to 1798570860.141
+  [1798570837.643] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570837.643] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570844.534] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798570861.542] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570861.542] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q9/4 (q9, process 3616530)
+[2026-12-29 11:01:04.614] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q9/4: 22295.2 steps/s, 45.79 ms for all robots. The GPU is busy 96% of the time, with 154 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798570871.037 to 1798570884.816
+  [1798570862.271] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570862.272] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570869.150] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798570886.213] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570886.214] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q20/4 (q20, process 3629749)
+[2026-12-29 11:01:29.301] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q20/4: 19923.0 steps/s, 51.26 ms for all robots. The GPU is busy 97% of the time, with 144 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798570895.940 to 1798570911.359
+  [1798570886.949] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570886.949] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570893.951] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798570912.730] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570912.730] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q31/4 (q31, process 3643604)
+[2026-12-29 11:01:55.780] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q31/4: 16825.3 steps/s, 60.70 ms for all robots. The GPU is busy 97% of the time, with 135 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798570922.783 to 1798570941.041
+  [1798570913.455] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798570913.455] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570920.416] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798570942.467] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570942.467] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/time-sharing/4 (time-sharing, process 3657022)
+[2026-12-29 11:02:25.469] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/time-sharing/4: 14033.0 steps/s, 73.09 ms for all robots. The GPU is busy 96% of the time, with 125 W
+  Culkan: off,0,off,,
+  Measured from 1798570957.653 to 1798570979.545
+
+### PushCube-v1/redirect-only/4 (redirect-only, process 3670537)
+[2026-12-29 11:03:03.734] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/redirect-only/4: 22044.8 steps/s, 46.41 ms for all robots. The GPU is busy 97% of the time, with 151 W
+  Culkan: active,8,off,,
+  Measured from 1798570994.750 to 1798571008.686
+
+### PushCube-v1/q2/4 (q2, process 3683675)
+[2026-12-29 11:03:33.046] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q2/4: 20585.7 steps/s, 49.39 ms for all robots. The GPU is busy 95% of the time, with 146 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798571024.729 to 1798571039.652
+  [1798571010.729] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571010.729] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571022.776] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798571041.017] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571041.017] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q4/4 (q4, process 3697160)
+[2026-12-29 11:04:04.078] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q4/4: 22733.0 steps/s, 44.51 ms for all robots. The GPU is busy 96% of the time, with 155 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798571055.568 to 1798571069.082
+  [1798571041.756] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571041.756] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571053.751] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798571070.428] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571070.428] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q9/4 (q9, process 3710301)
+[2026-12-29 11:04:33.471] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q9/4: 22727.0 steps/s, 44.91 ms for all robots. The GPU is busy 97% of the time, with 156 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798571084.813 to 1798571098.330
+  [1798571071.172] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571071.172] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571082.966] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798571099.725] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571099.725] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q20/4 (q20, process 3723427)
+[2026-12-29 11:05:02.744] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q20/4: 20217.2 steps/s, 50.52 ms for all robots. The GPU is busy 97% of the time, with 146 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798571114.331 to 1798571129.526
+  [1798571100.460] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571100.461] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571112.269] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798571130.948] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571130.948] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q31/4 (q31, process 3736595)
+[2026-12-29 11:05:34.003] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q31/4: 17005.9 steps/s, 60.03 ms for all robots. The GPU is busy 98% of the time, with 137 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798571146.000 to 1798571164.064
+  [1798571131.685] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571131.686] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571143.607] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798571165.490] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571165.490] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/time-sharing/4 (time-sharing, process 3749824)
+[2026-12-29 11:06:08.302] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/time-sharing/4: 2211.7 steps/s, 57.94 ms for all robots. The GPU is busy 94% of the time, with 169 W
+  Culkan: off,0,off,,
+  Measured from 1798571172.327 to 1798571189.689
+
+### StackCube-v1/redirect-only/4 (redirect-only, process 3752268)
+[2026-12-29 11:06:33.636] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/redirect-only/4: 3117.6 steps/s, 41.18 ms for all robots. The GPU is busy 92% of the time, with 206 W
+  Culkan: active,8,off,,
+  Measured from 1798571196.901 to 1798571209.218
+
+### StackCube-v1/q2/4 (q2, process 3754576)
+[2026-12-29 11:06:53.126] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q2/4: 3071.9 steps/s, 41.91 ms for all robots. The GPU is busy 93% of the time, with 207 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798571216.472 to 1798571228.973
+  [1798571210.960] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571210.961] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571214.930] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798571230.199] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571230.199] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q4/4 (q4, process 3756901)
+[2026-12-29 11:07:13.082] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q4/4: 3175.6 steps/s, 40.32 ms for all robots. The GPU is busy 93% of the time, with 212 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798571236.397 to 1798571248.489
+  [1798571230.932] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571230.933] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571234.918] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798571249.729] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571249.729] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q9/4 (q9, process 3759269)
+[2026-12-29 11:07:32.679] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q9/4: 3268.0 steps/s, 39.05 ms for all robots. The GPU is busy 93% of the time, with 217 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798571255.974 to 1798571267.725
+  [1798571250.459] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571250.459] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571254.711] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798571268.978] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571268.978] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q20/4 (q20, process 3761814)
+[2026-12-29 11:07:51.909] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q20/4: 3253.0 steps/s, 38.50 ms for all robots. The GPU is busy 94% of the time, with 221 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798571275.188 to 1798571286.992
+  [1798571269.707] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571269.707] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571273.966] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798571288.217] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571288.217] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q31/4 (q31, process 3764068)
+[2026-12-29 11:08:11.107] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q31/4: 2688.5 steps/s, 47.49 ms for all robots. The GPU is busy 96% of the time, with 202 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798571294.641 to 1798571308.924
+  [1798571288.953] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571288.954] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571293.240] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798571310.162] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571310.162] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/time-sharing/4 (time-sharing, process 3766417)
+[2026-12-29 11:08:33.005] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/time-sharing/4: 2057.4 steps/s, 62.21 ms for all robots. The GPU is busy 94% of the time, with 172 W
+  Culkan: off,0,off,,
+  Measured from 1798571319.108 to 1798571337.772
+
+### PickSingleYCB-v1/redirect-only/4 (redirect-only, process 3769251)
+[2026-12-29 11:09:01.665] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/redirect-only/4: 2860.2 steps/s, 44.61 ms for all robots. The GPU is busy 94% of the time, with 207 W
+  Culkan: active,8,off,,
+  Measured from 1798571346.909 to 1798571360.334
+
+### PickSingleYCB-v1/q2/4 (q2, process 3772031)
+[2026-12-29 11:09:24.203] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q2/4: 2803.2 steps/s, 45.46 ms for all robots. The GPU is busy 93% of the time, with 206 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798571369.499 to 1798571383.198
+  [1798571362.064] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571362.065] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571367.755] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798571384.428] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571384.429] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q4/4 (q4, process 3774702)
+[2026-12-29 11:09:47.322] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q4/4: 2885.6 steps/s, 44.14 ms for all robots. The GPU is busy 93% of the time, with 208 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798571392.559 to 1798571405.867
+  [1798571385.160] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571385.161] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571390.863] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798571407.110] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571407.110] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q9/4 (q9, process 3777354)
+[2026-12-29 11:10:10.014] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q9/4: 2950.8 steps/s, 43.07 ms for all robots. The GPU is busy 94% of the time, with 212 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798571415.327 to 1798571428.340
+  [1798571407.847] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571407.848] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571413.828] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798571429.542] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571429.542] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q20/4 (q20, process 3780067)
+[2026-12-29 11:10:32.397] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q20/4: 2996.5 steps/s, 41.46 ms for all robots. The GPU is busy 94% of the time, with 216 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798571437.608 to 1798571450.422
+  [1798571430.270] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571430.271] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571436.456] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798571451.659] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571451.659] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q31/4 (q31, process 3782721)
+[2026-12-29 11:10:54.558] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q31/4: 2603.4 steps/s, 48.97 ms for all robots. The GPU is busy 95% of the time, with 201 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798571459.961 to 1798571474.711
+  [1798571452.389] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571452.389] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571459.131] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798571475.976] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571475.976] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/time-sharing/5 (time-sharing, process 3785414)
+[2026-12-29 11:11:18.992] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/time-sharing/5: 13895.9 steps/s, 73.90 ms for all robots. The GPU is busy 96% of the time, with 126 W
+  Culkan: off,0,off,,
+  Measured from 1798571486.325 to 1798571508.432
+
+### PickCube-v1/redirect-only/5 (redirect-only, process 3798667)
+[2026-12-29 11:11:52.669] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/redirect-only/5: 21743.2 steps/s, 47.07 ms for all robots. The GPU is busy 96% of the time, with 152 W
+  Culkan: active,8,off,,
+  Measured from 1798571518.978 to 1798571533.106
+
+### PickCube-v1/q2/5 (q2, process 3811700)
+[2026-12-29 11:12:17.343] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q2/5: 20413.9 steps/s, 49.76 ms for all robots. The GPU is busy 95% of the time, with 147 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798571543.855 to 1798571558.904
+  [1798571535.046] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571535.046] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571541.873] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798571560.320] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571560.320] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q4/5 (q4, process 3824771)
+[2026-12-29 11:12:43.328] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q4/5: 22348.5 steps/s, 45.11 ms for all robots. The GPU is busy 95% of the time, with 152 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798571569.744 to 1798571583.490
+  [1798571561.063] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571561.063] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571567.894] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798571584.911] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571584.911] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q9/5 (q9, process 3837751)
+[2026-12-29 11:13:07.933] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q9/5: 22271.6 steps/s, 45.94 ms for all robots. The GPU is busy 96% of the time, with 153 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798571594.380 to 1798571608.173
+  [1798571585.649] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571585.650] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571592.478] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798571609.541] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571609.541] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q20/5 (q20, process 3850816)
+[2026-12-29 11:13:32.504] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q20/5: 19906.8 steps/s, 51.24 ms for all robots. The GPU is busy 96% of the time, with 144 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798571619.142 to 1798571634.574
+  [1798571610.270] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571610.270] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571617.081] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798571635.900] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571635.900] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q31/5 (q31, process 3863857)
+[2026-12-29 11:13:58.912] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q31/5: 16828.0 steps/s, 60.65 ms for all robots. The GPU is busy 97% of the time, with 136 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798571646.006 to 1798571664.261
+  [1798571636.635] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571636.635] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571643.586] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798571665.665] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571665.665] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/time-sharing/5 (time-sharing, process 3877094)
+[2026-12-29 11:14:28.697] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/time-sharing/5: 14031.0 steps/s, 73.02 ms for all robots. The GPU is busy 96% of the time, with 126 W
+  Culkan: off,0,off,,
+  Measured from 1798571680.741 to 1798571702.636
+
+### PushCube-v1/redirect-only/5 (redirect-only, process 3890534)
+[2026-12-29 11:15:06.941] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/redirect-only/5: 22045.5 steps/s, 46.35 ms for all robots. The GPU is busy 97% of the time, with 151 W
+  Culkan: active,8,off,,
+  Measured from 1798571718.066 to 1798571732.001
+
+### PushCube-v1/q2/5 (q2, process 3903699)
+[2026-12-29 11:15:36.306] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q2/5: 20614.9 steps/s, 49.15 ms for all robots. The GPU is busy 95% of the time, with 146 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798571747.846 to 1798571762.747
+  [1798571734.043] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571734.044] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571745.901] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798571764.153] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571764.153] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q4/5 (q4, process 3916857)
+[2026-12-29 11:16:07.197] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q4/5: 22780.1 steps/s, 44.20 ms for all robots. The GPU is busy 96% of the time, with 155 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798571778.832 to 1798571792.318
+  [1798571764.886] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571764.886] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571777.016] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798571793.706] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571793.706] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q9/5 (q9, process 3930005)
+[2026-12-29 11:16:36.689] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q9/5: 22741.6 steps/s, 44.83 ms for all robots. The GPU is busy 98% of the time, with 156 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798571808.406 to 1798571821.914
+  [1798571794.438] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571794.439] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571806.562] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798571823.283] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571823.284] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q20/5 (q20, process 3943223)
+[2026-12-29 11:17:06.303] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q20/5: 20216.8 steps/s, 50.50 ms for all robots. The GPU is busy 98% of the time, with 146 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798571838.038 to 1798571853.233
+  [1798571824.019] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571824.020] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571836.034] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798571854.633] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571854.633] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q31/5 (q31, process 3956826)
+[2026-12-29 11:17:37.664] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q31/5: 17008.4 steps/s, 60.05 ms for all robots. The GPU is busy 98% of the time, with 137 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798571869.705 to 1798571887.767
+  [1798571855.371] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571855.372] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571867.299] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798571889.194] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571889.195] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/time-sharing/5 (time-sharing, process 3970112)
+[2026-12-29 11:18:12.025] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/time-sharing/5: 2207.4 steps/s, 58.06 ms for all robots. The GPU is busy 94% of the time, with 170 W
+  Culkan: off,0,off,,
+  Measured from 1798571896.107 to 1798571913.503
+
+### StackCube-v1/redirect-only/5 (redirect-only, process 3972570)
+[2026-12-29 11:18:37.338] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/redirect-only/5: 3124.3 steps/s, 40.98 ms for all robots. The GPU is busy 93% of the time, with 207 W
+  Culkan: active,8,off,,
+  Measured from 1798571920.615 to 1798571932.906
+
+### StackCube-v1/q2/5 (q2, process 3974923)
+[2026-12-29 11:18:56.852] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q2/5: 3080.9 steps/s, 41.71 ms for all robots. The GPU is busy 93% of the time, with 205 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798571940.269 to 1798571952.733
+  [1798571934.668] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571934.668] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571938.733] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798571953.986] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571953.986] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q4/5 (q4, process 3977246)
+[2026-12-29 11:19:16.837] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q4/5: 3169.0 steps/s, 40.45 ms for all robots. The GPU is busy 92% of the time, with 209 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798571960.159 to 1798571972.276
+  [1798571954.713] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571954.714] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571958.663] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798571973.488] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571973.488] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q9/5 (q9, process 3979515)
+[2026-12-29 11:19:36.364] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q9/5: 3270.9 steps/s, 39.04 ms for all robots. The GPU is busy 93% of the time, with 214 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798571979.681 to 1798571991.420
+  [1798571974.226] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571974.226] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571978.420] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798571992.702] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571992.702] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q20/5 (q20, process 3981838)
+[2026-12-29 11:19:55.573] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q20/5: 3258.8 steps/s, 38.36 ms for all robots. The GPU is busy 94% of the time, with 219 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798571998.887 to 1798572010.671
+  [1798571993.431] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798571993.431] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798571997.709] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798572011.902] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572011.902] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q31/5 (q31, process 3984128)
+[2026-12-29 11:20:14.783] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q31/5: 2690.4 steps/s, 47.46 ms for all robots. The GPU is busy 96% of the time, with 200 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798572018.234 to 1798572032.507
+  [1798572012.649] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572012.649] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572017.357] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798572033.743] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572033.744] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/time-sharing/5 (time-sharing, process 3986444)
+[2026-12-29 11:20:36.636] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/time-sharing/5: 2055.7 steps/s, 62.23 ms for all robots. The GPU is busy 94% of the time, with 169 W
+  Culkan: off,0,off,,
+  Measured from 1798572042.671 to 1798572061.351
+
+### PickSingleYCB-v1/redirect-only/5 (redirect-only, process 3989308)
+[2026-12-29 11:21:05.244] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/redirect-only/5: 2852.9 steps/s, 44.81 ms for all robots. The GPU is busy 93% of the time, with 203 W
+  Culkan: active,8,off,,
+  Measured from 1798572070.512 to 1798572083.973
+
+### PickSingleYCB-v1/q2/5 (q2, process 3991997)
+[2026-12-29 11:21:27.897] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q2/5: 2801.3 steps/s, 45.40 ms for all robots. The GPU is busy 94% of the time, with 203 W
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798572093.185 to 1798572106.893
+  [1798572085.763] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572085.764] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572091.440] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798572108.113] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572108.114] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q4/5 (q4, process 3994669)
+[2026-12-29 11:21:50.966] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q4/5: 2877.3 steps/s, 44.18 ms for all robots. The GPU is busy 94% of the time, with 205 W
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798572116.262 to 1798572129.607
+  [1798572108.839] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572108.839] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572114.569] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798572130.886] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572130.886] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q9/5 (q9, process 3997406)
+[2026-12-29 11:22:13.787] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q9/5: 2953.3 steps/s, 43.03 ms for all robots. The GPU is busy 94% of the time, with 209 W
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798572139.061 to 1798572152.064
+  [1798572131.630] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572131.630] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572137.710] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798572153.278] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572153.279] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q20/5 (q20, process 4000146)
+[2026-12-29 11:22:36.141] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q20/5: 2997.7 steps/s, 41.43 ms for all robots. The GPU is busy 94% of the time, with 215 W
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798572161.383 to 1798572174.193
+  [1798572154.011] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572154.011] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572160.070] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798572175.414] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572175.415] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q31/5 (q31, process 4002957)
+[2026-12-29 11:22:58.311] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q31/5: 2603.0 steps/s, 48.97 ms for all robots. The GPU is busy 95% of the time, with 200 W
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798572183.737 to 1798572198.489
+  [1798572176.143] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572176.143] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572182.365] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798572199.785] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572199.785] Stopped. Graphics can use all TPCs again.
+
+### look/PickCube-v1/redirect-only (redirect-only, process 4005666)
+[2026-12-29 11:23:22.813] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+look/PickCube-v1/redirect-only: 21581.7 steps/s, 47.30 ms for all robots. The GPU is busy 96% of the time, with 152 W
+  Culkan: active,8,off,,
+  Measured from 1798572209.131 to 1798572237.600
+Watching AD102 at 0000:01:00.0
+Compute work and graphics both had TPCs in 933 of 1568 samples:
+
+   Quota  Compute TPCs   Share
+      22            22   26.0%
+      22             1   16.2%
+      22            16   11.1%
+      22             2    8.7%
+      22            21    4.1%
+                others   33.9%
+
+The quota works: most often, compute work had 22 TPCs.
+
+### look/PushCube-v1/redirect-only (redirect-only, process 4019119)
+[2026-12-29 11:24:01.866] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+look/PushCube-v1/redirect-only: 21933.3 steps/s, 46.61 ms for all robots. The GPU is busy 97% of the time, with 153 W
+  Culkan: active,8,off,,
+  Measured from 1798572252.969 to 1798572280.981
+Watching AD102 at 0000:01:00.0
+Compute work and graphics both had TPCs in 937 of 1565 samples:
+
+   Quota  Compute TPCs   Share
+      22            22   28.5%
+      22             1   16.8%
+      22            16   10.9%
+      22             2    9.3%
+      22            10    3.9%
+                others   30.6%
+
+The quota works: most often, compute work had 22 TPCs.
+
+### look/StackCube-v1/redirect-only (redirect-only, process 4032736)
+[2026-12-29 11:24:45.091] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+look/StackCube-v1/redirect-only: 3063.4 steps/s, 41.96 ms for all robots. The GPU is busy 93% of the time, with 204 W
+  Culkan: active,8,off,,
+  Measured from 1798572288.390 to 1798572313.460
+Watching AD102 at 0000:01:00.0
+Compute work and graphics both had TPCs in 897 of 1511 samples:
+
+   Quota  Compute TPCs   Share
+      22             4   38.1%
+      22             2   29.0%
+      22             1   16.2%
+      22             3    9.1%
+      22            22    4.0%
+                others    3.6%
+
+Most often, compute work had only 4 TPCs, but the quota was 22. It may not have enough to do for more.
+
+### look/PickSingleYCB-v1/redirect-only (redirect-only, process 4035349)
+[2026-12-29 11:25:17.339] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+look/PickSingleYCB-v1/redirect-only: 2826.9 steps/s, 45.02 ms for all robots. The GPU is busy 94% of the time, with 199 W
+  Culkan: active,8,off,,
+  Measured from 1798572322.557 to 1798572349.724
+Watching AD102 at 0000:01:00.0
+Compute work and graphics both had TPCs in 847 of 1520 samples:
+
+   Quota  Compute TPCs   Share
+      22             4   42.4%
+      22             2   30.8%
+      22             1   11.1%
+      22             3    7.6%
+      22            22    4.3%
+                others    3.9%
+
+Most often, compute work had only 4 TPCs, but the quota was 22. It may not have enough to do for more.
+

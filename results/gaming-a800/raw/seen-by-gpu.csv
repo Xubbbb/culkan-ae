@@ -1,0 +1,5 @@
+name,quota_wanted,quota_in_gpu,compute_tpcs,share_of_samples,works,sm_clock_mhz,watts
+look/7B fp16/time-sharing,,,,,0,1333,288
+look/7B fp16/redirect-only,,21,21,77.5,1,1320,292
+look/14B fp16/time-sharing,,,,,0,1319,289
+look/14B fp16/redirect-only,,21,21,68.7,1,1312,298

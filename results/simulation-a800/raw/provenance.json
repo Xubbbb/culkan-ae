@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-29",
+  "gpu": "NVIDIA A800 80GB PCIe",
+  "driver": "610.57.04",
+  "clocks_mhz": {
+    "sm": 1410,
+    "memory": 1512
+  },
+  "culkan": "a219d44ec7386eeee6770955aeccf761e7742240ba8fa22f4421483e9de7a5ec",
+  "culkan_admin": "a09c1cf2693befff73e6306dc837dc16df43b4625ba1ea0cb27ab4dc84e4a124",
+  "programs": {
+    "culkan_gaming": "58927ff49338fcc9dd5411f1f6d48a9eb183a9dc4a6a029361fba05d9ed7c8f7",
+    "culkan_micro": "be7280453f7aec1be47b1417978ef82bc619c5202512508bb70cc5d216838882",
+    "culkan_vr": "0530991265777a3494b72afec04f931e2dc220bf720addabb2f927e52d8f7cc8"
+  }
+}

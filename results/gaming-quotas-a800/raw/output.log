@@ -1,0 +1,891 @@
+### 7B fp16/q5/1 (q5, process 1367616)
+7B fp16/q5/1: 600 frames, 100.00% of them in time, 12.30 ms on average, and 0 left out. 3586 tokens/s, 3608 while reading
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798569088.371 to 1798569098.366
+  [1798569082.887] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569082.888] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569087.259] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798569099.328] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569099.329] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q19/1 (q19, process 1367642)
+7B fp16/q19/1: 301 frames, 0.00% of them in time, 17.89 ms on average, and 299 left out. 6871 tokens/s, 6887 while reading
+  Culkan: active,8,active,inter-sm,19
+  Measured from 1798569106.111 to 1798569116.095
+  [1798569100.194] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569100.194] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569104.591] Quota 19: graphics stays off CUDA's 19 TPCs.
+  [1798569117.187] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569117.188] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q28/1 (q28, process 1367668)
+7B fp16/q28/1: 300 frames, 0.00% of them in time, 29.14 ms on average, and 300 left out. 6607 tokens/s, 6563 while reading
+  Culkan: active,8,active,inter-sm,28
+  Measured from 1798569125.046 to 1798569135.042
+  [1798569118.055] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569118.055] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569122.489] Quota 28: graphics stays off CUDA's 28 TPCs.
+  [1798569136.173] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569136.173] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q26/1 (q26, process 1367694)
+7B fp16/q26/1: 300 frames, 0.00% of them in time, 22.48 ms on average, and 300 left out. 6817 tokens/s, 6835 while reading
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798569143.511 to 1798569153.500
+  [1798569137.046] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569137.047] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569141.564] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798569154.563] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q25/1 (q25, process 1367720)
+7B fp16/q25/1: 300 frames, 0.00% of them in time, 22.52 ms on average, and 300 left out. 6766 tokens/s, 6763 while reading
+  Culkan: active,8,active,inter-sm,25
+  Measured from 1798569161.834 to 1798569171.823
+  [1798569155.446] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569155.447] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569159.907] Quota 25: graphics stays off CUDA's 25 TPCs.
+  [1798569172.937] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q3/1 (q3, process 1367746)
+7B fp16/q3/1: 600 frames, 100.00% of them in time, 12.32 ms on average, and 0 left out. 3278 tokens/s, 3239 while reading
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798569179.442 to 1798569189.438
+  [1798569173.870] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569173.870] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569178.342] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798569190.569] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569190.570] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q9/1 (q9, process 1367772)
+7B fp16/q9/1: 600 frames, 100.00% of them in time, 14.34 ms on average, and 0 left out. 3278 tokens/s, 3297 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798569197.195 to 1798569207.193
+  [1798569191.407] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569191.407] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569195.911] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798569208.127] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q4/1 (q4, process 1367798)
+7B fp16/q4/1: 600 frames, 100.00% of them in time, 12.29 ms on average, and 0 left out. 3381 tokens/s, 3390 while reading
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798569214.514 to 1798569224.509
+  [1798569208.971] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569208.971] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569213.410] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798569225.649] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569225.650] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q16/1 (q16, process 1367824)
+7B fp16/q16/1: 301 frames, 0.00% of them in time, 17.98 ms on average, and 299 left out. 6410 tokens/s, 6447 while reading
+  Culkan: active,8,active,inter-sm,16
+  Measured from 1798569232.446 to 1798569242.431
+  [1798569226.518] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569226.518] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569230.910] Quota 16: graphics stays off CUDA's 16 TPCs.
+  [1798569243.641] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569243.641] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q15/1 (q15, process 1367850)
+7B fp16/q15/1: 301 frames, 0.00% of them in time, 18.13 ms on average, and 299 left out. 6348 tokens/s, 6352 while reading
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798569250.430 to 1798569260.432
+  [1798569244.488] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569244.488] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569248.885] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798569261.446] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569261.447] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q22/1 (q22, process 1367876)
+7B fp16/q22/1: 300 frames, 0.00% of them in time, 22.44 ms on average, and 300 left out. 6458 tokens/s, 6460 while reading
+  Culkan: active,8,active,inter-sm,22
+  Measured from 1798569268.658 to 1798569278.647
+  [1798569262.327] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569262.327] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569266.716] Quota 22: graphics stays off CUDA's 22 TPCs.
+  [1798569279.652] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569279.652] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q13/1 (q13, process 1367902)
+7B fp16/q13/1: 315 frames, 0.00% of them in time, 17.72 ms on average, and 285 left out. 6041 tokens/s, 6052 while reading
+  Culkan: active,8,active,inter-sm,13
+  Measured from 1798569286.365 to 1798569296.366
+  [1798569280.478] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569280.478] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569284.838] Quota 13: graphics stays off CUDA's 13 TPCs.
+  [1798569297.464] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569297.464] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q7/1 (q7, process 1367928)
+7B fp16/q7/1: 600 frames, 100.00% of them in time, 14.21 ms on average, and 0 left out. 2970 tokens/s, 2977 while reading
+  Culkan: active,8,active,inter-sm,7
+  Measured from 1798569303.990 to 1798569313.987
+  [1798569298.325] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569298.325] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569302.716] Quota 7: graphics stays off CUDA's 7 TPCs.
+  [1798569314.962] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569314.962] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q23/1 (q23, process 1367954)
+7B fp16/q23/1: 300 frames, 0.00% of them in time, 22.50 ms on average, and 300 left out. 6458 tokens/s, 6477 while reading
+  Culkan: active,8,active,inter-sm,23
+  Measured from 1798569322.203 to 1798569332.192
+  [1798569315.828] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569315.828] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569320.265] Quota 23: graphics stays off CUDA's 23 TPCs.
+  [1798569333.186] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569333.186] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q20/1 (q20, process 1367980)
+7B fp16/q20/1: 300 frames, 0.00% of them in time, 22.10 ms on average, and 300 left out. 6202 tokens/s, 6184 while reading
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798569340.379 to 1798569350.368
+  [1798569334.064] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569334.064] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569338.477] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798569351.432] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569351.432] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q1/1 (q1, process 1368006)
+7B fp16/q1/1: 600 frames, 100.00% of them in time, 12.31 ms on average, and 0 left out. 2868 tokens/s, 2863 while reading
+  Culkan: active,8,active,inter-sm,1
+  Measured from 1798569357.743 to 1798569367.739
+  [1798569352.272] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569352.272] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569356.644] Quota 1: graphics stays off CUDA's 1 TPC.
+  [1798569368.837] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569368.837] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q14/1 (q14, process 1368032)
+7B fp16/q14/1: 302 frames, 0.00% of them in time, 17.86 ms on average, and 298 left out. 6297 tokens/s, 6317 while reading
+  Culkan: active,8,active,inter-sm,14
+  Measured from 1798569375.597 to 1798569385.598
+  [1798569369.683] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569369.683] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569374.070] Quota 14: graphics stays off CUDA's 14 TPCs.
+  [1798569386.635] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569386.635] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q18/1 (q18, process 1368058)
+7B fp16/q18/1: 301 frames, 0.00% of them in time, 18.20 ms on average, and 299 left out. 6552 tokens/s, 6586 while reading
+  Culkan: active,8,active,inter-sm,18
+  Measured from 1798569393.392 to 1798569403.394
+  [1798569387.459] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569387.459] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569391.839] Quota 18: graphics stays off CUDA's 18 TPCs.
+  [1798569404.534] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q29/1 (q29, process 1368084)
+7B fp16/q29/1: 300 frames, 0.00% of them in time, 29.93 ms on average, and 300 left out. 6402 tokens/s, 6415 while reading
+  Culkan: active,8,active,inter-sm,29
+  Measured from 1798569412.404 to 1798569422.401
+  [1798569405.415] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569405.416] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569409.766] Quota 29: graphics stays off CUDA's 29 TPCs.
+  [1798569423.440] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569423.440] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q10/1 (q10, process 1368110)
+7B fp16/q10/1: 600 frames, 100.00% of them in time, 14.35 ms on average, and 0 left out. 3431 tokens/s, 3465 while reading
+  Culkan: active,8,active,inter-sm,10
+  Measured from 1798569430.013 to 1798569440.011
+  [1798569424.289] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569424.289] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569428.725] Quota 10: graphics stays off CUDA's 10 TPCs.
+  [1798569441.054] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569441.054] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q21/1 (q21, process 1368136)
+7B fp16/q21/1: 300 frames, 0.00% of them in time, 22.32 ms on average, and 300 left out. 6304 tokens/s, 6290 while reading
+  Culkan: active,8,active,inter-sm,21
+  Measured from 1798569448.235 to 1798569458.225
+  [1798569441.922] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569441.923] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569446.307] Quota 21: graphics stays off CUDA's 21 TPCs.
+  [1798569459.235] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569459.235] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q8/1 (q8, process 1368162)
+7B fp16/q8/1: 600 frames, 100.00% of them in time, 14.34 ms on average, and 0 left out. 3073 tokens/s, 3073 while reading
+  Culkan: active,8,active,inter-sm,8
+  Measured from 1798569465.762 to 1798569475.760
+  [1798569460.102] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569460.102] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569464.484] Quota 8: graphics stays off CUDA's 8 TPCs.
+  [1798569476.744] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569476.744] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q30/1 (q30, process 1368188)
+7B fp16/q30/1: 300 frames, 0.00% of them in time, 30.24 ms on average, and 300 left out. 6709 tokens/s, 6689 while reading
+  Culkan: active,8,active,inter-sm,30
+  Measured from 1798569484.726 to 1798569494.723
+  [1798569477.587] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569477.588] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569482.050] Quota 30: graphics stays off CUDA's 30 TPCs.
+  [1798569495.874] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569495.874] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q6/1 (q6, process 1368214)
+7B fp16/q6/1: 600 frames, 100.00% of them in time, 14.21 ms on average, and 0 left out. 2817 tokens/s, 2782 while reading
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798569502.529 to 1798569512.526
+  [1798569496.728] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569496.729] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569501.253] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798569513.584] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569513.584] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q2/1 (q2, process 1368240)
+7B fp16/q2/1: 600 frames, 100.00% of them in time, 12.30 ms on average, and 0 left out. 3073 tokens/s, 3061 while reading
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798569519.939 to 1798569529.935
+  [1798569514.457] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569514.457] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569518.826] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798569531.060] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569531.060] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q24/1 (q24, process 1368266)
+7B fp16/q24/1: 300 frames, 0.00% of them in time, 22.62 ms on average, and 300 left out. 6509 tokens/s, 6516 while reading
+  Culkan: active,8,active,inter-sm,24
+  Measured from 1798569538.238 to 1798569548.227
+  [1798569531.901] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569531.902] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569536.295] Quota 24: graphics stays off CUDA's 24 TPCs.
+  [1798569549.257] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569549.257] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q11/1 (q11, process 1368292)
+7B fp16/q11/1: 600 frames, 100.00% of them in time, 14.43 ms on average, and 0 left out. 3636 tokens/s, 3631 while reading
+  Culkan: active,8,active,inter-sm,11
+  Measured from 1798569555.833 to 1798569565.831
+  [1798569550.154] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569550.155] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569554.550] Quota 11: graphics stays off CUDA's 11 TPCs.
+  [1798569566.854] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569566.855] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q12/1 (q12, process 1368318)
+7B fp16/q12/1: 600 frames, 100.00% of them in time, 14.49 ms on average, and 0 left out. 3790 tokens/s, 3791 while reading
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798569573.385 to 1798569583.383
+  [1798569567.705] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569567.706] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569572.103] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798569584.371] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569584.371] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q17/1 (q17, process 1368344)
+7B fp16/q17/1: 301 frames, 0.00% of them in time, 18.18 ms on average, and 299 left out. 6501 tokens/s, 6532 while reading
+  Culkan: active,8,active,inter-sm,17
+  Measured from 1798569591.220 to 1798569601.222
+  [1798569585.291] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569585.291] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569589.670] Quota 17: graphics stays off CUDA's 17 TPCs.
+  [1798569602.286] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q27/1 (q27, process 1368370)
+7B fp16/q27/1: 300 frames, 0.00% of them in time, 29.37 ms on average, and 300 left out. 6095 tokens/s, 6070 while reading
+  Culkan: active,8,active,inter-sm,27
+  Measured from 1798569610.239 to 1798569620.236
+  [1798569603.291] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569603.291] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569607.655] Quota 27: graphics stays off CUDA's 27 TPCs.
+  [1798569621.455] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569621.455] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q28/2 (q28, process 1368396)
+7B fp16/q28/2: 300 frames, 0.00% of them in time, 29.70 ms on average, and 300 left out. 6351 tokens/s, 6377 while reading
+  Culkan: active,8,active,inter-sm,28
+  Measured from 1798569629.264 to 1798569639.261
+  [1798569622.296] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569622.296] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569626.647] Quota 28: graphics stays off CUDA's 28 TPCs.
+  [1798569640.419] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569640.419] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q30/2 (q30, process 1368422)
+7B fp16/q30/2: 300 frames, 0.00% of them in time, 30.43 ms on average, and 300 left out. 6658 tokens/s, 6638 while reading
+  Culkan: active,8,active,inter-sm,30
+  Measured from 1798569648.378 to 1798569658.375
+  [1798569641.296] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569641.301] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569645.697] Quota 30: graphics stays off CUDA's 30 TPCs.
+  [1798569659.524] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569659.525] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q2/2 (q2, process 1368448)
+7B fp16/q2/2: 600 frames, 100.00% of them in time, 12.30 ms on average, and 0 left out. 3022 tokens/s, 3046 while reading
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798569665.904 to 1798569675.900
+  [1798569660.387] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569660.387] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569664.790] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798569677.083] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569677.083] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q3/2 (q3, process 1368474)
+7B fp16/q3/2: 600 frames, 100.00% of them in time, 12.33 ms on average, and 0 left out. 3227 tokens/s, 3217 while reading
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798569683.402 to 1798569693.398
+  [1798569677.901] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569677.902] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569682.300] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798569694.522] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569694.522] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q27/2 (q27, process 1368500)
+7B fp16/q27/2: 300 frames, 0.00% of them in time, 29.44 ms on average, and 300 left out. 6044 tokens/s, 6058 while reading
+  Culkan: active,8,active,inter-sm,27
+  Measured from 1798569702.321 to 1798569712.318
+  [1798569695.373] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569695.374] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569699.723] Quota 27: graphics stays off CUDA's 27 TPCs.
+  [1798569713.205] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q12/2 (q12, process 1368526)
+7B fp16/q12/2: 600 frames, 100.00% of them in time, 14.51 ms on average, and 0 left out. 3790 tokens/s, 3769 while reading
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798569719.890 to 1798569729.888
+  [1798569714.062] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569714.062] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569718.633] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798569730.935] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q6/2 (q6, process 1368552)
+7B fp16/q6/2: 600 frames, 100.00% of them in time, 14.22 ms on average, and 0 left out. 2817 tokens/s, 2787 while reading
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798569737.472 to 1798569747.470
+  [1798569731.830] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569731.830] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569736.196] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798569748.416] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569748.416] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q22/2 (q22, process 1368578)
+7B fp16/q22/2: 300 frames, 0.00% of them in time, 22.64 ms on average, and 300 left out. 6407 tokens/s, 6378 while reading
+  Culkan: active,8,active,inter-sm,22
+  Measured from 1798569755.623 to 1798569765.613
+  [1798569749.311] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569749.311] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569753.670] Quota 22: graphics stays off CUDA's 22 TPCs.
+  [1798569766.877] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569766.878] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q10/2 (q10, process 1368604)
+7B fp16/q10/2: 600 frames, 100.00% of them in time, 14.37 ms on average, and 0 left out. 3431 tokens/s, 3462 while reading
+  Culkan: active,8,active,inter-sm,10
+  Measured from 1798569773.587 to 1798569783.585
+  [1798569767.735] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569767.736] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569772.304] Quota 10: graphics stays off CUDA's 10 TPCs.
+  [1798569784.525] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569784.525] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q9/2 (q9, process 1368630)
+7B fp16/q9/2: 600 frames, 100.00% of them in time, 14.35 ms on average, and 0 left out. 3277 tokens/s, 3287 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798569791.155 to 1798569801.153
+  [1798569785.386] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569785.386] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569789.870] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798569802.240] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569802.240] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q20/2 (q20, process 1368656)
+7B fp16/q20/2: 300 frames, 0.00% of them in time, 22.24 ms on average, and 300 left out. 6151 tokens/s, 6130 while reading
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798569809.399 to 1798569819.388
+  [1798569803.117] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569803.117] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569807.488] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798569820.471] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q7/2 (q7, process 1368682)
+7B fp16/q7/2: 600 frames, 100.00% of them in time, 14.21 ms on average, and 0 left out. 2970 tokens/s, 2970 while reading
+  Culkan: active,8,active,inter-sm,7
+  Measured from 1798569827.022 to 1798569837.020
+  [1798569821.294] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569821.294] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569825.749] Quota 7: graphics stays off CUDA's 7 TPCs.
+  [1798569838.062] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569838.062] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q29/2 (q29, process 1368708)
+7B fp16/q29/2: 300 frames, 0.00% of them in time, 30.09 ms on average, and 300 left out. 6351 tokens/s, 6366 while reading
+  Culkan: active,8,active,inter-sm,29
+  Measured from 1798569845.934 to 1798569855.931
+  [1798569838.917] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569838.917] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569843.278] Quota 29: graphics stays off CUDA's 29 TPCs.
+  [1798569857.115] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569857.115] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q24/2 (q24, process 1368734)
+7B fp16/q24/2: 300 frames, 0.00% of them in time, 22.72 ms on average, and 300 left out. 6458 tokens/s, 6475 while reading
+  Culkan: active,8,active,inter-sm,24
+  Measured from 1798569864.371 to 1798569874.360
+  [1798569857.945] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569857.945] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569862.416] Quota 24: graphics stays off CUDA's 24 TPCs.
+  [1798569875.325] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569875.325] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q14/2 (q14, process 1368760)
+7B fp16/q14/2: 301 frames, 0.00% of them in time, 17.98 ms on average, and 299 left out. 6245 tokens/s, 6263 while reading
+  Culkan: active,8,active,inter-sm,14
+  Measured from 1798569882.211 to 1798569892.212
+  [1798569876.151] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569876.152] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569880.689] Quota 14: graphics stays off CUDA's 14 TPCs.
+  [1798569893.275] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569893.275] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q11/2 (q11, process 1368786)
+7B fp16/q11/2: 600 frames, 100.00% of them in time, 14.49 ms on average, and 0 left out. 3585 tokens/s, 3584 while reading
+  Culkan: active,8,active,inter-sm,11
+  Measured from 1798569899.819 to 1798569909.817
+  [1798569894.099] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569894.099] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569898.551] Quota 11: graphics stays off CUDA's 11 TPCs.
+  [1798569910.863] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569910.864] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q19/2 (q19, process 1368812)
+7B fp16/q19/2: 301 frames, 0.00% of them in time, 18.35 ms on average, and 299 left out. 6604 tokens/s, 6638 while reading
+  Culkan: active,8,active,inter-sm,19
+  Measured from 1798569917.661 to 1798569927.663
+  [1798569911.693] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569911.693] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569916.102] Quota 19: graphics stays off CUDA's 19 TPCs.
+  [1798569928.614] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q13/2 (q13, process 1368838)
+7B fp16/q13/2: 303 frames, 0.00% of them in time, 17.87 ms on average, and 297 left out. 6102 tokens/s, 6136 while reading
+  Culkan: active,8,active,inter-sm,13
+  Measured from 1798569935.582 to 1798569945.567
+  [1798569929.677] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569929.677] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569934.055] Quota 13: graphics stays off CUDA's 13 TPCs.
+  [1798569946.716] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569946.716] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q25/2 (q25, process 1368864)
+7B fp16/q25/2: 300 frames, 0.00% of them in time, 22.87 ms on average, and 300 left out. 6663 tokens/s, 6618 while reading
+  Culkan: active,8,active,inter-sm,25
+  Measured from 1798569954.006 to 1798569963.996
+  [1798569947.594] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569947.595] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569952.025] Quota 25: graphics stays off CUDA's 25 TPCs.
+  [1798569964.936] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569964.936] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q21/2 (q21, process 1368890)
+7B fp16/q21/2: 300 frames, 0.00% of them in time, 22.41 ms on average, and 300 left out. 6253 tokens/s, 6236 while reading
+  Culkan: active,8,active,inter-sm,21
+  Measured from 1798569972.090 to 1798569982.079
+  [1798569965.768] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569965.768] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569970.157] Quota 21: graphics stays off CUDA's 21 TPCs.
+  [1798569983.281] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569983.281] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q17/2 (q17, process 1368916)
+7B fp16/q17/2: 301 frames, 0.00% of them in time, 18.31 ms on average, and 299 left out. 6450 tokens/s, 6464 while reading
+  Culkan: active,8,active,inter-sm,17
+  Measured from 1798569990.261 to 1798570000.263
+  [1798569984.180] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798569984.180] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569988.711] Quota 17: graphics stays off CUDA's 17 TPCs.
+  [1798570001.196] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570001.196] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q15/2 (q15, process 1368942)
+7B fp16/q15/2: 301 frames, 0.00% of them in time, 18.22 ms on average, and 299 left out. 6297 tokens/s, 6284 while reading
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798570008.076 to 1798570018.078
+  [1798570002.113] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570002.114] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570006.537] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798570019.006] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570019.006] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q8/2 (q8, process 1368968)
+7B fp16/q8/2: 600 frames, 100.00% of them in time, 14.34 ms on average, and 0 left out. 3073 tokens/s, 3073 while reading
+  Culkan: active,8,active,inter-sm,8
+  Measured from 1798570025.552 to 1798570035.550
+  [1798570019.902] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570019.902] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570024.280] Quota 8: graphics stays off CUDA's 8 TPCs.
+  [1798570036.629] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570036.629] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q5/2 (q5, process 1368994)
+7B fp16/q5/2: 600 frames, 100.00% of them in time, 12.45 ms on average, and 0 left out. 3432 tokens/s, 3475 while reading
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798570042.999 to 1798570052.995
+  [1798570037.491] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570037.491] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570041.885] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798570053.956] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570053.956] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q26/2 (q26, process 1369020)
+7B fp16/q26/2: 300 frames, 0.00% of them in time, 22.91 ms on average, and 300 left out. 6612 tokens/s, 6652 while reading
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798570061.241 to 1798570071.230
+  [1798570054.827] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570054.827] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570059.267] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798570072.071] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570072.072] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q1/2 (q1, process 1369046)
+7B fp16/q1/2: 600 frames, 100.00% of them in time, 12.32 ms on average, and 0 left out. 2868 tokens/s, 2857 while reading
+  Culkan: active,8,active,inter-sm,1
+  Measured from 1798570079.985 to 1798570089.981
+  [1798570072.923] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570072.923] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570078.883] Quota 1: graphics stays off CUDA's 1 TPC.
+  [1798570091.002] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570091.002] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q16/2 (q16, process 1369072)
+7B fp16/q16/2: 301 frames, 0.00% of them in time, 18.18 ms on average, and 299 left out. 6307 tokens/s, 6341 while reading
+  Culkan: active,8,active,inter-sm,16
+  Measured from 1798570097.815 to 1798570107.800
+  [1798570091.878] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570091.878] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570096.277] Quota 16: graphics stays off CUDA's 16 TPCs.
+  [1798570108.747] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570108.748] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q18/2 (q18, process 1369098)
+7B fp16/q18/2: 301 frames, 0.00% of them in time, 18.28 ms on average, and 299 left out. 6553 tokens/s, 6556 while reading
+  Culkan: active,8,active,inter-sm,18
+  Measured from 1798570115.614 to 1798570125.616
+  [1798570109.650] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570109.650] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570114.062] Quota 18: graphics stays off CUDA's 18 TPCs.
+  [1798570126.631] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570126.631] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q23/2 (q23, process 1369124)
+7B fp16/q23/2: 300 frames, 0.00% of them in time, 22.73 ms on average, and 300 left out. 6356 tokens/s, 6381 while reading
+  Culkan: active,8,active,inter-sm,23
+  Measured from 1798570133.863 to 1798570143.852
+  [1798570127.462] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570127.463] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570131.901] Quota 23: graphics stays off CUDA's 23 TPCs.
+  [1798570144.919] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570144.919] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q4/2 (q4, process 1369150)
+7B fp16/q4/2: 600 frames, 100.00% of them in time, 12.40 ms on average, and 0 left out. 3329 tokens/s, 3343 while reading
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798570151.307 to 1798570161.303
+  [1798570145.767] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570145.767] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570150.208] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798570162.363] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570162.363] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q8/3 (q8, process 1369176)
+7B fp16/q8/3: 600 frames, 100.00% of them in time, 14.34 ms on average, and 0 left out. 3073 tokens/s, 3073 while reading
+  Culkan: active,8,active,inter-sm,8
+  Measured from 1798570168.909 to 1798570178.907
+  [1798570163.243] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570163.243] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570167.625] Quota 8: graphics stays off CUDA's 8 TPCs.
+  [1798570179.893] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570179.893] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q19/3 (q19, process 1369202)
+7B fp16/q19/3: 301 frames, 0.00% of them in time, 18.43 ms on average, and 299 left out. 6604 tokens/s, 6604 while reading
+  Culkan: active,8,active,inter-sm,19
+  Measured from 1798570186.678 to 1798570196.679
+  [1798570180.741] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570180.741] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570185.115] Quota 19: graphics stays off CUDA's 19 TPCs.
+  [1798570197.554] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570197.554] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q18/3 (q18, process 1369228)
+7B fp16/q18/3: 301 frames, 0.00% of them in time, 18.30 ms on average, and 299 left out. 6501 tokens/s, 6536 while reading
+  Culkan: active,8,active,inter-sm,18
+  Measured from 1798570204.378 to 1798570214.380
+  [1798570198.395] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570198.395] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570202.832] Quota 18: graphics stays off CUDA's 18 TPCs.
+  [1798570215.429] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570215.429] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q5/3 (q5, process 1369254)
+7B fp16/q5/3: 600 frames, 100.00% of them in time, 12.39 ms on average, and 0 left out. 3534 tokens/s, 3533 while reading
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798570221.689 to 1798570231.685
+  [1798570216.246] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570216.246] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570220.582] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798570232.737] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570232.737] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q12/3 (q12, process 1369280)
+7B fp16/q12/3: 600 frames, 100.00% of them in time, 14.53 ms on average, and 0 left out. 3738 tokens/s, 3758 while reading
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798570239.247 to 1798570249.245
+  [1798570233.591] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570233.591] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570237.963] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798570250.238] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570250.238] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q20/3 (q20, process 1369306)
+7B fp16/q20/3: 300 frames, 0.00% of them in time, 22.23 ms on average, and 300 left out. 6099 tokens/s, 6123 while reading
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798570257.407 to 1798570267.396
+  [1798570251.093] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570251.093] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570255.486] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798570268.441] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570268.441] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q16/3 (q16, process 1369332)
+7B fp16/q16/3: 301 frames, 0.00% of them in time, 18.19 ms on average, and 299 left out. 6296 tokens/s, 6341 while reading
+  Culkan: active,8,active,inter-sm,16
+  Measured from 1798570275.219 to 1798570285.221
+  [1798570269.295] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570269.295] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570273.690] Quota 16: graphics stays off CUDA's 16 TPCs.
+  [1798570286.158] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570286.158] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q21/3 (q21, process 1369358)
+7B fp16/q21/3: 300 frames, 0.00% of them in time, 22.31 ms on average, and 300 left out. 6304 tokens/s, 6283 while reading
+  Culkan: active,8,active,inter-sm,21
+  Measured from 1798570293.356 to 1798570303.346
+  [1798570286.998] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570286.998] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570291.426] Quota 21: graphics stays off CUDA's 21 TPCs.
+  [1798570304.374] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570304.374] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q29/3 (q29, process 1369384)
+7B fp16/q29/3: 300 frames, 0.00% of them in time, 30.00 ms on average, and 300 left out. 6402 tokens/s, 6392 while reading
+  Culkan: active,8,active,inter-sm,29
+  Measured from 1798570312.211 to 1798570322.208
+  [1798570305.229] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570305.230] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570309.573] Quota 29: graphics stays off CUDA's 29 TPCs.
+  [1798570323.333] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570323.333] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q3/3 (q3, process 1369410)
+7B fp16/q3/3: 600 frames, 100.00% of them in time, 12.33 ms on average, and 0 left out. 3227 tokens/s, 3222 while reading
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798570329.755 to 1798570339.751
+  [1798570324.255] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570324.256] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570328.651] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798570340.750] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570340.750] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q25/3 (q25, process 1369436)
+7B fp16/q25/3: 300 frames, 0.00% of them in time, 23.02 ms on average, and 300 left out. 6612 tokens/s, 6571 while reading
+  Culkan: active,8,active,inter-sm,25
+  Measured from 1798570348.038 to 1798570358.028
+  [1798570341.609] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570341.610] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570346.047] Quota 25: graphics stays off CUDA's 25 TPCs.
+  [1798570359.016] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570359.017] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q1/3 (q1, process 1369462)
+7B fp16/q1/3: 599 frames, 99.83% of them in time, 12.33 ms on average, and 1 left out. 2868 tokens/s, 2858 while reading
+  Culkan: active,8,active,inter-sm,1
+  Measured from 1798570365.323 to 1798570375.319
+  [1798570359.846] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570359.846] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570364.229] Quota 1: graphics stays off CUDA's 1 TPC.
+  [1798570376.335] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570376.335] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q24/3 (q24, process 1369488)
+7B fp16/q24/3: 300 frames, 0.00% of them in time, 22.72 ms on average, and 300 left out. 6458 tokens/s, 6465 while reading
+  Culkan: active,8,active,inter-sm,24
+  Measured from 1798570383.644 to 1798570393.634
+  [1798570377.203] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570377.204] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570381.699] Quota 24: graphics stays off CUDA's 24 TPCs.
+  [1798570394.593] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570394.593] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q9/3 (q9, process 1369514)
+7B fp16/q9/3: 600 frames, 100.00% of them in time, 14.34 ms on average, and 0 left out. 3277 tokens/s, 3291 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798570401.291 to 1798570411.289
+  [1798570395.507] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570395.508] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570400.008] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798570412.221] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570412.221] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q30/3 (q30, process 1369540)
+7B fp16/q30/3: 300 frames, 0.00% of them in time, 30.33 ms on average, and 300 left out. 6658 tokens/s, 6670 while reading
+  Culkan: active,8,active,inter-sm,30
+  Measured from 1798570420.162 to 1798570430.160
+  [1798570413.109] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570413.109] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570417.496] Quota 30: graphics stays off CUDA's 30 TPCs.
+  [1798570431.204] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570431.204] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q4/3 (q4, process 1369566)
+7B fp16/q4/3: 600 frames, 100.00% of them in time, 12.38 ms on average, and 0 left out. 3329 tokens/s, 3362 while reading
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798570437.690 to 1798570447.686
+  [1798570432.083] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570432.083] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570436.587] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798570448.810] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570448.810] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q26/3 (q26, process 1369592)
+7B fp16/q26/3: 300 frames, 0.00% of them in time, 22.91 ms on average, and 300 left out. 6612 tokens/s, 6667 while reading
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798570456.125 to 1798570466.115
+  [1798570449.655] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570449.656] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570454.156] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798570466.994] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570466.994] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q28/3 (q28, process 1369618)
+7B fp16/q28/3: 300 frames, 0.00% of them in time, 29.74 ms on average, and 300 left out. 6402 tokens/s, 6368 while reading
+  Culkan: active,8,active,inter-sm,28
+  Measured from 1798570474.816 to 1798570484.813
+  [1798570467.817] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570467.817] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570472.199] Quota 28: graphics stays off CUDA's 28 TPCs.
+  [1798570485.893] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570485.894] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q17/3 (q17, process 1369644)
+7B fp16/q17/3: 301 frames, 0.00% of them in time, 18.29 ms on average, and 299 left out. 6450 tokens/s, 6477 while reading
+  Culkan: active,8,active,inter-sm,17
+  Measured from 1798570492.703 to 1798570502.705
+  [1798570486.726] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570486.727] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570491.145] Quota 17: graphics stays off CUDA's 17 TPCs.
+  [1798570503.791] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570503.791] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q14/3 (q14, process 1369670)
+7B fp16/q14/3: 301 frames, 0.00% of them in time, 17.97 ms on average, and 299 left out. 6246 tokens/s, 6264 while reading
+  Culkan: active,8,active,inter-sm,14
+  Measured from 1798570510.533 to 1798570520.534
+  [1798570504.601] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570504.601] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570509.006] Quota 14: graphics stays off CUDA's 14 TPCs.
+  [1798570521.555] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570521.555] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q13/3 (q13, process 1369696)
+7B fp16/q13/3: 302 frames, 0.00% of them in time, 17.86 ms on average, and 298 left out. 6143 tokens/s, 6143 while reading
+  Culkan: active,8,active,inter-sm,13
+  Measured from 1798570528.232 to 1798570538.234
+  [1798570522.372] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570522.372] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570526.713] Quota 13: graphics stays off CUDA's 13 TPCs.
+  [1798570539.219] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570539.219] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q7/3 (q7, process 1369722)
+7B fp16/q7/3: 600 frames, 100.00% of them in time, 14.22 ms on average, and 0 left out. 2970 tokens/s, 2969 while reading
+  Culkan: active,8,active,inter-sm,7
+  Measured from 1798570545.774 to 1798570555.771
+  [1798570540.067] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570540.067] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570544.495] Quota 7: graphics stays off CUDA's 7 TPCs.
+  [1798570556.677] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570556.678] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q23/3 (q23, process 1369748)
+7B fp16/q23/3: 300 frames, 0.00% of them in time, 22.66 ms on average, and 300 left out. 6407 tokens/s, 6403 while reading
+  Culkan: active,8,active,inter-sm,23
+  Measured from 1798570563.983 to 1798570573.972
+  [1798570557.576] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570557.576] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570562.025] Quota 23: graphics stays off CUDA's 23 TPCs.
+  [1798570575.086] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570575.086] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q2/3 (q2, process 1369774)
+7B fp16/q2/3: 600 frames, 100.00% of them in time, 12.31 ms on average, and 0 left out. 3022 tokens/s, 3050 while reading
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798570581.515 to 1798570591.511
+  [1798570575.966] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570575.966] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570580.403] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798570592.467] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570592.467] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q6/3 (q6, process 1369800)
+7B fp16/q6/3: 600 frames, 100.00% of them in time, 14.22 ms on average, and 0 left out. 2817 tokens/s, 2788 while reading
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798570598.862 to 1798570608.859
+  [1798570593.326] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570593.326] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570597.586] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798570609.740] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570609.741] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q11/3 (q11, process 1369826)
+7B fp16/q11/3: 600 frames, 100.00% of them in time, 14.49 ms on average, and 0 left out. 3585 tokens/s, 3587 while reading
+  Culkan: active,8,active,inter-sm,11
+  Measured from 1798570615.799 to 1798570625.797
+  [1798570610.598] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570610.598] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570614.516] Quota 11: graphics stays off CUDA's 11 TPCs.
+  [1798570626.768] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570626.768] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q15/3 (q15, process 1369852)
+7B fp16/q15/3: 301 frames, 0.00% of them in time, 18.18 ms on average, and 299 left out. 6297 tokens/s, 6299 while reading
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798570632.998 to 1798570642.999
+  [1798570627.585] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570627.586] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570631.461] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798570643.922] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570643.923] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q10/3 (q10, process 1369878)
+7B fp16/q10/3: 582 frames, 100.00% of them in time, 14.41 ms on average, and 18 left out. 3585 tokens/s, 3621 while reading
+  Culkan: active,8,active,inter-sm,10
+  Measured from 1798570649.913 to 1798570659.911
+  [1798570644.758] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570644.758] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570648.621] Quota 10: graphics stays off CUDA's 10 TPCs.
+  [1798570661.108] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570661.108] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q22/3 (q22, process 1369904)
+7B fp16/q22/3: 300 frames, 0.00% of them in time, 22.67 ms on average, and 300 left out. 6407 tokens/s, 6378 while reading
+  Culkan: active,8,active,inter-sm,22
+  Measured from 1798570667.882 to 1798570677.872
+  [1798570661.947] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570661.948] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570665.934] Quota 22: graphics stays off CUDA's 22 TPCs.
+  [1798570678.902] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570678.902] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/q27/3 (q27, process 1369930)
+7B fp16/q27/3: 300 frames, 0.00% of them in time, 29.46 ms on average, and 300 left out. 6044 tokens/s, 6059 while reading
+  Culkan: active,8,active,inter-sm,27
+  Measured from 1798570686.258 to 1798570696.254
+  [1798570679.752] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798570679.752] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570683.665] Quota 27: graphics stays off CUDA's 27 TPCs.
+  [1798570697.144] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798570697.144] Stopped. Graphics can use all TPCs again.
+

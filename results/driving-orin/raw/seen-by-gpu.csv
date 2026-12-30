@@ -1,0 +1,2 @@
+name,quota_wanted,quota_in_gpu,compute_tpcs,share_of_samples,works,sm_clock_mhz,watts
+look/redirect-only/1,,4,4,98.5,1,1300,33

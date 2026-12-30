@@ -1,0 +1,5 @@
+name,quota_wanted,quota_in_gpu,compute_tpcs,share_of_samples,works,sm_clock_mhz,watts
+look/PickCube-v1/redirect-only,,22,22,26.0,1,2100,152
+look/PushCube-v1/redirect-only,,22,22,28.5,1,2100,154
+look/StackCube-v1/redirect-only,,22,4,38.1,0,2100,203
+look/PickSingleYCB-v1/redirect-only,,22,4,42.4,0,2100,207

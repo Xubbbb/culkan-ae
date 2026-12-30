@@ -1,0 +1,1052 @@
+### PickCube-v1/time-sharing/1 (time-sharing, process 720330)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:39:08.033] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/time-sharing/1: 6831.4 steps/s, 149.03 ms for all robots. The GPU is busy 96% of the time, with 150 W
+  Culkan: off,0,off,,
+  Measured from 1798565963.135 to 1798565985.620
+
+### PickCube-v1/redirect-only/1 (redirect-only, process 732910)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:39:53.874] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/redirect-only/1: 10275.7 steps/s, 99.15 ms for all robots. The GPU is busy 96% of the time, with 169 W
+  Culkan: active,8,off,,
+  Measured from 1798566006.720 to 1798566021.668
+
+### PickCube-v1/q3/1 (q3, process 745492)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:40:29.960] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q3/1: 11024.7 steps/s, 92.43 ms for all robots. The GPU is busy 95% of the time, with 165 W
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798566042.730 to 1798566056.663
+  [1798566024.983] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566024.983] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566038.740] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798566058.928] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566059.334] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q5/1 (q5, process 758076)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:41:05.114] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q5/1: 10878.8 steps/s, 93.63 ms for all robots. The GPU is busy 96% of the time, with 160 W
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798566077.889 to 1798566092.008
+  [1798566060.189] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566060.189] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566073.916] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798566094.277] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566094.604] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q12/1 (q12, process 770660)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:41:40.514] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q12/1: 10134.2 steps/s, 100.47 ms for all robots. The GPU is busy 96% of the time, with 151 W
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798566113.528 to 1798566128.684
+  [1798566095.463] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566095.463] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566109.232] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798566131.003] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566131.389] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q19/1 (q19, process 783244)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:42:17.254] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q19/1: 9229.7 steps/s, 110.27 ms for all robots. The GPU is busy 96% of the time, with 146 W
+  Culkan: active,8,active,inter-sm,19
+  Measured from 1798566150.735 to 1798566167.377
+  [1798566132.289] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566132.289] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566146.145] Quota 19: graphics stays off CUDA's 19 TPCs.
+  [1798566169.661] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566169.956] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q26/1 (q26, process 795828)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:42:55.860] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q26/1: 8097.8 steps/s, 125.78 ms for all robots. The GPU is busy 97% of the time, with 138 W
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798566189.920 to 1798566208.888
+  [1798566170.874] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566170.875] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566184.727] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798566211.161] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566211.391] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/time-sharing/1 (time-sharing, process 808410)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:43:37.225] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/time-sharing/1: 6844.5 steps/s, 148.43 ms for all robots. The GPU is busy 97% of the time, with 126 W
+  Culkan: off,0,off,,
+  Measured from 1798566236.423 to 1798566258.864
+
+### PushCube-v1/redirect-only/1 (redirect-only, process 820990)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:44:27.053] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/redirect-only/1: 10437.4 steps/s, 97.61 ms for all robots. The GPU is busy 98% of the time, with 151 W
+  Culkan: active,8,off,,
+  Measured from 1798566283.832 to 1798566298.548
+
+### PushCube-v1/q3/1 (q3, process 833572)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:45:06.819] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q3/1: 11258.4 steps/s, 90.33 ms for all robots. The GPU is busy 98% of the time, with 154 W
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798566324.057 to 1798566337.700
+  [1798566301.922] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566301.922] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566320.163] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798566340.022] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566340.442] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q5/1 (q5, process 846156)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:45:46.236] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q5/1: 11048.2 steps/s, 92.16 ms for all robots. The GPU is busy 98% of the time, with 151 W
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798566363.526 to 1798566377.429
+  [1798566341.290] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566341.291] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566359.567] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798566379.761] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566380.049] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q12/1 (q12, process 858740)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:46:25.736] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q12/1: 10266.9 steps/s, 99.17 ms for all robots. The GPU is busy 98% of the time, with 147 W
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798566403.133 to 1798566418.093
+  [1798566380.904] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566380.905] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566398.888] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798566420.505] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566420.813] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q19/1 (q19, process 871324)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:47:06.718] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q19/1: 9342.8 steps/s, 108.99 ms for all robots. The GPU is busy 98% of the time, with 141 W
+  Culkan: active,8,active,inter-sm,19
+  Measured from 1798566444.607 to 1798566461.047
+  [1798566421.893] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566421.894] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566440.081] Quota 19: graphics stays off CUDA's 19 TPCs.
+  [1798566463.793] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566464.189] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q26/1 (q26, process 883908)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:47:50.108] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q26/1: 8115.3 steps/s, 125.45 ms for all robots. The GPU is busy 98% of the time, with 132 W
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798566489.159 to 1798566508.086
+  [1798566465.000] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566465.000] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566484.000] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798566512.273] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566512.645] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/time-sharing/1 (time-sharing, process 896490)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:48:37.973] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/time-sharing/1: 1228.9 steps/s, 104.88 ms for all robots. The GPU is busy 90% of the time, with 142 W
+  Culkan: off,0,off,,
+  Measured from 1798566525.527 to 1798566541.151
+
+### StackCube-v1/redirect-only/1 (redirect-only, process 898453)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:49:08.416] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/redirect-only/1: 1975.8 steps/s, 64.32 ms for all robots. The GPU is busy 88% of the time, with 175 W
+  Culkan: active,8,off,,
+  Measured from 1798566554.330 to 1798566564.047
+
+### StackCube-v1/q3/1 (q3, process 900418)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:49:31.224] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q3/1: 2026.8 steps/s, 62.60 ms for all robots. The GPU is busy 87% of the time, with 178 W
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798566577.151 to 1798566586.624
+  [1798566566.661] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566566.662] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566574.662] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798566588.364] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566588.451] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q5/1 (q5, process 902385)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:49:53.923] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q5/1: 2016.3 steps/s, 62.63 ms for all robots. The GPU is busy 88% of the time, with 177 W
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798566599.946 to 1798566609.469
+  [1798566589.303] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566589.303] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566597.652] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798566611.139] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566611.221] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q12/1 (q12, process 904352)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:50:16.639] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q12/1: 1870.4 steps/s, 67.73 ms for all robots. The GPU is busy 89% of the time, with 170 W
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798566622.699 to 1798566632.964
+  [1798566612.090] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566612.090] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566620.892] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798566634.584] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566634.669] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q19/1 (q19, process 906319)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:50:40.183] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q19/1: 1653.0 steps/s, 76.78 ms for all robots. The GPU is busy 89% of the time, with 161 W
+  Culkan: active,8,active,inter-sm,19
+  Measured from 1798566646.500 to 1798566658.115
+  [1798566635.527] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566635.528] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566644.426] Quota 19: graphics stays off CUDA's 19 TPCs.
+  [1798566659.765] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566659.894] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q26/1 (q26, process 908286)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:51:05.345] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q26/1: 1402.9 steps/s, 90.54 ms for all robots. The GPU is busy 92% of the time, with 150 W
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798566671.851 to 1798566685.537
+  [1798566660.772] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566660.773] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566669.920] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798566687.305] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566687.384] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/time-sharing/1 (time-sharing, process 910251)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:51:32.833] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/time-sharing/1: 1183.7 steps/s, 108.04 ms for all robots. The GPU is busy 89% of the time, with 142 W
+  Culkan: off,0,off,,
+  Measured from 1798566704.573 to 1798566720.793
+
+### PickSingleYCB-v1/redirect-only/1 (redirect-only, process 912531)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:52:07.961] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/redirect-only/1: 1866.0 steps/s, 66.78 ms for all robots. The GPU is busy 86% of the time, with 176 W
+  Culkan: active,8,off,,
+  Measured from 1798566737.957 to 1798566748.246
+
+### PickSingleYCB-v1/q3/1 (q3, process 914813)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:52:35.539] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q3/1: 1902.7 steps/s, 66.20 ms for all robots. The GPU is busy 85% of the time, with 176 W
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798566765.645 to 1798566775.736
+  [1798566750.951] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566750.952] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566762.898] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798566777.442] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566777.666] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q5/1 (q5, process 917097)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:53:03.160] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q5/1: 1912.4 steps/s, 65.92 ms for all robots. The GPU is busy 86% of the time, with 178 W
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798566793.233 to 1798566803.273
+  [1798566778.507] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566778.507] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566790.814] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798566804.939] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566805.059] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q12/1 (q12, process 919381)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:53:30.495] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q12/1: 1802.6 steps/s, 69.84 ms for all robots. The GPU is busy 88% of the time, with 171 W
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798566820.582 to 1798566831.233
+  [1798566805.936] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566805.936] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566818.294] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798566832.895] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566832.975] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q19/1 (q19, process 921665)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:53:58.489] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q19/1: 1600.7 steps/s, 79.29 ms for all robots. The GPU is busy 88% of the time, with 162 W
+  Culkan: active,8,active,inter-sm,19
+  Measured from 1798566848.940 to 1798566860.934
+  [1798566833.847] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566833.848] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566846.445] Quota 19: graphics stays off CUDA's 19 TPCs.
+  [1798566862.694] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566862.812] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q26/1 (q26, process 923949)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:54:28.259] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q26/1: 1361.8 steps/s, 93.27 ms for all robots. The GPU is busy 91% of the time, with 151 W
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798566878.790 to 1798566892.889
+  [1798566863.691] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566863.691] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566876.766] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798566894.723] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566894.833] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/time-sharing/2 (time-sharing, process 926231)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:55:00.588] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/time-sharing/2: 6844.3 steps/s, 148.60 ms for all robots. The GPU is busy 96% of the time, with 124 W
+  Culkan: off,0,off,,
+  Measured from 1798566915.626 to 1798566938.068
+
+### PickCube-v1/redirect-only/2 (redirect-only, process 938811)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:55:46.418] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/redirect-only/2: 10215.7 steps/s, 99.56 ms for all robots. The GPU is busy 96% of the time, with 142 W
+  Culkan: active,8,off,,
+  Measured from 1798566959.256 to 1798566974.291
+
+### PickCube-v1/q3/2 (q3, process 951393)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:56:22.742] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q3/2: 10984.2 steps/s, 92.66 ms for all robots. The GPU is busy 96% of the time, with 150 W
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798566995.569 to 1798567009.553
+  [1798566977.736] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798566977.736] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566991.580] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798567011.934] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567012.182] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q5/2 (q5, process 963977)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:56:58.054] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q5/2: 10831.1 steps/s, 93.77 ms for all robots. The GPU is busy 96% of the time, with 150 W
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798567030.952 to 1798567045.133
+  [1798567013.071] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567013.071] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567026.951] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798567047.497] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567047.740] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q12/2 (q12, process 976561)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:57:33.583] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q12/2: 10070.9 steps/s, 100.85 ms for all robots. The GPU is busy 96% of the time, with 143 W
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798567066.748 to 1798567082.000
+  [1798567048.613] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567048.613] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567062.505] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798567084.276] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567084.523] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q19/2 (q19, process 989145)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:58:10.341] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q19/2: 9218.9 steps/s, 110.26 ms for all robots. The GPU is busy 96% of the time, with 140 W
+  Culkan: active,8,active,inter-sm,19
+  Measured from 1798567103.844 to 1798567120.505
+  [1798567085.365] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567085.365] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567099.231] Quota 19: graphics stays off CUDA's 19 TPCs.
+  [1798567122.787] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567123.119] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q26/2 (q26, process 1001729)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:58:49.092] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q26/2: 8051.7 steps/s, 126.27 ms for all robots. The GPU is busy 96% of the time, with 133 W
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798567143.227 to 1798567162.303
+  [1798567124.016] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567124.016] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567138.017] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798567164.714] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567164.980] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/time-sharing/2 (time-sharing, process 1014311)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 17:59:30.706] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/time-sharing/2: 6834.9 steps/s, 148.29 ms for all robots. The GPU is busy 97% of the time, with 122 W
+  Culkan: off,0,off,,
+  Measured from 1798567190.013 to 1798567212.486
+
+### PushCube-v1/redirect-only/2 (redirect-only, process 1026891)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:00:20.674] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/redirect-only/2: 10377.2 steps/s, 98.11 ms for all robots. The GPU is busy 98% of the time, with 146 W
+  Culkan: active,8,off,,
+  Measured from 1798567237.734 to 1798567252.536
+
+### PushCube-v1/q3/2 (q3, process 1039473)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:01:00.920] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q3/2: 11208.9 steps/s, 90.77 ms for all robots. The GPU is busy 97% of the time, with 149 W
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798567278.351 to 1798567292.054
+  [1798567255.954] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567255.954] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567274.440] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798567294.441] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567294.684] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q5/2 (q5, process 1052057)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:01:40.627] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q5/2: 10981.1 steps/s, 92.57 ms for all robots. The GPU is busy 98% of the time, with 148 W
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798567318.047 to 1798567332.034
+  [1798567295.568] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567295.568] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567314.088] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798567334.411] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567334.801] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q12/2 (q12, process 1064641)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:02:20.696] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q12/2: 10238.4 steps/s, 99.41 ms for all robots. The GPU is busy 98% of the time, with 144 W
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798567358.548 to 1798567373.550
+  [1798567335.681] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567335.682] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567354.350] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798567375.918] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567376.156] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q19/2 (q19, process 1077225)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:03:02.014] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q19/2: 9313.2 steps/s, 109.35 ms for all robots. The GPU is busy 98% of the time, with 139 W
+  Culkan: active,8,active,inter-sm,19
+  Measured from 1798567400.071 to 1798567416.563
+  [1798567377.002] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567377.002] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567395.519] Quota 19: graphics stays off CUDA's 19 TPCs.
+  [1798567418.913] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567419.282] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q26/2 (q26, process 1089809)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:03:45.121] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q26/2: 8142.9 steps/s, 124.96 ms for all robots. The GPU is busy 98% of the time, with 132 W
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798567443.896 to 1798567462.759
+  [1798567420.167] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567420.167] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567438.823] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798567465.119] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567465.453] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/time-sharing/2 (time-sharing, process 1102391)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:04:30.801] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/time-sharing/2: 1239.8 steps/s, 104.26 ms for all robots. The GPU is busy 90% of the time, with 143 W
+  Culkan: off,0,off,,
+  Measured from 1798567478.312 to 1798567493.798
+
+### StackCube-v1/redirect-only/2 (redirect-only, process 1104354)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:05:00.875] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/redirect-only/2: 1986.1 steps/s, 63.97 ms for all robots. The GPU is busy 87% of the time, with 175 W
+  Culkan: active,8,off,,
+  Measured from 1798567506.769 to 1798567516.436
+
+### StackCube-v1/q3/2 (q3, process 1106319)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:05:23.532] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q3/2: 2038.1 steps/s, 62.40 ms for all robots. The GPU is busy 87% of the time, with 179 W
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798567529.453 to 1798567538.874
+  [1798567518.971] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567518.971] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567526.979] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798567540.547] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567540.634] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q5/2 (q5, process 1108286)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:05:46.181] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q5/2: 2021.3 steps/s, 62.67 ms for all robots. The GPU is busy 87% of the time, with 178 W
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798567552.115 to 1798567561.614
+  [1798567541.507] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567541.507] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567549.798] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798567563.405] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567563.522] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q12/2 (q12, process 1110253)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:06:08.980] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q12/2: 1874.9 steps/s, 67.63 ms for all robots. The GPU is busy 89% of the time, with 171 W
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798567575.081 to 1798567585.322
+  [1798567564.427] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567564.427] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567573.047] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798567587.076] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567587.156] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q19/2 (q19, process 1112220)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:06:32.581] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q19/2: 1661.0 steps/s, 76.47 ms for all robots. The GPU is busy 90% of the time, with 162 W
+  Culkan: active,8,active,inter-sm,19
+  Measured from 1798567598.788 to 1798567610.347
+  [1798567588.053] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567588.053] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567597.185] Quota 19: graphics stays off CUDA's 19 TPCs.
+  [1798567612.038] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567612.104] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q26/2 (q26, process 1114187)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:06:57.629] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q26/2: 1398.7 steps/s, 90.85 ms for all robots. The GPU is busy 92% of the time, with 150 W
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798567624.137 to 1798567637.865
+  [1798567612.939] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567612.939] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567622.337] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798567639.529] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567639.612] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/time-sharing/2 (time-sharing, process 1116152)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:07:25.011] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/time-sharing/2: 1188.2 steps/s, 107.52 ms for all robots. The GPU is busy 90% of the time, with 132 W
+  Culkan: off,0,off,,
+  Measured from 1798567656.720 to 1798567672.879
+
+### PickSingleYCB-v1/redirect-only/2 (redirect-only, process 1118432)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:08:00.129] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/redirect-only/2: 1882.6 steps/s, 66.46 ms for all robots. The GPU is busy 86% of the time, with 175 W
+  Culkan: active,8,off,,
+  Measured from 1798567690.086 to 1798567700.285
+
+### PickSingleYCB-v1/q3/2 (q3, process 1120714)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:08:27.546] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q3/2: 1916.6 steps/s, 65.85 ms for all robots. The GPU is busy 86% of the time, with 177 W
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798567717.564 to 1798567727.582
+  [1798567702.935] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567702.935] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567714.898] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798567729.374] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567729.488] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q5/2 (q5, process 1122998)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:08:54.967] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q5/2: 1919.4 steps/s, 65.52 ms for all robots. The GPU is busy 86% of the time, with 177 W
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798567744.950 to 1798567754.954
+  [1798567730.363] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567730.363] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567742.374] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798567756.654] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567756.740] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q12/2 (q12, process 1125282)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:09:22.253] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q12/2: 1799.8 steps/s, 70.04 ms for all robots. The GPU is busy 87% of the time, with 170 W
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798567772.501 to 1798567783.169
+  [1798567757.610] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567757.610] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567770.241] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798567784.852] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567784.939] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q19/2 (q19, process 1127566)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:09:50.435] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q19/2: 1599.9 steps/s, 79.40 ms for all robots. The GPU is busy 88% of the time, with 162 W
+  Culkan: active,8,active,inter-sm,19
+  Measured from 1798567800.819 to 1798567812.819
+  [1798567785.839] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567785.839] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567798.626] Quota 19: graphics stays off CUDA's 19 TPCs.
+  [1798567814.524] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567814.644] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q26/2 (q26, process 1129850)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:10:20.128] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q26/2: 1363.9 steps/s, 93.18 ms for all robots. The GPU is busy 91% of the time, with 151 W
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798567830.657 to 1798567844.734
+  [1798567815.520] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567815.520] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567828.956] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798567846.460] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567846.548] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/time-sharing/3 (time-sharing, process 1132132)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:10:52.354] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/time-sharing/3: 6854.8 steps/s, 148.60 ms for all robots. The GPU is busy 96% of the time, with 125 W
+  Culkan: off,0,off,,
+  Measured from 1798567867.317 to 1798567889.725
+
+### PickCube-v1/redirect-only/3 (redirect-only, process 1144712)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:11:38.178] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/redirect-only/3: 10260.3 steps/s, 99.14 ms for all robots. The GPU is busy 96% of the time, with 147 W
+  Culkan: active,8,off,,
+  Measured from 1798567911.005 to 1798567925.976
+
+### PickCube-v1/q3/3 (q3, process 1157294)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:12:14.400] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q3/3: 11062.5 steps/s, 92.04 ms for all robots. The GPU is busy 96% of the time, with 151 W
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798567947.808 to 1798567961.693
+  [1798567929.411] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567929.412] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567943.846] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798567964.256] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567964.578] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q5/3 (q5, process 1169878)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:12:50.213] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q5/3: 10905.6 steps/s, 93.36 ms for all robots. The GPU is busy 96% of the time, with 151 W
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798567982.911 to 1798567996.996
+  [1798567965.402] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798567965.402] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567978.891] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798567999.359] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567999.677] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q12/3 (q12, process 1182462)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:13:25.307] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q12/3: 10092.9 steps/s, 100.84 ms for all robots. The GPU is busy 96% of the time, with 139 W
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798568019.426 to 1798568034.645
+  [1798568000.496] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798568000.497] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568015.113] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798568037.040] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568037.391] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q19/3 (q19, process 1195046)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:14:03.278] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q19/3: 9161.7 steps/s, 111.08 ms for all robots. The GPU is busy 96% of the time, with 140 W
+  Culkan: active,8,active,inter-sm,19
+  Measured from 1798568057.155 to 1798568073.921
+  [1798568038.260] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798568038.260] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568052.486] Quota 19: graphics stays off CUDA's 19 TPCs.
+  [1798568077.864] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568078.278] Stopped. Graphics can use all TPCs again.
+
+### PickCube-v1/q26/3 (q26, process 1207630)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:14:44.330] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickCube-v1/q26/3: 8031.2 steps/s, 126.31 ms for all robots. The GPU is busy 97% of the time, with 132 W
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798568098.820 to 1798568117.946
+  [1798568079.091] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798568079.092] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568093.565] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798568120.348] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568120.670] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/time-sharing/3 (time-sharing, process 1220212)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:15:26.459] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/time-sharing/3: 6814.4 steps/s, 148.84 ms for all robots. The GPU is busy 97% of the time, with 122 W
+  Culkan: off,0,off,,
+  Measured from 1798568145.738 to 1798568168.279
+
+### PushCube-v1/redirect-only/3 (redirect-only, process 1232792)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:16:16.517] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/redirect-only/3: 10343.3 steps/s, 98.25 ms for all robots. The GPU is busy 98% of the time, with 145 W
+  Culkan: active,8,off,,
+  Measured from 1798568193.531 to 1798568208.381
+
+### PushCube-v1/q3/3 (q3, process 1245374)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:16:57.030] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q3/3: 11190.0 steps/s, 90.85 ms for all robots. The GPU is busy 98% of the time, with 149 W
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798568234.491 to 1798568248.218
+  [1798568211.946] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798568211.946] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568230.572] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798568250.524] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568250.789] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q5/3 (q5, process 1257958)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:17:36.647] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q5/3: 11007.4 steps/s, 92.29 ms for all robots. The GPU is busy 98% of the time, with 148 W
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798568274.066 to 1798568288.021
+  [1798568251.663] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798568251.664] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568270.100] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798568290.375] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568290.657] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q12/3 (q12, process 1270542)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:18:16.555] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q12/3: 10222.3 steps/s, 99.20 ms for all robots. The GPU is busy 98% of the time, with 132 W
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798568314.357 to 1798568329.383
+  [1798568291.540] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798568291.540] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568310.123] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798568331.706] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568332.141] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q19/3 (q19, process 1283126)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:18:57.896] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q19/3: 9281.9 steps/s, 109.38 ms for all robots. The GPU is busy 98% of the time, with 138 W
+  Culkan: active,8,active,inter-sm,19
+  Measured from 1798568356.063 to 1798568372.612
+  [1798568332.970] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798568332.971] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568351.494] Quota 19: graphics stays off CUDA's 19 TPCs.
+  [1798568374.920] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568375.185] Stopped. Graphics can use all TPCs again.
+
+### PushCube-v1/q26/3 (q26, process 1295710)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:19:41.016] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PushCube-v1/q26/3: 8156.8 steps/s, 124.72 ms for all robots. The GPU is busy 99% of the time, with 131 W
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798568399.631 to 1798568418.462
+  [1798568376.045] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798568376.048] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568394.685] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798568420.781] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568421.107] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/time-sharing/3 (time-sharing, process 1308292)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:20:26.548] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/time-sharing/3: 1236.0 steps/s, 104.61 ms for all robots. The GPU is busy 90% of the time, with 144 W
+  Culkan: off,0,off,,
+  Measured from 1798568434.126 to 1798568449.660
+
+### StackCube-v1/redirect-only/3 (redirect-only, process 1310255)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:20:56.871] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/redirect-only/3: 1968.1 steps/s, 64.75 ms for all robots. The GPU is busy 87% of the time, with 173 W
+  Culkan: active,8,off,,
+  Measured from 1798568462.776 to 1798568472.531
+
+### StackCube-v1/q3/3 (q3, process 1312220)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:21:19.748] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q3/3: 2032.7 steps/s, 62.57 ms for all robots. The GPU is busy 87% of the time, with 177 W
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798568485.684 to 1798568495.129
+  [1798568475.118] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798568475.119] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568483.211] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798568496.745] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568496.859] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q5/3 (q5, process 1314187)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:21:42.346] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q5/3: 2028.2 steps/s, 62.75 ms for all robots. The GPU is busy 87% of the time, with 176 W
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798568508.234 to 1798568517.701
+  [1798568497.715] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798568497.715] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568505.933] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798568519.475] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568519.545] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q12/3 (q12, process 1316154)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:22:05.219] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q12/3: 1860.1 steps/s, 67.92 ms for all robots. The GPU is busy 88% of the time, with 170 W
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798568531.356 to 1798568541.678
+  [1798568520.427] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798568520.427] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568529.305] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798568543.373] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568543.698] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q19/3 (q19, process 1318121)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:22:29.210] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q19/3: 1639.7 steps/s, 77.05 ms for all robots. The GPU is busy 89% of the time, with 161 W
+  Culkan: active,8,active,inter-sm,19
+  Measured from 1798568555.400 to 1798568567.110
+  [1798568544.566] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798568544.566] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568554.134] Quota 19: graphics stays off CUDA's 19 TPCs.
+  [1798568568.797] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568568.972] Stopped. Graphics can use all TPCs again.
+
+### StackCube-v1/q26/3 (q26, process 1320088)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:22:54.416] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+StackCube-v1/q26/3: 1405.1 steps/s, 90.39 ms for all robots. The GPU is busy 93% of the time, with 150 W
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798568580.723 to 1798568594.387
+  [1798568569.855] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798568569.856] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568579.347] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798568595.980] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568596.285] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/time-sharing/3 (time-sharing, process 1322053)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:23:21.680] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/time-sharing/3: 1187.7 steps/s, 107.65 ms for all robots. The GPU is busy 90% of the time, with 140 W
+  Culkan: off,0,off,,
+  Measured from 1798568613.378 to 1798568629.543
+
+### PickSingleYCB-v1/redirect-only/3 (redirect-only, process 1324333)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:23:56.784] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/redirect-only/3: 1885.3 steps/s, 66.59 ms for all robots. The GPU is busy 86% of the time, with 176 W
+  Culkan: active,8,off,,
+  Measured from 1798568646.746 to 1798568656.930
+
+### PickSingleYCB-v1/q3/3 (q3, process 1326615)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:24:24.422] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q3/3: 1898.0 steps/s, 66.95 ms for all robots. The GPU is busy 85% of the time, with 178 W
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798568674.559 to 1798568684.675
+  [1798568659.741] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798568659.742] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568671.781] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798568686.339] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568686.685] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q5/3 (q5, process 1328899)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:24:52.139] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q5/3: 1923.4 steps/s, 65.56 ms for all robots. The GPU is busy 87% of the time, with 177 W
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798568702.074 to 1798568712.056
+  [1798568687.562] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798568687.562] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568699.501] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798568713.673] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568713.791] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q12/3 (q12, process 1331183)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:25:19.353] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q12/3: 1796.2 steps/s, 70.13 ms for all robots. The GPU is busy 87% of the time, with 171 W
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798568729.475 to 1798568740.164
+  [1798568714.693] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798568714.694] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568727.079] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798568741.861] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568742.130] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q19/3 (q19, process 1333467)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:25:47.597] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q19/3: 1589.2 steps/s, 79.56 ms for all robots. The GPU is busy 88% of the time, with 161 W
+  Culkan: active,8,active,inter-sm,19
+  Measured from 1798568758.041 to 1798568770.122
+  [1798568742.976] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798568742.977] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568755.971] Quota 19: graphics stays off CUDA's 19 TPCs.
+  [1798568771.830] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568771.962] Stopped. Graphics can use all TPCs again.
+
+### PickSingleYCB-v1/q26/3 (q26, process 1335751)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:26:17.570] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+PickSingleYCB-v1/q26/3: 1362.0 steps/s, 93.31 ms for all robots. The GPU is busy 91% of the time, with 151 W
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798568788.177 to 1798568802.274
+  [1798568772.880] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798568772.880] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568785.909] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798568803.957] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568804.044] Stopped. Graphics can use all TPCs again.
+
+### look/PickCube-v1/redirect-only (redirect-only, process 1338033)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:26:49.859] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+look/PickCube-v1/redirect-only: 10299.5 steps/s, 99.20 ms for all robots. The GPU is busy 96% of the time, with 145 W
+  Culkan: active,8,off,,
+  Measured from 1798568822.672 to 1798568882.326
+Watching GA100 at 0000:37:00.0
+Compute work and graphics both had TPCs in 888 of 1593 samples:
+
+   Quota  Compute TPCs   Share
+      21            21   29.3%
+      21             1   13.6%
+      21            16    8.8%
+      21             2    6.9%
+      21             9    5.6%
+                others   35.8%
+
+The quota works: most often, compute work had 21 TPCs.
+
+### look/PushCube-v1/redirect-only (redirect-only, process 1350655)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:28:10.832] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+look/PushCube-v1/redirect-only: 10443.1 steps/s, 97.90 ms for all robots. The GPU is busy 98% of the time, with 146 W
+  Culkan: active,8,off,,
+  Measured from 1798568907.812 to 1798568966.645
+Watching GA100 at 0000:37:00.0
+Compute work and graphics both had TPCs in 792 of 1586 samples:
+
+   Quota  Compute TPCs   Share
+      21            21   23.7%
+      21             1   16.9%
+      21            16   11.1%
+      21             2    9.1%
+      21             6    7.1%
+                others   32.1%
+
+The quota works: most often, compute work had 21 TPCs.
+
+### look/StackCube-v1/redirect-only (redirect-only, process 1363277)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:29:34.538] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+look/StackCube-v1/redirect-only: 1940.0 steps/s, 64.96 ms for all robots. The GPU is busy 87% of the time, with 176 W
+  Culkan: active,8,off,,
+  Measured from 1798568980.430 to 1798569020.017
+Watching GA100 at 0000:37:00.0
+Compute work and graphics both had TPCs in 899 of 1591 samples:
+
+   Quota  Compute TPCs   Share
+      21             4   34.0%
+      21             2   27.8%
+      21             1   22.8%
+      21             3    4.9%
+      21            21    2.2%
+                others    8.2%
+
+Most often, compute work had only 4 TPCs, but the quota was 21. It may not have enough to do for more.
+
+### look/PickSingleYCB-v1/redirect-only (redirect-only, process 1365282)
+/work/simulation/python/lib/python3.11/site-packages/sapien/_vulkan_tricks.py:78: UserWarning: Failed to find Vulkan ICD file. This is probably due to an incorrect or partial installation of the NVIDIA driver. SAPIEN will attempt to provide an ICD file anyway but it may not work.
+  warn(
+[2026-12-29 18:30:27.758] [SAPIEN] [critical] eENABLE_DIRECT_GPU_API is set, automatically enabling eDISABLE_SLEEPING
+look/PickSingleYCB-v1/redirect-only: 1819.8 steps/s, 69.66 ms for all robots. The GPU is busy 86% of the time, with 178 W
+  Culkan: active,8,off,,
+  Measured from 1798569037.694 to 1798569079.897
+Watching GA100 at 0000:37:00.0
+Compute work and graphics both had TPCs in 896 of 1601 samples:
+
+   Quota  Compute TPCs   Share
+      21             2   35.3%
+      21             4   31.0%
+      21             1   18.0%
+      21             3    5.8%
+      21             9    2.7%
+                others    7.3%
+
+Most often, compute work had only 2 TPCs, but the quota was 21. It may not have enough to do for more.
+

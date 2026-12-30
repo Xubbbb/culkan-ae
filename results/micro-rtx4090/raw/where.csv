@@ -1,0 +1,9 @@
+tag,sharing,channels,partition,mode,quota,sms_of_cuda,graphics_on_them_pct
+where/vertex/q9-one-sided,active,8,active,inter-sm,9,18,0.2045
+where/vertex/q9,active,8,active,inter-sm,9,18,0.0000
+where/vertex/q42-one-sided,active,8,active,inter-sm,42,84,11.2634
+where/vertex/q42,active,8,active,inter-sm,42,84,0.0000
+where/fragment/q9-one-sided,active,8,active,inter-sm,9,18,3.7619
+where/fragment/q9,active,8,active,inter-sm,9,18,0.0000
+where/fragment/q42-one-sided,active,8,active,inter-sm,42,84,52.4360
+where/fragment/q42,active,8,active,inter-sm,42,84,0.0000

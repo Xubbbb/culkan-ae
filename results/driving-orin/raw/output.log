@@ -1,0 +1,2156 @@
+### light/time-sharing/1 (time-sharing, process 126413)
+light/time-sharing/1: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.25 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     4.32 ms, 99% within     4.66 ms.   0.00% are late
+  Perception:              720 times, half of them within    28.02 ms, 99% within    28.66 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564087.274 to 1798564107.278
+
+### light/time-sharing-high-medium/1 (time-sharing, process 126423)
+light/time-sharing-high-medium/1: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.22 ms, 99% within     4.25 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.19 ms, 99% within    20.22 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     7.47 ms, 99% within    12.26 ms.   0.00% are late
+  Perception:              730 times, half of them within    27.27 ms, 99% within    28.69 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564114.706 to 1798564134.711
+
+### light/time-sharing-high-high/1 (time-sharing, process 126438)
+light/time-sharing-high-high/1: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.25 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     4.31 ms, 99% within     4.73 ms.   0.00% are late
+  Perception:              720 times, half of them within    28.03 ms, 99% within    28.75 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564142.125 to 1798564162.129
+
+### light/time-sharing-3ms/1 (time-sharing, process 126448)
+light/time-sharing-3ms/1: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.25 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     6.10 ms, 99% within     6.99 ms.   0.00% are late
+  Perception:              720 times, half of them within    27.86 ms, 99% within    28.75 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564169.558 to 1798564189.562
+
+### light/time-sharing-4ms/1 (time-sharing, process 126484)
+light/time-sharing-4ms/1: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.25 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     5.94 ms, 99% within     8.06 ms.   0.00% are late
+  Perception:              728 times, half of them within    27.17 ms, 99% within    28.74 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564196.969 to 1798564216.975
+
+### light/time-sharing-5ms/1 (time-sharing, process 126494)
+light/time-sharing-5ms/1: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     4.24 ms, 99% within     4.25 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     6.46 ms, 99% within     9.26 ms.   0.00% are late
+  Perception:              728 times, half of them within    27.27 ms, 99% within    28.76 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564224.373 to 1798564244.378
+
+### light/time-sharing-6ms/1 (time-sharing, process 126504)
+light/time-sharing-6ms/1: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.26 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.19 ms, 99% within    20.22 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     6.29 ms, 99% within    10.03 ms.   0.00% are late
+  Perception:              720 times, half of them within    28.05 ms, 99% within    28.73 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564251.796 to 1798564271.800
+
+### light/time-sharing-8ms/1 (time-sharing, process 126515)
+light/time-sharing-8ms/1: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.26 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     7.36 ms, 99% within    11.76 ms.   0.00% are late
+  Perception:              727 times, half of them within    27.31 ms, 99% within    28.73 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564279.220 to 1798564299.230
+
+### light/redirect-only/1 (redirect-only, process 126525)
+light/redirect-only/1: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.25 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.19 ms, 99% within    20.23 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     4.93 ms, 99% within     6.83 ms.   0.00% are late
+  Perception:              763 times, half of them within    25.32 ms, 99% within    27.82 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,off,,
+  Measured from 1798564306.633 to 1798564326.637
+
+### light/intra-sm/1 (redirect-only, process 126561)
+light/intra-sm/1: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.25 ms.   0.00% are late
+  Perception alone:         16 times, half of them within    62.77 ms, 99% within    62.80 ms. 100.00% are late
+  Rendering:              1201 times, half of them within     3.99 ms, 99% within     4.04 ms.   0.00% are late
+  Perception:              243 times, half of them within    81.77 ms, 99% within    81.88 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,intra-sm,0
+  Measured from 1798564334.049 to 1798564354.053
+
+### light/q4-one-sided/1 (q4-one-sided, process 126571)
+light/q4-one-sided/1: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.25 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     4.96 ms, 99% within     6.84 ms.   0.00% are late
+  Perception:              764 times, half of them within    25.29 ms, 99% within    27.84 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798564361.460 to 1798564381.466
+
+### light/q2/1 (q2, process 126583)
+light/q2/1: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     3.96 ms, 99% within     3.98 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     5.29 ms, 99% within     5.36 ms.   0.00% are late
+  Perception:              768 times, half of them within    25.48 ms, 99% within    27.13 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798564388.845 to 1798564408.850
+  [1798564382.293] Isolating CUDA from graphics on GA10B at igpu0
+  [1798564382.293] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564385.878] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798564409.540] Stopped. Graphics can use all TPCs again.
+
+### light/q3/1 (q3, process 126599)
+light/q3/1: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     3.95 ms, 99% within     3.97 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     7.78 ms, 99% within     7.86 ms.   0.00% are late
+  Perception:              750 times, half of them within    25.65 ms, 99% within    27.66 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798564416.745 to 1798564436.753
+  [1798564410.180] Isolating CUDA from graphics on GA10B at igpu0
+  [1798564410.180] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564413.776] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798564437.431] Stopped. Graphics can use all TPCs again.
+
+### light/q4/1 (q4, process 126613)
+light/q4/1: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     3.96 ms, 99% within     3.98 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.18 ms, 99% within    20.22 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     7.84 ms, 99% within     7.96 ms.   0.00% are late
+  Perception:              805 times, half of them within    23.94 ms, 99% within    25.63 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798564444.630 to 1798564464.638
+  [1798564438.071] Isolating CUDA from graphics on GA10B at igpu0
+  [1798564438.071] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564441.663] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798564465.320] Stopped. Graphics can use all TPCs again.
+
+### medium/time-sharing/1 (time-sharing, process 126625)
+medium/time-sharing/1: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     6.67 ms, 99% within     6.70 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.19 ms, 99% within    20.22 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     9.74 ms, 99% within    11.10 ms.   0.00% are late
+  Perception:              570 times, half of them within    34.12 ms, 99% within    39.50 ms.  74.74% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564472.562 to 1798564492.572
+
+### medium/time-sharing-high-medium/1 (time-sharing, process 126635)
+medium/time-sharing-high-medium/1: 59.88 frames/s
+  Rendering alone:          61 times, half of them within     6.67 ms, 99% within     6.70 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    37.70 ms, 99% within    57.34 ms. 100.00% are late
+  Perception:              600 times, half of them within    32.64 ms, 99% within    32.75 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564500.003 to 1798564520.062
+
+### medium/time-sharing-high-high/1 (time-sharing, process 126647)
+medium/time-sharing-high-high/1: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.72 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     9.73 ms, 99% within    11.05 ms.   0.00% are late
+  Perception:              569 times, half of them within    34.14 ms, 99% within    39.51 ms.  76.45% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564527.444 to 1798564547.454
+
+### medium/time-sharing-3ms/1 (time-sharing, process 126657)
+medium/time-sharing-3ms/1: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.72 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    10.89 ms, 99% within    12.98 ms.   0.00% are late
+  Perception:              570 times, half of them within    34.02 ms, 99% within    39.68 ms.  69.65% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564554.860 to 1798564574.871
+
+### medium/time-sharing-4ms/1 (time-sharing, process 126667)
+medium/time-sharing-4ms/1: 60.01 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.28 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    12.84 ms, 99% within    14.98 ms.   0.00% are late
+  Perception:              579 times, half of them within    33.00 ms, 99% within    39.69 ms.  35.75% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564582.300 to 1798564602.315
+
+### medium/time-sharing-5ms/1 (time-sharing, process 126677)
+medium/time-sharing-5ms/1: 59.43 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within   112.13 ms, 99% within   204.94 ms. 100.00% are late
+  Perception:              600 times, half of them within    32.88 ms, 99% within    33.00 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564609.742 to 1798564629.949
+
+### medium/time-sharing-6ms/1 (time-sharing, process 126691)
+medium/time-sharing-6ms/1: 59.47 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.72 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within   105.75 ms, 99% within   192.28 ms. 100.00% are late
+  Perception:              600 times, half of them within    32.83 ms, 99% within    33.02 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564637.387 to 1798564657.582
+
+### medium/time-sharing-8ms/1 (time-sharing, process 126701)
+medium/time-sharing-8ms/1: 59.95 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.23 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    24.85 ms, 99% within    31.96 ms. 100.00% are late
+  Perception:              600 times, half of them within    32.60 ms, 99% within    32.71 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564664.982 to 1798564685.015
+
+### medium/redirect-only/1 (redirect-only, process 126711)
+medium/redirect-only/1: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.72 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     7.41 ms, 99% within    10.00 ms.   0.00% are late
+  Perception:              618 times, half of them within    31.94 ms, 99% within    32.78 ms.   0.32% are late
+  0 results were wrong
+  Culkan: active,8,off,,
+  Measured from 1798564692.447 to 1798564712.453
+
+### medium/intra-sm/1 (redirect-only, process 126721)
+medium/intra-sm/1: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.72 ms.   0.00% are late
+  Perception alone:         16 times, half of them within    62.75 ms, 99% within    62.79 ms. 100.00% are late
+  Rendering:              1201 times, half of them within     6.45 ms, 99% within     6.52 ms.   0.00% are late
+  Perception:              200 times, half of them within    99.22 ms, 99% within    99.43 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,intra-sm,0
+  Measured from 1798564719.868 to 1798564739.875
+
+### medium/q4-one-sided/1 (q4-one-sided, process 126731)
+medium/q4-one-sided/1: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.72 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.28 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     7.30 ms, 99% within     9.99 ms.   0.00% are late
+  Perception:              617 times, half of them within    32.06 ms, 99% within    32.79 ms.   0.49% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798564747.353 to 1798564767.360
+
+### medium/q2/1 (q2, process 126743)
+medium/q2/1: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     6.40 ms, 99% within     6.45 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.23 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     8.55 ms, 99% within     8.64 ms.   0.00% are late
+  Perception:              649 times, half of them within    30.80 ms, 99% within    31.49 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798564774.753 to 1798564794.761
+  [1798564768.183] Isolating CUDA from graphics on GA10B at igpu0
+  [1798564768.183] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564771.768] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798564795.452] Stopped. Graphics can use all TPCs again.
+
+### medium/q3/1 (q3, process 126758)
+medium/q3/1: 60.01 frames/s
+  Rendering alone:          61 times, half of them within     6.41 ms, 99% within     6.44 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.19 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    12.60 ms, 99% within    12.69 ms.   0.00% are late
+  Perception:              600 times, half of them within    32.56 ms, 99% within    32.63 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798564802.961 to 1798564822.973
+  [1798564796.392] Isolating CUDA from graphics on GA10B at igpu0
+  [1798564796.392] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564799.972] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798564823.653] Stopped. Graphics can use all TPCs again.
+
+### medium/q4/1 (q4, process 126772)
+medium/q4/1: 60.01 frames/s
+  Rendering alone:          61 times, half of them within     6.41 ms, 99% within     6.44 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    12.73 ms, 99% within    12.85 ms.   0.00% are late
+  Perception:              711 times, half of them within    27.10 ms, 99% within    28.85 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798564831.166 to 1798564851.178
+  [1798564824.593] Isolating CUDA from graphics on GA10B at igpu0
+  [1798564824.593] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564828.177] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798564851.875] Stopped. Graphics can use all TPCs again.
+
+### heavy/time-sharing/1 (time-sharing, process 126784)
+heavy/time-sharing/1: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     8.00 ms, 99% within     8.05 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.19 ms, 99% within    20.22 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    11.95 ms, 99% within    12.40 ms.   0.00% are late
+  Perception:              480 times, half of them within    37.06 ms, 99% within    44.94 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564859.412 to 1798564879.423
+
+### heavy/time-sharing-high-medium/1 (time-sharing, process 126794)
+heavy/time-sharing-high-medium/1: 55.59 frames/s
+  Rendering alone:          61 times, half of them within     8.00 ms, 99% within     8.04 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1201 times, half of them within   811.20 ms, 99% within  1588.97 ms. 100.00% are late
+  Perception:              600 times, half of them within    35.23 ms, 99% within    35.34 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564887.078 to 1798564908.683
+
+### heavy/time-sharing-high-high/1 (time-sharing, process 126804)
+heavy/time-sharing-high-high/1: 60.01 frames/s
+  Rendering alone:          61 times, half of them within     8.00 ms, 99% within     8.06 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    11.67 ms, 99% within    12.36 ms.   0.00% are late
+  Perception:              480 times, half of them within    37.10 ms, 99% within    44.98 ms.  99.79% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564916.094 to 1798564936.107
+
+### heavy/time-sharing-3ms/1 (time-sharing, process 126816)
+heavy/time-sharing-3ms/1: 60.01 frames/s
+  Rendering alone:          61 times, half of them within     8.00 ms, 99% within     8.04 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.19 ms, 99% within    20.21 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    12.12 ms, 99% within    14.39 ms.   0.00% are late
+  Perception:              480 times, half of them within    37.05 ms, 99% within    45.05 ms.  99.79% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564943.519 to 1798564963.532
+
+### heavy/time-sharing-4ms/1 (time-sharing, process 126826)
+heavy/time-sharing-4ms/1: 60.01 frames/s
+  Rendering alone:          61 times, half of them within     8.01 ms, 99% within     8.05 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    13.98 ms, 99% within    16.19 ms.   0.00% are late
+  Perception:              496 times, half of them within    36.96 ms, 99% within    43.69 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564970.941 to 1798564990.955
+
+### heavy/time-sharing-5ms/1 (time-sharing, process 126836)
+heavy/time-sharing-5ms/1: 55.11 frames/s
+  Rendering alone:          61 times, half of them within     8.00 ms, 99% within     8.07 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within   904.68 ms, 99% within  1773.60 ms. 100.00% are late
+  Perception:              600 times, half of them within    35.51 ms, 99% within    35.62 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798564998.638 to 1798565020.429
+
+### heavy/time-sharing-6ms/1 (time-sharing, process 126847)
+heavy/time-sharing-6ms/1: 55.16 frames/s
+  Rendering alone:          61 times, half of them within     8.01 ms, 99% within     8.05 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within   896.11 ms, 99% within  1754.85 ms. 100.00% are late
+  Perception:              600 times, half of them within    35.47 ms, 99% within    35.67 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798565028.100 to 1798565049.874
+
+### heavy/time-sharing-8ms/1 (time-sharing, process 126857)
+heavy/time-sharing-8ms/1: 55.45 frames/s
+  Rendering alone:          61 times, half of them within     8.00 ms, 99% within     8.05 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within   839.93 ms, 99% within  1643.92 ms. 100.00% are late
+  Perception:              600 times, half of them within    35.30 ms, 99% within    35.38 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798565057.518 to 1798565079.179
+
+### heavy/redirect-only/1 (redirect-only, process 126867)
+heavy/redirect-only/1: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     8.02 ms, 99% within     8.05 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     9.67 ms, 99% within    11.47 ms.   0.00% are late
+  Perception:              566 times, half of them within    34.38 ms, 99% within    41.68 ms.  61.48% are late
+  0 results were wrong
+  Culkan: active,8,off,,
+  Measured from 1798565086.576 to 1798565106.584
+
+### heavy/intra-sm/1 (redirect-only, process 126877)
+heavy/intra-sm/1: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     8.01 ms, 99% within     8.05 ms.   0.00% are late
+  Perception alone:         16 times, half of them within    62.77 ms, 99% within    62.80 ms. 100.00% are late
+  Rendering:              1201 times, half of them within     7.78 ms, 99% within     7.85 ms.   0.00% are late
+  Perception:              173 times, half of them within   115.03 ms, 99% within   115.25 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,intra-sm,0
+  Measured from 1798565114.006 to 1798565134.014
+
+### heavy/q4-one-sided/1 (q4-one-sided, process 126887)
+heavy/q4-one-sided/1: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     8.01 ms, 99% within     8.08 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     9.66 ms, 99% within    11.44 ms.   0.00% are late
+  Perception:              565 times, half of them within    34.46 ms, 99% within    41.69 ms.  65.13% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798565141.429 to 1798565161.440
+
+### heavy/q2/1 (q2, process 126899)
+heavy/q2/1: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     7.73 ms, 99% within     7.77 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    10.35 ms, 99% within    10.42 ms.   0.00% are late
+  Perception:              600 times, half of them within    32.57 ms, 99% within    33.15 ms.   0.33% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798565168.841 to 1798565188.851
+  [1798565162.267] Isolating CUDA from graphics on GA10B at igpu0
+  [1798565162.267] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798565165.853] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798565189.540] Stopped. Graphics can use all TPCs again.
+
+### heavy/q3/1 (q3, process 126913)
+heavy/q3/1: 60.00 frames/s
+  Rendering alone:          61 times, half of them within     7.74 ms, 99% within     7.77 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    15.23 ms, 99% within    15.36 ms.   0.00% are late
+  Perception:              551 times, half of them within    35.54 ms, 99% within    36.46 ms.  99.82% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798565196.752 to 1798565216.767
+  [1798565190.180] Isolating CUDA from graphics on GA10B at igpu0
+  [1798565190.180] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798565193.760] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798565217.457] Stopped. Graphics can use all TPCs again.
+
+### heavy/q4/1 (q4, process 126927)
+heavy/q4/1: 60.00 frames/s
+  Rendering alone:          61 times, half of them within     7.74 ms, 99% within     7.78 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    15.39 ms, 99% within    15.54 ms.   0.00% are late
+  Perception:              661 times, half of them within    29.51 ms, 99% within    30.12 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798565224.978 to 1798565244.994
+  [1798565218.398] Isolating CUDA from graphics on GA10B at igpu0
+  [1798565218.398] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798565221.987] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798565245.675] Stopped. Graphics can use all TPCs again.
+
+### light/time-sharing/2 (time-sharing, process 126941)
+light/time-sharing/2: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.25 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     4.36 ms, 99% within     4.69 ms.   0.00% are late
+  Perception:              720 times, half of them within    28.04 ms, 99% within    28.67 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798565253.187 to 1798565273.191
+
+### light/time-sharing-high-medium/2 (time-sharing, process 126951)
+light/time-sharing-high-medium/2: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.25 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     7.63 ms, 99% within    12.33 ms.   0.00% are late
+  Perception:              729 times, half of them within    27.25 ms, 99% within    28.74 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798565280.612 to 1798565300.618
+
+### light/time-sharing-high-high/2 (time-sharing, process 126961)
+light/time-sharing-high-high/2: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.25 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     4.34 ms, 99% within     4.70 ms.   0.00% are late
+  Perception:              720 times, half of them within    28.05 ms, 99% within    28.69 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798565308.008 to 1798565328.012
+
+### light/time-sharing-3ms/2 (time-sharing, process 126971)
+light/time-sharing-3ms/2: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.26 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.29 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     6.13 ms, 99% within     6.97 ms.   0.00% are late
+  Perception:              720 times, half of them within    27.78 ms, 99% within    28.77 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798565335.411 to 1798565355.415
+
+### light/time-sharing-4ms/2 (time-sharing, process 126982)
+light/time-sharing-4ms/2: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.24 ms, 99% within     4.26 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     5.82 ms, 99% within     8.09 ms.   0.00% are late
+  Perception:              727 times, half of them within    27.20 ms, 99% within    28.77 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798565362.833 to 1798565382.837
+
+### light/time-sharing-5ms/2 (time-sharing, process 126992)
+light/time-sharing-5ms/2: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.24 ms, 99% within     4.25 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     6.45 ms, 99% within     9.08 ms.   0.00% are late
+  Perception:              727 times, half of them within    27.28 ms, 99% within    28.79 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798565390.247 to 1798565410.252
+
+### light/time-sharing-6ms/2 (time-sharing, process 127003)
+light/time-sharing-6ms/2: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.26 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.28 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     6.36 ms, 99% within    10.04 ms.   0.00% are late
+  Perception:              720 times, half of them within    27.89 ms, 99% within    28.79 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798565417.648 to 1798565437.652
+
+### light/time-sharing-8ms/2 (time-sharing, process 127013)
+light/time-sharing-8ms/2: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.25 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     7.39 ms, 99% within    11.74 ms.   0.00% are late
+  Perception:              727 times, half of them within    27.31 ms, 99% within    28.74 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798565445.064 to 1798565465.075
+
+### light/redirect-only/2 (redirect-only, process 127023)
+light/redirect-only/2: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.25 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     4.96 ms, 99% within     6.82 ms.   0.00% are late
+  Perception:              763 times, half of them within    25.44 ms, 99% within    27.85 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,off,,
+  Measured from 1798565472.498 to 1798565492.505
+
+### light/intra-sm/2 (redirect-only, process 127034)
+light/intra-sm/2: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.25 ms.   0.00% are late
+  Perception alone:         16 times, half of them within    62.75 ms, 99% within    62.79 ms. 100.00% are late
+  Rendering:              1201 times, half of them within     3.99 ms, 99% within     4.03 ms.   0.00% are late
+  Perception:              243 times, half of them within    81.74 ms, 99% within    81.85 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,intra-sm,0
+  Measured from 1798565499.939 to 1798565519.943
+
+### light/q4-one-sided/2 (q4-one-sided, process 127044)
+light/q4-one-sided/2: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.26 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.19 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     4.97 ms, 99% within     6.84 ms.   0.00% are late
+  Perception:              764 times, half of them within    25.42 ms, 99% within    27.81 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798565527.371 to 1798565547.377
+
+### light/q2/2 (q2, process 127056)
+light/q2/2: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     3.96 ms, 99% within     3.97 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     5.29 ms, 99% within     5.36 ms.   0.00% are late
+  Perception:              768 times, half of them within    25.54 ms, 99% within    27.11 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798565554.759 to 1798565574.764
+  [1798565548.201] Isolating CUDA from graphics on GA10B at igpu0
+  [1798565548.201] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798565551.809] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798565575.450] Stopped. Graphics can use all TPCs again.
+
+### light/q3/2 (q3, process 127071)
+light/q3/2: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     3.96 ms, 99% within     3.98 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.18 ms, 99% within    20.22 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     7.77 ms, 99% within     7.85 ms.   0.00% are late
+  Perception:              750 times, half of them within    25.75 ms, 99% within    27.66 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798565582.648 to 1798565602.656
+  [1798565576.089] Isolating CUDA from graphics on GA10B at igpu0
+  [1798565576.089] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798565579.679] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798565603.332] Stopped. Graphics can use all TPCs again.
+
+### light/q4/2 (q4, process 127087)
+light/q4/2: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     3.95 ms, 99% within     3.98 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.23 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     7.84 ms, 99% within     7.96 ms.   0.00% are late
+  Perception:              806 times, half of them within    23.94 ms, 99% within    25.61 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798565610.527 to 1798565630.535
+  [1798565603.972] Isolating CUDA from graphics on GA10B at igpu0
+  [1798565603.972] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798565607.558] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798565631.231] Stopped. Graphics can use all TPCs again.
+
+### medium/time-sharing/2 (time-sharing, process 127099)
+medium/time-sharing/2: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     9.76 ms, 99% within    11.04 ms.   0.00% are late
+  Perception:              569 times, half of them within    34.13 ms, 99% within    39.54 ms.  76.80% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798565638.788 to 1798565658.798
+
+### medium/time-sharing-high-medium/2 (time-sharing, process 127109)
+medium/time-sharing-high-medium/2: 59.98 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    20.02 ms, 99% within    23.31 ms. 100.00% are late
+  Perception:              600 times, half of them within    32.60 ms, 99% within    32.71 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798565666.245 to 1798565686.268
+
+### medium/time-sharing-high-high/2 (time-sharing, process 127119)
+medium/time-sharing-high-high/2: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.72 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.26 ms, 99% within    20.29 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     9.76 ms, 99% within    11.05 ms.   0.00% are late
+  Perception:              569 times, half of them within    34.17 ms, 99% within    39.64 ms.  76.98% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798565693.654 to 1798565713.664
+
+### medium/time-sharing-3ms/2 (time-sharing, process 127129)
+medium/time-sharing-3ms/2: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.28 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    10.85 ms, 99% within    13.02 ms.   0.00% are late
+  Perception:              569 times, half of them within    34.05 ms, 99% within    39.69 ms.  68.54% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798565721.068 to 1798565741.078
+
+### medium/time-sharing-4ms/2 (time-sharing, process 127189)
+medium/time-sharing-4ms/2: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.73 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.29 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    12.83 ms, 99% within    15.03 ms.   0.00% are late
+  Perception:              579 times, half of them within    33.01 ms, 99% within    39.71 ms.  36.96% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798565748.493 to 1798565768.504
+
+### medium/time-sharing-5ms/2 (time-sharing, process 127200)
+medium/time-sharing-5ms/2: 59.41 frames/s
+  Rendering alone:          61 times, half of them within     6.69 ms, 99% within     6.72 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.28 ms.   0.00% are late
+  Rendering:              1201 times, half of them within   116.03 ms, 99% within   214.60 ms. 100.00% are late
+  Perception:              600 times, half of them within    32.89 ms, 99% within    33.03 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798565775.966 to 1798565796.182
+
+### medium/time-sharing-6ms/2 (time-sharing, process 127210)
+medium/time-sharing-6ms/2: 59.40 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1201 times, half of them within   116.97 ms, 99% within   214.71 ms. 100.00% are late
+  Perception:              600 times, half of them within    32.86 ms, 99% within    33.04 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798565803.632 to 1798565823.850
+
+### medium/time-sharing-8ms/2 (time-sharing, process 127220)
+medium/time-sharing-8ms/2: 59.85 frames/s
+  Rendering alone:          61 times, half of them within     6.69 ms, 99% within     6.72 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    41.36 ms, 99% within    66.11 ms. 100.00% are late
+  Perception:              600 times, half of them within    32.65 ms, 99% within    32.74 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798565831.267 to 1798565851.334
+
+### medium/redirect-only/2 (redirect-only, process 127236)
+medium/redirect-only/2: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     7.13 ms, 99% within     9.99 ms.   0.00% are late
+  Perception:              616 times, half of them within    32.15 ms, 99% within    32.84 ms.   0.81% are late
+  0 results were wrong
+  Culkan: active,8,off,,
+  Measured from 1798565858.702 to 1798565878.711
+
+### medium/intra-sm/2 (redirect-only, process 127323)
+medium/intra-sm/2: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.71 ms.   0.00% are late
+  Perception alone:         16 times, half of them within    62.72 ms, 99% within    62.76 ms. 100.00% are late
+  Rendering:              1201 times, half of them within     6.45 ms, 99% within     6.51 ms.   0.00% are late
+  Perception:              200 times, half of them within    99.20 ms, 99% within    99.39 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,intra-sm,0
+  Measured from 1798565886.164 to 1798565906.170
+
+### medium/q4-one-sided/2 (q4-one-sided, process 127337)
+medium/q4-one-sided/2: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     7.18 ms, 99% within     9.99 ms.   0.00% are late
+  Perception:              617 times, half of them within    32.04 ms, 99% within    32.83 ms.   0.81% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798565913.646 to 1798565933.652
+
+### medium/q2/2 (q2, process 127349)
+medium/q2/2: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     6.41 ms, 99% within     6.44 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     8.56 ms, 99% within     8.64 ms.   0.00% are late
+  Perception:              647 times, half of them within    30.82 ms, 99% within    31.51 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798565941.026 to 1798565961.035
+  [1798565934.470] Isolating CUDA from graphics on GA10B at igpu0
+  [1798565934.470] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798565938.041] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798565961.712] Stopped. Graphics can use all TPCs again.
+
+### medium/q3/2 (q3, process 127363)
+medium/q3/2: 60.01 frames/s
+  Rendering alone:          61 times, half of them within     6.41 ms, 99% within     6.44 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    12.61 ms, 99% within    12.70 ms.   0.00% are late
+  Perception:              600 times, half of them within    32.56 ms, 99% within    32.63 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798565968.924 to 1798565988.937
+  [1798565962.352] Isolating CUDA from graphics on GA10B at igpu0
+  [1798565962.352] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798565965.936] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798565989.616] Stopped. Graphics can use all TPCs again.
+
+### medium/q4/2 (q4, process 127404)
+medium/q4/2: 60.01 frames/s
+  Rendering alone:          61 times, half of them within     6.42 ms, 99% within     6.45 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    12.76 ms, 99% within    12.87 ms.   0.00% are late
+  Perception:              712 times, half of them within    27.13 ms, 99% within    28.80 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798565996.828 to 1798566016.840
+  [1798565990.256] Isolating CUDA from graphics on GA10B at igpu0
+  [1798565990.256] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798565993.839] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798566017.532] Stopped. Graphics can use all TPCs again.
+
+### heavy/time-sharing/2 (time-sharing, process 127441)
+heavy/time-sharing/2: 60.01 frames/s
+  Rendering alone:          61 times, half of them within     8.01 ms, 99% within     8.05 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    12.16 ms, 99% within    12.44 ms.   0.00% are late
+  Perception:              480 times, half of them within    37.10 ms, 99% within    45.06 ms.  99.79% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566025.049 to 1798566045.062
+
+### heavy/time-sharing-high-medium/2 (time-sharing, process 127539)
+heavy/time-sharing-high-medium/2: 55.55 frames/s
+  Rendering alone:          61 times, half of them within     8.01 ms, 99% within     8.04 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within   820.12 ms, 99% within  1602.87 ms. 100.00% are late
+  Perception:              600 times, half of them within    35.25 ms, 99% within    35.35 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566052.731 to 1798566074.351
+
+### heavy/time-sharing-high-high/2 (time-sharing, process 127565)
+heavy/time-sharing-high-high/2: 60.01 frames/s
+  Rendering alone:          61 times, half of them within     7.75 ms, 99% within     8.04 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    12.13 ms, 99% within    12.42 ms.   0.00% are late
+  Perception:              480 times, half of them within    37.15 ms, 99% within    45.00 ms.  99.79% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566081.742 to 1798566101.754
+
+### heavy/time-sharing-3ms/2 (time-sharing, process 127593)
+heavy/time-sharing-3ms/2: 60.01 frames/s
+  Rendering alone:          61 times, half of them within     8.00 ms, 99% within     8.04 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.19 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    12.10 ms, 99% within    14.39 ms.   0.00% are late
+  Perception:              480 times, half of them within    37.06 ms, 99% within    45.04 ms.  99.79% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566109.182 to 1798566129.195
+
+### heavy/time-sharing-4ms/2 (time-sharing, process 127643)
+heavy/time-sharing-4ms/2: 60.01 frames/s
+  Rendering alone:          61 times, half of them within     8.01 ms, 99% within     8.05 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    13.96 ms, 99% within    16.20 ms.   0.00% are late
+  Perception:              496 times, half of them within    37.02 ms, 99% within    43.69 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566136.602 to 1798566156.615
+
+### heavy/time-sharing-5ms/2 (time-sharing, process 127671)
+heavy/time-sharing-5ms/2: 55.03 frames/s
+  Rendering alone:          61 times, half of them within     8.01 ms, 99% within     8.04 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.25 ms, 99% within    20.30 ms.   0.00% are late
+  Rendering:              1201 times, half of them within   921.95 ms, 99% within  1806.67 ms. 100.00% are late
+  Perception:              600 times, half of them within    35.57 ms, 99% within    35.69 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566164.284 to 1798566186.108
+
+### heavy/time-sharing-6ms/2 (time-sharing, process 127699)
+heavy/time-sharing-6ms/2: 54.99 frames/s
+  Rendering alone:          61 times, half of them within     8.01 ms, 99% within     8.04 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.25 ms, 99% within    20.28 ms.   0.00% are late
+  Rendering:              1201 times, half of them within   931.25 ms, 99% within  1822.84 ms. 100.00% are late
+  Perception:              600 times, half of them within    35.61 ms, 99% within    35.72 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566193.788 to 1798566215.630
+
+### heavy/time-sharing-8ms/2 (time-sharing, process 127728)
+heavy/time-sharing-8ms/2: 55.40 frames/s
+  Rendering alone:          61 times, half of them within     8.01 ms, 99% within     8.04 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.25 ms, 99% within    20.30 ms.   0.00% are late
+  Rendering:              1201 times, half of them within   849.97 ms, 99% within  1663.52 ms. 100.00% are late
+  Perception:              600 times, half of them within    35.32 ms, 99% within    35.42 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566223.275 to 1798566244.956
+
+### heavy/redirect-only/2 (redirect-only, process 127753)
+heavy/redirect-only/2: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     8.01 ms, 99% within     8.04 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.28 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     9.65 ms, 99% within    11.44 ms.   0.00% are late
+  Perception:              565 times, half of them within    34.48 ms, 99% within    41.70 ms.  64.60% are late
+  0 results were wrong
+  Culkan: active,8,off,,
+  Measured from 1798566252.358 to 1798566272.368
+
+### heavy/intra-sm/2 (redirect-only, process 127781)
+heavy/intra-sm/2: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     8.01 ms, 99% within     8.05 ms.   0.00% are late
+  Perception alone:         16 times, half of them within    62.75 ms, 99% within    62.84 ms. 100.00% are late
+  Rendering:              1201 times, half of them within     7.77 ms, 99% within     7.85 ms.   0.00% are late
+  Perception:              173 times, half of them within   115.08 ms, 99% within   115.23 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,intra-sm,0
+  Measured from 1798566279.805 to 1798566299.813
+
+### heavy/q4-one-sided/2 (q4-one-sided, process 127806)
+heavy/q4-one-sided/2: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     8.01 ms, 99% within     8.04 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     9.50 ms, 99% within    11.44 ms.   0.00% are late
+  Perception:              565 times, half of them within    34.46 ms, 99% within    41.56 ms.  64.07% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798566307.226 to 1798566327.234
+
+### heavy/q2/2 (q2, process 127836)
+heavy/q2/2: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     7.72 ms, 99% within     7.76 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    10.34 ms, 99% within    10.41 ms.   0.00% are late
+  Perception:              600 times, half of them within    32.57 ms, 99% within    33.12 ms.   0.17% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798566334.654 to 1798566354.664
+  [1798566328.062] Isolating CUDA from graphics on GA10B at igpu0
+  [1798566328.062] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566331.667] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798566355.358] Stopped. Graphics can use all TPCs again.
+
+### heavy/q3/2 (q3, process 127868)
+heavy/q3/2: 60.00 frames/s
+  Rendering alone:          61 times, half of them within     7.73 ms, 99% within     7.77 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    15.24 ms, 99% within    15.35 ms.   0.00% are late
+  Perception:              551 times, half of them within    35.53 ms, 99% within    36.41 ms.  99.82% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798566362.555 to 1798566382.570
+  [1798566355.998] Isolating CUDA from graphics on GA10B at igpu0
+  [1798566355.998] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566359.562] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798566383.262] Stopped. Graphics can use all TPCs again.
+
+### heavy/q4/2 (q4, process 127899)
+heavy/q4/2: 60.00 frames/s
+  Rendering alone:          61 times, half of them within     7.74 ms, 99% within     7.78 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    15.38 ms, 99% within    15.54 ms.   0.00% are late
+  Perception:              662 times, half of them within    29.50 ms, 99% within    30.13 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798566390.484 to 1798566410.499
+  [1798566383.902] Isolating CUDA from graphics on GA10B at igpu0
+  [1798566383.902] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566387.491] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798566411.181] Stopped. Graphics can use all TPCs again.
+
+### light/time-sharing/3 (time-sharing, process 127930)
+light/time-sharing/3: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.24 ms, 99% within     4.26 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     4.34 ms, 99% within     4.69 ms.   0.00% are late
+  Perception:              720 times, half of them within    28.03 ms, 99% within    28.66 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566418.407 to 1798566438.411
+
+### light/time-sharing-high-medium/3 (time-sharing, process 127956)
+light/time-sharing-high-medium/3: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.26 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     7.69 ms, 99% within    12.35 ms.   0.00% are late
+  Perception:              729 times, half of them within    27.32 ms, 99% within    28.76 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566445.836 to 1798566465.844
+
+### light/time-sharing-high-high/3 (time-sharing, process 127985)
+light/time-sharing-high-high/3: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.24 ms, 99% within     4.26 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     4.34 ms, 99% within     4.69 ms.   0.00% are late
+  Perception:              720 times, half of them within    28.00 ms, 99% within    28.67 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566473.259 to 1798566493.263
+
+### light/time-sharing-3ms/3 (time-sharing, process 128010)
+light/time-sharing-3ms/3: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.24 ms, 99% within     4.26 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     6.12 ms, 99% within     6.99 ms.   0.00% are late
+  Perception:              720 times, half of them within    27.83 ms, 99% within    28.76 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566500.680 to 1798566520.684
+
+### light/time-sharing-4ms/3 (time-sharing, process 128038)
+light/time-sharing-4ms/3: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.26 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     5.76 ms, 99% within     8.09 ms.   0.00% are late
+  Perception:              727 times, half of them within    27.20 ms, 99% within    28.78 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566528.113 to 1798566548.119
+
+### light/time-sharing-5ms/3 (time-sharing, process 128063)
+light/time-sharing-5ms/3: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     4.24 ms, 99% within     4.26 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     6.46 ms, 99% within     9.25 ms.   0.00% are late
+  Perception:              727 times, half of them within    27.26 ms, 99% within    28.77 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566555.566 to 1798566575.573
+
+### light/time-sharing-6ms/3 (time-sharing, process 128091)
+light/time-sharing-6ms/3: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.24 ms, 99% within     4.26 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     6.35 ms, 99% within    10.04 ms.   0.00% are late
+  Perception:              720 times, half of them within    27.92 ms, 99% within    28.77 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566582.988 to 1798566602.992
+
+### light/time-sharing-8ms/3 (time-sharing, process 128116)
+light/time-sharing-8ms/3: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     4.24 ms, 99% within     4.27 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     7.37 ms, 99% within    11.77 ms.   0.00% are late
+  Perception:              727 times, half of them within    27.31 ms, 99% within    28.74 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566610.392 to 1798566630.402
+
+### light/redirect-only/3 (redirect-only, process 128144)
+light/redirect-only/3: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.24 ms, 99% within     4.26 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     5.00 ms, 99% within     6.83 ms.   0.00% are late
+  Perception:              764 times, half of them within    25.43 ms, 99% within    27.82 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,off,,
+  Measured from 1798566637.806 to 1798566657.810
+
+### light/intra-sm/3 (redirect-only, process 128169)
+light/intra-sm/3: 60.04 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.25 ms.   0.00% are late
+  Perception alone:         16 times, half of them within    62.73 ms, 99% within    62.76 ms. 100.00% are late
+  Rendering:              1201 times, half of them within     4.00 ms, 99% within     4.04 ms.   0.00% are late
+  Perception:              243 times, half of them within    81.69 ms, 99% within    81.81 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,intra-sm,0
+  Measured from 1798566665.242 to 1798566685.246
+
+### light/q4-one-sided/3 (q4-one-sided, process 128194)
+light/q4-one-sided/3: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     4.23 ms, 99% within     4.26 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.25 ms, 99% within    20.28 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     4.97 ms, 99% within     6.85 ms.   0.00% are late
+  Perception:              762 times, half of them within    25.43 ms, 99% within    27.86 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798566692.627 to 1798566712.632
+
+### light/q2/3 (q2, process 128225)
+light/q2/3: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     3.96 ms, 99% within     3.99 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     5.29 ms, 99% within     5.37 ms.   0.00% are late
+  Perception:              767 times, half of them within    25.48 ms, 99% within    27.13 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798566719.994 to 1798566739.999
+  [1798566713.452] Isolating CUDA from graphics on GA10B at igpu0
+  [1798566713.452] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566717.027] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798566740.673] Stopped. Graphics can use all TPCs again.
+
+### light/q3/3 (q3, process 128257)
+light/q3/3: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     3.95 ms, 99% within     3.97 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.28 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     7.78 ms, 99% within     7.88 ms.   0.00% are late
+  Perception:              749 times, half of them within    26.30 ms, 99% within    27.68 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798566748.198 to 1798566768.206
+  [1798566741.613] Isolating CUDA from graphics on GA10B at igpu0
+  [1798566741.613] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566745.231] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798566768.880] Stopped. Graphics can use all TPCs again.
+
+### light/q4/3 (q4, process 128286)
+light/q4/3: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     3.96 ms, 99% within     3.98 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     7.84 ms, 99% within     7.95 ms.   0.00% are late
+  Perception:              802 times, half of them within    23.94 ms, 99% within    25.65 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798566776.085 to 1798566796.093
+  [1798566769.520] Isolating CUDA from graphics on GA10B at igpu0
+  [1798566769.520] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798566773.117] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798566796.779] Stopped. Graphics can use all TPCs again.
+
+### medium/time-sharing/3 (time-sharing, process 128323)
+medium/time-sharing/3: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.25 ms, 99% within    20.29 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     9.77 ms, 99% within    11.04 ms.   0.00% are late
+  Perception:              568 times, half of them within    34.13 ms, 99% within    39.55 ms.  78.17% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566804.288 to 1798566824.297
+
+### medium/time-sharing-high-medium/3 (time-sharing, process 128349)
+medium/time-sharing-high-medium/3: 59.95 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    25.83 ms, 99% within    33.60 ms.  99.50% are late
+  Perception:              600 times, half of them within    32.61 ms, 99% within    32.72 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566831.734 to 1798566851.768
+
+### medium/time-sharing-high-high/3 (time-sharing, process 128378)
+medium/time-sharing-high-high/3: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     9.75 ms, 99% within    11.06 ms.   0.00% are late
+  Perception:              569 times, half of them within    34.13 ms, 99% within    39.53 ms.  77.68% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566859.150 to 1798566879.161
+
+### medium/time-sharing-3ms/3 (time-sharing, process 128403)
+medium/time-sharing-3ms/3: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.72 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    10.81 ms, 99% within    12.98 ms.   0.00% are late
+  Perception:              568 times, half of them within    34.24 ms, 99% within    39.71 ms.  68.84% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566886.564 to 1798566906.573
+
+### medium/time-sharing-4ms/3 (time-sharing, process 128431)
+medium/time-sharing-4ms/3: 60.01 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    12.81 ms, 99% within    15.02 ms.   0.00% are late
+  Perception:              579 times, half of them within    32.98 ms, 99% within    39.68 ms.  35.92% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566913.961 to 1798566933.975
+
+### medium/time-sharing-5ms/3 (time-sharing, process 128456)
+medium/time-sharing-5ms/3: 59.43 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.72 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within   111.92 ms, 99% within   206.28 ms. 100.00% are late
+  Perception:              600 times, half of them within    32.87 ms, 99% within    33.01 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566941.393 to 1798566961.601
+
+### medium/time-sharing-6ms/3 (time-sharing, process 128485)
+medium/time-sharing-6ms/3: 59.38 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.72 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within   120.53 ms, 99% within   221.92 ms. 100.00% are late
+  Perception:              600 times, half of them within    32.89 ms, 99% within    33.04 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566969.049 to 1798566989.274
+
+### medium/time-sharing-8ms/3 (time-sharing, process 128510)
+medium/time-sharing-8ms/3: 59.84 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.72 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    44.52 ms, 99% within    69.83 ms. 100.00% are late
+  Perception:              600 times, half of them within    32.65 ms, 99% within    32.73 ms.   0.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798566996.693 to 1798567016.764
+
+### medium/redirect-only/3 (redirect-only, process 128538)
+medium/redirect-only/3: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.27 ms, 99% within    20.33 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     7.25 ms, 99% within     9.97 ms.   0.00% are late
+  Perception:              616 times, half of them within    32.10 ms, 99% within    32.86 ms.   0.97% are late
+  0 results were wrong
+  Culkan: active,8,off,,
+  Measured from 1798567024.153 to 1798567044.160
+
+### medium/intra-sm/3 (redirect-only, process 128563)
+medium/intra-sm/3: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.72 ms.   0.00% are late
+  Perception alone:         16 times, half of them within    62.78 ms, 99% within    62.81 ms. 100.00% are late
+  Rendering:              1201 times, half of them within     6.45 ms, 99% within     6.51 ms.   0.00% are late
+  Perception:              200 times, half of them within    99.21 ms, 99% within    99.42 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,intra-sm,0
+  Measured from 1798567051.591 to 1798567071.598
+
+### medium/q4-one-sided/3 (q4-one-sided, process 128591)
+medium/q4-one-sided/3: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.72 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.25 ms, 99% within    20.28 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     7.15 ms, 99% within     9.97 ms.   0.00% are late
+  Perception:              616 times, half of them within    32.11 ms, 99% within    32.82 ms.   0.81% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798567079.063 to 1798567099.070
+
+### medium/q2/3 (q2, process 128618)
+medium/q2/3: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     6.41 ms, 99% within     6.45 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     8.56 ms, 99% within     8.64 ms.   0.00% are late
+  Perception:              647 times, half of them within    30.82 ms, 99% within    31.50 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798567106.444 to 1798567126.452
+  [1798567099.890] Isolating CUDA from graphics on GA10B at igpu0
+  [1798567099.891] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567103.459] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798567127.135] Stopped. Graphics can use all TPCs again.
+
+### medium/q3/3 (q3, process 128650)
+medium/q3/3: 60.01 frames/s
+  Rendering alone:          61 times, half of them within     6.41 ms, 99% within     6.44 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.26 ms, 99% within    20.31 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    12.61 ms, 99% within    12.69 ms.   0.00% are late
+  Perception:              600 times, half of them within    32.56 ms, 99% within    32.65 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798567134.338 to 1798567154.351
+  [1798567127.776] Isolating CUDA from graphics on GA10B at igpu0
+  [1798567127.776] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567131.351] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798567155.031] Stopped. Graphics can use all TPCs again.
+
+### medium/q4/3 (q4, process 128679)
+medium/q4/3: 60.01 frames/s
+  Rendering alone:          61 times, half of them within     6.41 ms, 99% within     6.44 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.19 ms, 99% within    20.23 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    12.74 ms, 99% within    12.86 ms.   0.00% are late
+  Perception:              712 times, half of them within    27.10 ms, 99% within    28.80 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798567162.547 to 1798567182.560
+  [1798567155.972] Isolating CUDA from graphics on GA10B at igpu0
+  [1798567155.972] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567159.559] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798567183.248] Stopped. Graphics can use all TPCs again.
+
+### heavy/time-sharing/3 (time-sharing, process 128709)
+heavy/time-sharing/3: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     8.01 ms, 99% within     8.06 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    11.36 ms, 99% within    12.34 ms.   0.00% are late
+  Perception:              480 times, half of them within    37.07 ms, 99% within    44.98 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798567190.485 to 1798567210.496
+
+### heavy/time-sharing-high-medium/3 (time-sharing, process 128735)
+heavy/time-sharing-high-medium/3: 55.43 frames/s
+  Rendering alone:          61 times, half of them within     8.00 ms, 99% within     8.04 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.28 ms.   0.00% are late
+  Rendering:              1201 times, half of them within   843.25 ms, 99% within  1651.67 ms. 100.00% are late
+  Perception:              600 times, half of them within    35.31 ms, 99% within    35.42 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798567218.179 to 1798567239.847
+
+### heavy/time-sharing-high-high/3 (time-sharing, process 128763)
+heavy/time-sharing-high-high/3: 60.01 frames/s
+  Rendering alone:          61 times, half of them within     8.01 ms, 99% within     8.04 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.29 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    11.21 ms, 99% within    12.35 ms.   0.00% are late
+  Perception:              480 times, half of them within    37.08 ms, 99% within    45.00 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798567247.252 to 1798567267.265
+
+### heavy/time-sharing-3ms/3 (time-sharing, process 128791)
+heavy/time-sharing-3ms/3: 60.01 frames/s
+  Rendering alone:          61 times, half of them within     8.00 ms, 99% within     8.03 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    12.10 ms, 99% within    14.38 ms.   0.00% are late
+  Perception:              480 times, half of them within    37.06 ms, 99% within    45.05 ms.  99.79% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798567274.700 to 1798567294.713
+
+### heavy/time-sharing-4ms/3 (time-sharing, process 128816)
+heavy/time-sharing-4ms/3: 60.01 frames/s
+  Rendering alone:          61 times, half of them within     8.00 ms, 99% within     8.05 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.29 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    13.96 ms, 99% within    16.21 ms.   0.00% are late
+  Perception:              496 times, half of them within    37.02 ms, 99% within    43.67 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798567302.126 to 1798567322.140
+
+### heavy/time-sharing-5ms/3 (time-sharing, process 128844)
+heavy/time-sharing-5ms/3: 55.13 frames/s
+  Rendering alone:          61 times, half of them within     8.01 ms, 99% within     8.05 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within   903.05 ms, 99% within  1767.65 ms. 100.00% are late
+  Perception:              600 times, half of them within    35.51 ms, 99% within    35.63 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798567329.819 to 1798567351.604
+
+### heavy/time-sharing-6ms/3 (time-sharing, process 128873)
+heavy/time-sharing-6ms/3: 55.05 frames/s
+  Rendering alone:          61 times, half of them within     8.00 ms, 99% within     8.04 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within   920.18 ms, 99% within  1799.34 ms. 100.00% are late
+  Perception:              600 times, half of them within    35.54 ms, 99% within    35.72 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798567359.292 to 1798567381.110
+
+### heavy/time-sharing-8ms/3 (time-sharing, process 128901)
+heavy/time-sharing-8ms/3: 55.45 frames/s
+  Rendering alone:          61 times, half of them within     8.00 ms, 99% within     8.03 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within   839.15 ms, 99% within  1643.20 ms. 100.00% are late
+  Perception:              600 times, half of them within    35.30 ms, 99% within    35.39 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798567388.768 to 1798567410.428
+
+### heavy/redirect-only/3 (redirect-only, process 128927)
+heavy/redirect-only/3: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     8.00 ms, 99% within     8.04 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     9.54 ms, 99% within    11.46 ms.   0.00% are late
+  Perception:              564 times, half of them within    34.44 ms, 99% within    41.67 ms.  68.26% are late
+  0 results were wrong
+  Culkan: active,8,off,,
+  Measured from 1798567417.848 to 1798567437.856
+
+### heavy/intra-sm/3 (redirect-only, process 128955)
+heavy/intra-sm/3: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     7.99 ms, 99% within     8.04 ms.   0.00% are late
+  Perception alone:         16 times, half of them within    62.76 ms, 99% within    62.82 ms. 100.00% are late
+  Rendering:              1201 times, half of them within     7.77 ms, 99% within     7.85 ms.   0.00% are late
+  Perception:              174 times, half of them within   114.99 ms, 99% within   115.14 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,intra-sm,0
+  Measured from 1798567445.274 to 1798567465.282
+
+### heavy/q4-one-sided/3 (q4-one-sided, process 128980)
+heavy/q4-one-sided/3: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     8.01 ms, 99% within     8.05 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     9.75 ms, 99% within    11.45 ms.   0.00% are late
+  Perception:              565 times, half of them within    34.46 ms, 99% within    41.39 ms.  69.91% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798567472.735 to 1798567492.746
+
+### heavy/q2/3 (q2, process 129011)
+heavy/q2/3: 60.02 frames/s
+  Rendering alone:          61 times, half of them within     7.73 ms, 99% within     7.78 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.28 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    10.35 ms, 99% within    10.42 ms.   0.00% are late
+  Perception:              600 times, half of them within    32.57 ms, 99% within    33.18 ms.   0.50% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798567500.139 to 1798567520.149
+  [1798567493.573] Isolating CUDA from graphics on GA10B at igpu0
+  [1798567493.573] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567497.151] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798567520.844] Stopped. Graphics can use all TPCs again.
+
+### heavy/q3/3 (q3, process 129043)
+heavy/q3/3: 60.00 frames/s
+  Rendering alone:          61 times, half of them within     7.73 ms, 99% within     7.77 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    15.24 ms, 99% within    15.36 ms.   0.00% are late
+  Perception:              551 times, half of them within    35.53 ms, 99% within    36.42 ms.  99.82% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,3
+  Measured from 1798567528.375 to 1798567548.390
+  [1798567521.785] Isolating CUDA from graphics on GA10B at igpu0
+  [1798567521.785] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567525.384] Quota 3: graphics stays off CUDA's 3 TPCs.
+  [1798567549.084] Stopped. Graphics can use all TPCs again.
+
+### heavy/q4/3 (q4, process 129122)
+heavy/q4/3: 60.00 frames/s
+  Rendering alone:          61 times, half of them within     7.73 ms, 99% within     7.76 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    15.37 ms, 99% within    15.51 ms.   0.00% are late
+  Perception:              663 times, half of them within    29.48 ms, 99% within    30.10 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798567556.611 to 1798567576.626
+  [1798567550.025] Isolating CUDA from graphics on GA10B at igpu0
+  [1798567550.025] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567553.620] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798567577.320] Stopped. Graphics can use all TPCs again.
+
+### look/redirect-only/1 (redirect-only, process 129153)
+look/redirect-only/1: 60.03 frames/s
+  Rendering alone:          61 times, half of them within     6.68 ms, 99% within     6.70 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1201 times, half of them within     7.31 ms, 99% within    10.01 ms.   0.00% are late
+  Perception:              619 times, half of them within    31.94 ms, 99% within    32.84 ms.   0.97% are late
+  0 results were wrong
+  Culkan: active,8,off,,
+  Measured from 1798567584.849 to 1798567604.856
+Watching GA10B at igpu0
+Compute work and graphics both had TPCs in 855 of 1860 samples:
+
+   Quota  Compute TPCs   Share
+       4             4   98.5%
+       4             2    0.6%
+       4             1    0.5%
+       4             3    0.5%
+
+The quota works: most often, compute work had 4 TPCs.
+
+### without-beat-2000/time-sharing/1 (time-sharing, process 129180)
+without-beat-2000/time-sharing/1: 233.66 frames/s
+  Rendering alone:         500 times, half of them within     2.00 ms, 99% within     2.01 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              4674 times, half of them within     4.38 ms, 99% within     4.41 ms.   0.00% are late
+  Perception:              467 times, half of them within    42.02 ms, 99% within    42.17 ms.  99.79% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798567612.253 to 1798567632.256
+
+### without-beat-2000/q6-one-sided/1 (q6-one-sided, process 129208)
+without-beat-2000/q6-one-sided/1: 390.06 frames/s
+  Rendering alone:         499 times, half of them within     2.00 ms, 99% within     2.02 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.30 ms.   0.00% are late
+  Rendering:              7802 times, half of them within     2.38 ms, 99% within     3.89 ms.   0.00% are late
+  Perception:              286 times, half of them within    68.63 ms, 99% within    72.51 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798567639.679 to 1798567659.681
+
+### without-beat-2000/q2/1 (q2, process 129235)
+without-beat-2000/q2/1: 371.37 frames/s
+  Rendering alone:         499 times, half of them within     2.00 ms, 99% within     2.02 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              7428 times, half of them within     2.69 ms, 99% within     2.76 ms.   0.00% are late
+  Perception:              373 times, half of them within    52.86 ms, 99% within    53.27 ms.  99.73% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798567667.035 to 1798567687.037
+  [1798567660.496] Isolating CUDA from graphics on GA10B at igpu0
+  [1798567660.496] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567664.049] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798567687.726] Stopped. Graphics can use all TPCs again.
+
+### without-beat-2000/q4/1 (q4, process 129293)
+without-beat-2000/q4/1: 251.09 frames/s
+  Rendering alone:         499 times, half of them within     2.00 ms, 99% within     2.02 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.25 ms, 99% within    20.30 ms.   0.00% are late
+  Rendering:              5022 times, half of them within     3.98 ms, 99% within     4.07 ms.   0.00% are late
+  Perception:              639 times, half of them within    30.52 ms, 99% within    30.68 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798567694.925 to 1798567714.926
+  [1798567688.367] Isolating CUDA from graphics on GA10B at igpu0
+  [1798567688.367] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567691.940] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798567715.603] Stopped. Graphics can use all TPCs again.
+
+### without-beat-2000/q6/1 (q6, process 129322)
+without-beat-2000/q6/1: 127.22 frames/s
+  Rendering alone:         500 times, half of them within     2.00 ms, 99% within     2.01 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.28 ms.   0.00% are late
+  Rendering:              2545 times, half of them within     7.85 ms, 99% within     7.95 ms.   0.00% are late
+  Perception:              836 times, half of them within    23.14 ms, 99% within    23.20 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798567723.090 to 1798567743.096
+  [1798567716.544] Isolating CUDA from graphics on GA10B at igpu0
+  [1798567716.544] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567720.104] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798567743.777] Stopped. Graphics can use all TPCs again.
+
+### without-beat-4000/time-sharing/1 (time-sharing, process 129352)
+without-beat-4000/time-sharing/1: 162.11 frames/s
+  Rendering alone:         257 times, half of them within     3.89 ms, 99% within     3.91 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.26 ms, 99% within    20.30 ms.   0.00% are late
+  Rendering:              3243 times, half of them within     6.27 ms, 99% within     6.30 ms.   0.00% are late
+  Perception:              324 times, half of them within    60.91 ms, 99% within    61.08 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798567750.987 to 1798567770.992
+
+### without-beat-4000/q6-one-sided/1 (q6-one-sided, process 129378)
+without-beat-4000/q6-one-sided/1: 219.01 frames/s
+  Rendering alone:         257 times, half of them within     3.89 ms, 99% within     3.92 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.28 ms.   0.00% are late
+  Rendering:              4381 times, half of them within     4.37 ms, 99% within     6.49 ms.   0.00% are late
+  Perception:              186 times, half of them within   108.34 ms, 99% within   108.95 ms.  99.46% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798567778.371 to 1798567798.374
+
+### without-beat-4000/q2/1 (q2, process 129434)
+without-beat-4000/q2/1: 191.74 frames/s
+  Rendering alone:         257 times, half of them within     3.90 ms, 99% within     3.92 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.28 ms.   0.00% are late
+  Rendering:              3835 times, half of them within     5.21 ms, 99% within     5.28 ms.   0.00% are late
+  Perception:              363 times, half of them within    54.24 ms, 99% within    54.64 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798567805.745 to 1798567825.746
+  [1798567799.203] Isolating CUDA from graphics on GA10B at igpu0
+  [1798567799.203] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567802.760] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798567826.422] Stopped. Graphics can use all TPCs again.
+
+### without-beat-4000/q4/1 (q4, process 129466)
+without-beat-4000/q4/1: 128.16 frames/s
+  Rendering alone:         257 times, half of them within     3.90 ms, 99% within     3.92 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              2564 times, half of them within     7.80 ms, 99% within     7.93 ms.   0.00% are late
+  Perception:              637 times, half of them within    30.60 ms, 99% within    30.75 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798567833.894 to 1798567853.901
+  [1798567827.363] Isolating CUDA from graphics on GA10B at igpu0
+  [1798567827.363] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567830.907] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798567854.577] Stopped. Graphics can use all TPCs again.
+
+### without-beat-4000/q6/1 (q6, process 129495)
+without-beat-4000/q6/1: 64.85 frames/s
+  Rendering alone:         257 times, half of them within     3.90 ms, 99% within     3.92 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1298 times, half of them within    15.41 ms, 99% within    15.53 ms.   0.00% are late
+  Perception:              839 times, half of them within    23.09 ms, 99% within    23.14 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798567861.786 to 1798567881.801
+  [1798567855.217] Isolating CUDA from graphics on GA10B at igpu0
+  [1798567855.217] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567858.793] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798567882.492] Stopped. Graphics can use all TPCs again.
+
+### without-beat-8000/time-sharing/1 (time-sharing, process 129526)
+without-beat-8000/time-sharing/1: 81.61 frames/s
+  Rendering alone:         131 times, half of them within     7.67 ms, 99% within     7.70 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.19 ms, 99% within    20.23 ms.   0.00% are late
+  Rendering:              1633 times, half of them within    12.44 ms, 99% within    12.50 ms.   0.00% are late
+  Perception:              327 times, half of them within    60.49 ms, 99% within    60.65 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798567890.017 to 1798567910.028
+
+### without-beat-8000/q6-one-sided/1 (q6-one-sided, process 129551)
+without-beat-8000/q6-one-sided/1: 117.14 frames/s
+  Rendering alone:         131 times, half of them within     7.66 ms, 99% within     7.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.25 ms, 99% within    20.30 ms.   0.00% are late
+  Rendering:              2343 times, half of them within     8.28 ms, 99% within    10.53 ms.   0.00% are late
+  Perception:              122 times, half of them within   161.80 ms, 99% within   178.03 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798567917.439 to 1798567937.441
+
+### without-beat-8000/q2/1 (q2, process 129581)
+without-beat-8000/q2/1: 97.56 frames/s
+  Rendering alone:         131 times, half of them within     7.67 ms, 99% within     7.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1952 times, half of them within    10.25 ms, 99% within    10.33 ms.   0.00% are late
+  Perception:              359 times, half of them within    54.99 ms, 99% within    55.23 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798567944.809 to 1798567964.819
+  [1798567938.264] Isolating CUDA from graphics on GA10B at igpu0
+  [1798567938.264] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567941.824] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798567965.500] Stopped. Graphics can use all TPCs again.
+
+### without-beat-8000/q4/1 (q4, process 129610)
+without-beat-8000/q4/1: 65.27 frames/s
+  Rendering alone:         131 times, half of them within     7.67 ms, 99% within     7.70 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1306 times, half of them within    15.31 ms, 99% within    15.46 ms.   0.00% are late
+  Perception:              635 times, half of them within    30.71 ms, 99% within    30.81 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798567972.727 to 1798567992.736
+  [1798567966.140] Isolating CUDA from graphics on GA10B at igpu0
+  [1798567966.140] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567969.731] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798567993.417] Stopped. Graphics can use all TPCs again.
+
+### without-beat-8000/q6/1 (q6, process 129643)
+without-beat-8000/q6/1: 32.77 frames/s
+  Rendering alone:         131 times, half of them within     7.67 ms, 99% within     7.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:               656 times, half of them within    30.51 ms, 99% within    30.72 ms. 100.00% are late
+  Perception:              838 times, half of them within    23.10 ms, 99% within    23.15 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798568000.605 to 1798568020.622
+  [1798567994.057] Isolating CUDA from graphics on GA10B at igpu0
+  [1798567994.057] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798567997.611] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798568021.299] Stopped. Graphics can use all TPCs again.
+
+### without-beat-16000/time-sharing/1 (time-sharing, process 129674)
+without-beat-16000/time-sharing/1: 50.49 frames/s
+  Rendering alone:          66 times, half of them within    15.22 ms, 99% within    15.28 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1010 times, half of them within    19.98 ms, 99% within    20.08 ms. 100.00% are late
+  Perception:              202 times, half of them within    98.27 ms, 99% within    98.49 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798568028.840 to 1798568048.843
+
+### without-beat-16000/q6-one-sided/1 (q6-one-sided, process 129699)
+without-beat-16000/q6-one-sided/1: 61.26 frames/s
+  Rendering alone:          66 times, half of them within    15.21 ms, 99% within    15.29 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1226 times, half of them within    15.99 ms, 99% within    18.44 ms.  19.90% are late
+  Perception:               75 times, half of them within   261.04 ms, 99% within   305.36 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798568056.245 to 1798568076.257
+
+### without-beat-16000/q2/1 (q2, process 129730)
+without-beat-16000/q2/1: 49.22 frames/s
+  Rendering alone:          66 times, half of them within    15.21 ms, 99% within    15.29 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:               985 times, half of them within    20.31 ms, 99% within    20.45 ms. 100.00% are late
+  Perception:              357 times, half of them within    55.35 ms, 99% within    55.61 ms.  99.72% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798568083.632 to 1798568103.645
+  [1798568077.076] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568077.076] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568080.642] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798568104.340] Stopped. Graphics can use all TPCs again.
+
+### without-beat-16000/q4/1 (q4, process 129759)
+without-beat-16000/q4/1: 32.87 frames/s
+  Rendering alone:          66 times, half of them within    15.22 ms, 99% within    15.32 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:               658 times, half of them within    30.42 ms, 99% within    30.65 ms. 100.00% are late
+  Perception:              636 times, half of them within    30.70 ms, 99% within    30.80 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798568111.854 to 1798568131.874
+  [1798568105.281] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568105.281] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568108.838] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798568132.549] Stopped. Graphics can use all TPCs again.
+
+### without-beat-16000/q6/1 (q6, process 129791)
+without-beat-16000/q6/1: 16.47 frames/s
+  Rendering alone:          66 times, half of them within    15.21 ms, 99% within    15.29 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.19 ms, 99% within    20.22 ms.   0.00% are late
+  Rendering:               330 times, half of them within    60.71 ms, 99% within    61.10 ms. 100.00% are late
+  Perception:              841 times, half of them within    23.06 ms, 99% within    23.11 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798568139.794 to 1798568159.832
+  [1798568133.189] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568133.189] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568136.749] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798568160.512] Stopped. Graphics can use all TPCs again.
+
+### without-beat-8000/quota-without-sharing/1 (time-sharing, process 129818)
+without-beat-8000/quota-without-sharing/1: 81.55 frames/s
+  Rendering alone:         131 times, half of them within     7.66 ms, 99% within     7.70 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.29 ms.   0.00% are late
+  Rendering:              1632 times, half of them within    12.44 ms, 99% within    12.50 ms.   0.00% are late
+  Perception:              327 times, half of them within    60.53 ms, 99% within    60.67 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,active,inter-sm,6
+  Measured from 1798568168.054 to 1798568188.066
+
+### without-beat-2000/time-sharing/2 (time-sharing, process 129847)
+without-beat-2000/time-sharing/2: 233.64 frames/s
+  Rendering alone:         500 times, half of them within     2.00 ms, 99% within     2.02 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.28 ms.   0.00% are late
+  Rendering:              4673 times, half of them within     4.38 ms, 99% within     4.41 ms.   0.00% are late
+  Perception:              467 times, half of them within    42.02 ms, 99% within    42.18 ms.  99.79% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798568195.479 to 1798568215.480
+
+### without-beat-2000/q6-one-sided/2 (q6-one-sided, process 129872)
+without-beat-2000/q6-one-sided/2: 389.86 frames/s
+  Rendering alone:         500 times, half of them within     2.00 ms, 99% within     2.01 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              7798 times, half of them within     2.38 ms, 99% within     3.89 ms.   0.00% are late
+  Perception:              287 times, half of them within    68.60 ms, 99% within    72.45 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798568222.885 to 1798568242.887
+
+### without-beat-2000/q2/2 (q2, process 129905)
+without-beat-2000/q2/2: 372.00 frames/s
+  Rendering alone:         499 times, half of them within     2.00 ms, 99% within     2.01 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              7441 times, half of them within     2.68 ms, 99% within     2.76 ms.   0.00% are late
+  Perception:              372 times, half of them within    52.97 ms, 99% within    53.28 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798568250.249 to 1798568270.251
+  [1798568243.711] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568243.711] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568247.263] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798568270.930] Stopped. Graphics can use all TPCs again.
+
+### without-beat-2000/q4/2 (q4, process 129934)
+without-beat-2000/q4/2: 251.00 frames/s
+  Rendering alone:         499 times, half of them within     2.01 ms, 99% within     2.02 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.18 ms, 99% within    20.22 ms.   0.00% are late
+  Rendering:              5021 times, half of them within     3.98 ms, 99% within     4.07 ms.   0.00% are late
+  Perception:              640 times, half of them within    30.50 ms, 99% within    30.65 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798568278.413 to 1798568298.417
+  [1798568271.871] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568271.871] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568275.426] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798568299.101] Stopped. Graphics can use all TPCs again.
+
+### without-beat-2000/q6/2 (q6, process 129966)
+without-beat-2000/q6/2: 127.30 frames/s
+  Rendering alone:         499 times, half of them within     2.00 ms, 99% within     2.02 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              2546 times, half of them within     7.84 ms, 99% within     7.94 ms.   0.00% are late
+  Perception:              837 times, half of them within    23.12 ms, 99% within    23.17 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798568306.597 to 1798568326.598
+  [1798568300.042] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568300.042] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568303.610] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798568327.290] Stopped. Graphics can use all TPCs again.
+
+### without-beat-4000/time-sharing/2 (time-sharing, process 129996)
+without-beat-4000/time-sharing/2: 162.20 frames/s
+  Rendering alone:         257 times, half of them within     3.89 ms, 99% within     3.91 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              3245 times, half of them within     6.27 ms, 99% within     6.31 ms.   0.00% are late
+  Perception:              325 times, half of them within    60.88 ms, 99% within    61.08 ms.  99.69% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798568334.486 to 1798568354.491
+
+### without-beat-4000/q6-one-sided/2 (q6-one-sided, process 130021)
+without-beat-4000/q6-one-sided/2: 218.79 frames/s
+  Rendering alone:         257 times, half of them within     3.90 ms, 99% within     3.93 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              4376 times, half of them within     4.37 ms, 99% within     6.48 ms.   0.00% are late
+  Perception:              186 times, half of them within   108.15 ms, 99% within   109.02 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798568361.905 to 1798568381.906
+
+### without-beat-4000/q2/2 (q2, process 130051)
+without-beat-4000/q2/2: 191.54 frames/s
+  Rendering alone:         257 times, half of them within     3.90 ms, 99% within     3.92 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              3831 times, half of them within     5.21 ms, 99% within     5.29 ms.   0.00% are late
+  Perception:              364 times, half of them within    54.10 ms, 99% within    54.58 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798568389.273 to 1798568409.275
+  [1798568382.725] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568382.725] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568386.289] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798568409.952] Stopped. Graphics can use all TPCs again.
+
+### without-beat-4000/q4/2 (q4, process 130080)
+without-beat-4000/q4/2: 128.50 frames/s
+  Rendering alone:         257 times, half of them within     3.90 ms, 99% within     3.92 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              2571 times, half of them within     7.77 ms, 99% within     7.91 ms.   0.00% are late
+  Perception:              637 times, half of them within    30.64 ms, 99% within    30.77 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798568417.438 to 1798568437.446
+  [1798568410.893] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568410.893] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568414.447] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798568438.134] Stopped. Graphics can use all TPCs again.
+
+### without-beat-4000/q6/2 (q6, process 130112)
+without-beat-4000/q6/2: 64.84 frames/s
+  Rendering alone:         257 times, half of them within     3.90 ms, 99% within     3.92 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1297 times, half of them within    15.41 ms, 99% within    15.53 ms.   0.00% are late
+  Perception:              839 times, half of them within    23.09 ms, 99% within    23.15 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798568445.620 to 1798568465.622
+  [1798568439.076] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568439.076] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568442.627] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798568466.312] Stopped. Graphics can use all TPCs again.
+
+### without-beat-8000/time-sharing/2 (time-sharing, process 130140)
+without-beat-8000/time-sharing/2: 81.60 frames/s
+  Rendering alone:         131 times, half of them within     7.66 ms, 99% within     7.70 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1633 times, half of them within    12.44 ms, 99% within    12.50 ms.   0.00% are late
+  Perception:              327 times, half of them within    60.49 ms, 99% within    60.66 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798568473.532 to 1798568493.544
+
+### without-beat-8000/q6-one-sided/2 (q6-one-sided, process 130169)
+without-beat-8000/q6-one-sided/2: 117.16 frames/s
+  Rendering alone:         131 times, half of them within     7.67 ms, 99% within     7.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              2344 times, half of them within     8.27 ms, 99% within    10.53 ms.   0.00% are late
+  Perception:              122 times, half of them within   161.95 ms, 99% within   176.51 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798568500.947 to 1798568520.954
+
+### without-beat-8000/q2/2 (q2, process 130196)
+without-beat-8000/q2/2: 97.59 frames/s
+  Rendering alone:         131 times, half of them within     7.67 ms, 99% within     7.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.25 ms, 99% within    20.30 ms.   0.00% are late
+  Rendering:              1952 times, half of them within    10.24 ms, 99% within    10.33 ms.   0.00% are late
+  Perception:              359 times, half of them within    55.02 ms, 99% within    55.24 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798568528.327 to 1798568548.330
+  [1798568521.765] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568521.765] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568525.339] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798568549.011] Stopped. Graphics can use all TPCs again.
+
+### without-beat-8000/q4/2 (q4, process 130228)
+without-beat-8000/q4/2: 65.26 frames/s
+  Rendering alone:         131 times, half of them within     7.67 ms, 99% within     7.70 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1306 times, half of them within    15.32 ms, 99% within    15.48 ms.   0.00% are late
+  Perception:              636 times, half of them within    30.68 ms, 99% within    30.79 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798568556.244 to 1798568576.257
+  [1798568549.652] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568549.652] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568553.249] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798568576.932] Stopped. Graphics can use all TPCs again.
+
+### without-beat-8000/q6/2 (q6, process 130261)
+without-beat-8000/q6/2: 32.78 frames/s
+  Rendering alone:         131 times, half of them within     7.66 ms, 99% within     7.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:               656 times, half of them within    30.50 ms, 99% within    30.71 ms. 100.00% are late
+  Perception:              839 times, half of them within    23.08 ms, 99% within    23.13 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798568584.439 to 1798568604.453
+  [1798568577.874] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568577.874] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568581.445] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798568605.138] Stopped. Graphics can use all TPCs again.
+
+### without-beat-16000/time-sharing/2 (time-sharing, process 130315)
+without-beat-16000/time-sharing/2: 50.51 frames/s
+  Rendering alone:          66 times, half of them within    15.22 ms, 99% within    15.28 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1011 times, half of them within    19.97 ms, 99% within    20.08 ms. 100.00% are late
+  Perception:              202 times, half of them within    98.21 ms, 99% within    98.42 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,off,,
+  Measured from 1798568612.686 to 1798568632.701
+
+### without-beat-16000/q6-one-sided/2 (q6-one-sided, process 130343)
+without-beat-16000/q6-one-sided/2: 61.21 frames/s
+  Rendering alone:          66 times, half of them within    15.21 ms, 99% within    15.31 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1225 times, half of them within    15.99 ms, 99% within    18.44 ms.  19.84% are late
+  Perception:               75 times, half of them within   261.37 ms, 99% within   305.74 ms. 100.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798568640.120 to 1798568660.132
+
+### without-beat-16000/q2/2 (q2, process 130398)
+without-beat-16000/q2/2: 49.21 frames/s
+  Rendering alone:          66 times, half of them within    15.22 ms, 99% within    15.30 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:               985 times, half of them within    20.32 ms, 99% within    20.46 ms. 100.00% are late
+  Perception:              357 times, half of them within    55.33 ms, 99% within    55.59 ms.  99.72% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,2
+  Measured from 1798568667.502 to 1798568687.518
+  [1798568660.949] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568660.949] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568664.512] Quota 2: graphics stays off CUDA's 2 TPCs.
+  [1798568688.210] Stopped. Graphics can use all TPCs again.
+
+### without-beat-16000/q4/2 (q4, process 130459)
+without-beat-16000/q4/2: 32.85 frames/s
+  Rendering alone:          66 times, half of them within    15.21 ms, 99% within    15.28 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:               657 times, half of them within    30.44 ms, 99% within    30.65 ms. 100.00% are late
+  Perception:              636 times, half of them within    30.71 ms, 99% within    30.80 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798568695.413 to 1798568715.413
+  [1798568688.851] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568688.851] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568692.426] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798568716.104] Stopped. Graphics can use all TPCs again.
+
+### without-beat-16000/q6/2 (q6, process 130540)
+without-beat-16000/q6/2: 16.47 frames/s
+  Rendering alone:          66 times, half of them within    15.22 ms, 99% within    15.29 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:               330 times, half of them within    60.71 ms, 99% within    61.08 ms. 100.00% are late
+  Perception:              841 times, half of them within    23.06 ms, 99% within    23.11 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798568723.659 to 1798568743.696
+  [1798568717.046] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568717.046] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568720.614] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798568744.383] Stopped. Graphics can use all TPCs again.
+
+### without-beat-8000/quota-without-sharing/2 (time-sharing, process 130570)
+without-beat-8000/quota-without-sharing/2: 81.59 frames/s
+  Rendering alone:         131 times, half of them within     7.67 ms, 99% within     7.71 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.28 ms.   0.00% are late
+  Rendering:              1632 times, half of them within    12.44 ms, 99% within    12.50 ms.   0.00% are late
+  Perception:              327 times, half of them within    60.50 ms, 99% within    60.68 ms. 100.00% are late
+  0 results were wrong
+  Culkan: off,0,active,inter-sm,6
+  Measured from 1798568751.623 to 1798568771.624
+
+### light/q5/1 (q5, process 131113)
+light/q5/1: 60.00 frames/s
+  Rendering alone:          61 times, half of them within     3.96 ms, 99% within     3.98 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    15.34 ms, 99% within    15.47 ms.   0.00% are late
+  Perception:              766 times, half of them within    25.39 ms, 99% within    25.80 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798568782.996 to 1798568803.011
+  [1798568776.424] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568776.424] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568780.019] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798568803.694] Stopped. Graphics can use all TPCs again.
+
+### light/q6/1 (q6, process 131159)
+light/q6/1: 60.00 frames/s
+  Rendering alone:          61 times, half of them within     3.96 ms, 99% within     3.98 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.25 ms, 99% within    20.29 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    15.48 ms, 99% within    15.61 ms.   0.00% are late
+  Perception:              846 times, half of them within    22.89 ms, 99% within    23.08 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798568811.206 to 1798568831.222
+  [1798568804.637] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568804.637] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568808.230] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798568831.908] Stopped. Graphics can use all TPCs again.
+
+### medium/q5/1 (q5, process 131354)
+medium/q5/1: 40.01 frames/s
+  Rendering alone:          61 times, half of them within     6.42 ms, 99% within     6.45 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.25 ms, 99% within    20.41 ms.   0.00% are late
+  Rendering:              1201 times, half of them within  5023.78 ms, 99% within  9919.77 ms. 100.00% are late
+  Perception:             1122 times, half of them within    25.96 ms, 99% within    26.03 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798568840.639 to 1798568870.659
+  [1798568832.550] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568832.550] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568836.155] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798568871.337] Stopped. Graphics can use all TPCs again.
+
+### medium/q6/1 (q6, process 131451)
+medium/q6/1: 39.64 frames/s
+  Rendering alone:          61 times, half of them within     6.41 ms, 99% within     6.44 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.28 ms.   0.00% are late
+  Rendering:              1201 times, half of them within  5159.94 ms, 99% within 10191.90 ms. 100.00% are late
+  Perception:             1269 times, half of them within    23.09 ms, 99% within    23.15 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798568880.394 to 1798568910.689
+  [1798568872.279] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568872.279] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568875.867] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798568911.381] Stopped. Graphics can use all TPCs again.
+
+### heavy/q5/1 (q5, process 131595)
+heavy/q5/1: 33.09 frames/s
+  Rendering alone:          61 times, half of them within     7.73 ms, 99% within     7.76 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within  8168.42 ms, 99% within 16131.54 ms. 100.00% are late
+  Perception:             1360 times, half of them within    25.91 ms, 99% within    25.99 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798568921.337 to 1798568957.630
+  [1798568912.323] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568912.323] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568915.916] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798568958.315] Stopped. Graphics can use all TPCs again.
+
+### heavy/q6/1 (q6, process 131774)
+heavy/q6/1: 32.77 frames/s
+  Rendering alone:          61 times, half of them within     7.72 ms, 99% within     7.76 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.28 ms.   0.00% are late
+  Rendering:              1201 times, half of them within  8342.66 ms, 99% within 16480.88 ms. 100.00% are late
+  Perception:             1537 times, half of them within    23.08 ms, 99% within    23.15 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798568968.310 to 1798569004.956
+  [1798568959.256] Isolating CUDA from graphics on GA10B at igpu0
+  [1798568959.256] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798568962.839] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798569005.652] Stopped. Graphics can use all TPCs again.
+
+### light/q5/2 (q5, process 131950)
+light/q5/2: 60.00 frames/s
+  Rendering alone:          61 times, half of them within     3.96 ms, 99% within     4.02 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    15.34 ms, 99% within    15.48 ms.   0.00% are late
+  Perception:              765 times, half of them within    25.41 ms, 99% within    25.82 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798569012.843 to 1798569032.859
+  [1798569006.293] Isolating CUDA from graphics on GA10B at igpu0
+  [1798569006.293] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569009.866] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798569033.537] Stopped. Graphics can use all TPCs again.
+
+### light/q6/2 (q6, process 132108)
+light/q6/2: 60.00 frames/s
+  Rendering alone:          61 times, half of them within     3.95 ms, 99% within     3.97 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    15.47 ms, 99% within    15.60 ms.   0.00% are late
+  Perception:              847 times, half of them within    22.85 ms, 99% within    23.06 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798569040.730 to 1798569060.746
+  [1798569034.178] Isolating CUDA from graphics on GA10B at igpu0
+  [1798569034.178] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569037.753] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798569061.428] Stopped. Graphics can use all TPCs again.
+
+### medium/q5/2 (q5, process 132267)
+medium/q5/2: 40.04 frames/s
+  Rendering alone:          61 times, half of them within     6.40 ms, 99% within     6.42 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.25 ms, 99% within    20.29 ms.   0.00% are late
+  Rendering:              1201 times, half of them within  5013.15 ms, 99% within  9894.53 ms. 100.00% are late
+  Perception:             1122 times, half of them within    25.95 ms, 99% within    26.02 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798569070.129 to 1798569100.123
+  [1798569062.069] Isolating CUDA from graphics on GA10B at igpu0
+  [1798569062.069] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569065.647] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798569100.804] Stopped. Graphics can use all TPCs again.
+
+### medium/q6/2 (q6, process 132439)
+medium/q6/2: 39.66 frames/s
+  Rendering alone:          61 times, half of them within     6.41 ms, 99% within     6.43 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.21 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within  5153.59 ms, 99% within 10178.80 ms. 100.00% are late
+  Perception:             1270 times, half of them within    23.07 ms, 99% within    23.12 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798569109.838 to 1798569140.119
+  [1798569101.745] Isolating CUDA from graphics on GA10B at igpu0
+  [1798569101.745] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569105.316] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798569140.808] Stopped. Graphics can use all TPCs again.
+
+### heavy/q5/2 (q5, process 132609)
+heavy/q5/2: 33.09 frames/s
+  Rendering alone:          61 times, half of them within     7.74 ms, 99% within     7.79 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.27 ms.   0.00% are late
+  Rendering:              1201 times, half of them within  8159.67 ms, 99% within 16128.32 ms. 100.00% are late
+  Perception:             1357 times, half of them within    25.95 ms, 99% within    26.03 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798569150.746 to 1798569187.036
+  [1798569141.750] Isolating CUDA from graphics on GA10B at igpu0
+  [1798569141.750] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569145.328] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798569187.710] Stopped. Graphics can use all TPCs again.
+
+### heavy/q6/2 (q6, process 132804)
+heavy/q6/2: 32.77 frames/s
+  Rendering alone:          61 times, half of them within     7.73 ms, 99% within     7.76 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.23 ms, 99% within    20.29 ms.   0.00% are late
+  Rendering:              1201 times, half of them within  8340.13 ms, 99% within 16487.76 ms. 100.00% are late
+  Perception:             1536 times, half of them within    23.09 ms, 99% within    23.16 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798569197.400 to 1798569234.053
+  [1798569188.351] Isolating CUDA from graphics on GA10B at igpu0
+  [1798569188.351] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569191.929] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798569234.739] Stopped. Graphics can use all TPCs again.
+
+### light/q5/3 (q5, process 132980)
+light/q5/3: 60.00 frames/s
+  Rendering alone:          61 times, half of them within     3.95 ms, 99% within     3.97 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.25 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    15.34 ms, 99% within    15.48 ms.   0.00% are late
+  Perception:              766 times, half of them within    25.40 ms, 99% within    25.82 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798569241.926 to 1798569261.942
+  [1798569235.381] Isolating CUDA from graphics on GA10B at igpu0
+  [1798569235.381] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569238.950] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798569262.628] Stopped. Graphics can use all TPCs again.
+
+### light/q6/3 (q6, process 133089)
+light/q6/3: 60.00 frames/s
+  Rendering alone:          61 times, half of them within     3.96 ms, 99% within     4.07 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.20 ms, 99% within    20.24 ms.   0.00% are late
+  Rendering:              1201 times, half of them within    15.47 ms, 99% within    15.60 ms.   0.00% are late
+  Perception:              848 times, half of them within    22.85 ms, 99% within    23.05 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798569269.835 to 1798569289.851
+  [1798569263.268] Isolating CUDA from graphics on GA10B at igpu0
+  [1798569263.268] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569266.858] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798569290.545] Stopped. Graphics can use all TPCs again.
+
+### medium/q5/3 (q5, process 133225)
+medium/q5/3: 40.03 frames/s
+  Rendering alone:          61 times, half of them within     6.40 ms, 99% within     6.44 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.24 ms, 99% within    20.31 ms.   0.00% are late
+  Rendering:              1201 times, half of them within  5015.37 ms, 99% within  9906.47 ms. 100.00% are late
+  Perception:             1123 times, half of them within    25.95 ms, 99% within    26.02 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798569299.528 to 1798569329.534
+  [1798569291.487] Isolating CUDA from graphics on GA10B at igpu0
+  [1798569291.487] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569295.076] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798569330.216] Stopped. Graphics can use all TPCs again.
+
+### medium/q6/3 (q6, process 133381)
+medium/q6/3: 39.65 frames/s
+  Rendering alone:          61 times, half of them within     6.41 ms, 99% within     6.47 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.26 ms, 99% within    20.45 ms.   0.00% are late
+  Rendering:              1201 times, half of them within  5156.25 ms, 99% within 10186.78 ms. 100.00% are late
+  Perception:             1269 times, half of them within    23.10 ms, 99% within    23.17 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798569338.972 to 1798569369.261
+  [1798569330.858] Isolating CUDA from graphics on GA10B at igpu0
+  [1798569330.858] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569334.448] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798569369.949] Stopped. Graphics can use all TPCs again.
+
+### heavy/q5/3 (q5, process 133586)
+heavy/q5/3: 33.10 frames/s
+  Rendering alone:          61 times, half of them within     7.73 ms, 99% within     7.76 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within  8156.11 ms, 99% within 16119.05 ms. 100.00% are late
+  Perception:             1357 times, half of them within    25.96 ms, 99% within    26.04 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,5
+  Measured from 1798569379.894 to 1798569416.176
+  [1798569370.891] Isolating CUDA from graphics on GA10B at igpu0
+  [1798569370.891] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569374.476] Quota 5: graphics stays off CUDA's 5 TPCs.
+  [1798569416.857] Stopped. Graphics can use all TPCs again.
+
+### heavy/q6/3 (q6, process 133758)
+heavy/q6/3: 32.79 frames/s
+  Rendering alone:          61 times, half of them within     7.72 ms, 99% within     7.77 ms.   0.00% are late
+  Perception alone:         48 times, half of them within    20.22 ms, 99% within    20.26 ms.   0.00% are late
+  Rendering:              1201 times, half of them within  8330.72 ms, 99% within 16461.36 ms. 100.00% are late
+  Perception:             1536 times, half of them within    23.08 ms, 99% within    23.13 ms.   0.00% are late
+  0 results were wrong
+  Culkan: active,8,active,inter-sm,6
+  Measured from 1798569426.541 to 1798569463.168
+  [1798569417.497] Isolating CUDA from graphics on GA10B at igpu0
+  [1798569417.497] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798569421.070] Quota 6: graphics stays off CUDA's 6 TPCs.
+  [1798569463.851] Stopped. Graphics can use all TPCs again.
+

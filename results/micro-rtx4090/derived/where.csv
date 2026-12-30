@@ -1,0 +1,9 @@
+scene,setup,sms_of_cuda,graphics_on_them_pct
+vertex,q9-one-sided,18,0.2045
+vertex,q9,18,0.0000
+vertex,q42-one-sided,84,11.2634
+vertex,q42,84,0.0000
+fragment,q9-one-sided,18,3.7619
+fragment,q9,18,0.0000
+fragment,q42-one-sided,84,52.4360
+fragment,q42,84,0.0000

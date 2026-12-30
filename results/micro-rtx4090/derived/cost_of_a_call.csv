@@ -1,0 +1,4 @@
+scene,runs,call_us,call_us_min,call_us_max,frame_us,frame_us_min,frame_us_max
+no CUDA,3,0.9540,0.8830,1.0020,0.016,-0.032,0.064
+vertex,3,5.3810,4.8480,5.6520,-11616.192,-12806.560,6813.072
+fragment,3,5.2700,5.1640,5.2770,15.008,-28.512,25.520

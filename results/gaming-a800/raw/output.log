@@ -1,0 +1,322 @@
+### 14B fp16/time-sharing/1 (time-sharing, process 719044)
+14B fp16/time-sharing/1: 1245 frames, 0.00% of them in time, 32.15 ms on average, and 2355 left out. 3329 tokens/s, 3330 while reading
+  Culkan: off,0,off,,
+  Measured from 1798562683.114 to 1798562743.100
+
+### 14B fp16/model-alone/1 (time-sharing, process 719066)
+14B fp16/model-alone/1: 0 frames, 100.00% of them in time, 0.00 ms on average, and 0 left out. 4840 tokens/s, 4838 while reading
+  Culkan: off,0,off,,
+  Measured from 1798562751.368 to 1798562811.351
+
+### 7B fp16/redirect-only/1 (redirect-only, process 719088)
+7B fp16/redirect-only/1: 1873 frames, 0.00% of them in time, 18.08 ms on average, and 1727 left out. 6180 tokens/s, 6184 while reading
+  Culkan: active,8,off,,
+  Measured from 1798562818.421 to 1798562878.405
+
+### 14B fp16/redirect-only/1 (redirect-only, process 719110)
+14B fp16/redirect-only/1: 1984 frames, 0.55% of them in time, 17.83 ms on average, and 1616 left out. 3098 tokens/s, 3102 while reading
+  Culkan: active,8,off,,
+  Measured from 1798562888.032 to 1798562948.033
+
+### 7B fp16/time-sharing/1 (time-sharing, process 719132)
+7B fp16/time-sharing/1: 1445 frames, 0.00% of them in time, 29.30 ms on average, and 2155 left out. 5999 tokens/s, 5997 while reading
+  Culkan: off,0,off,,
+  Measured from 1798562956.877 to 1798563016.880
+
+### 14B fp16/q12/1 (q12, process 719156)
+14B fp16/q12/1: 3600 frames, 100.00% of them in time, 14.66 ms on average, and 0 left out. 1843 tokens/s, 1842 while reading
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798563026.924 to 1798563086.922
+  [1798563018.107] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798563018.108] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563025.631] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798563088.256] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563088.257] Stopped. Graphics can use all TPCs again.
+
+### none/graphics-alone/1 (time-sharing, process 719180)
+none/graphics-alone/1: 3600 frames, 100.00% of them in time, 12.18 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563090.999 to 1798563150.995
+
+### 7B fp16/q12/1 (q12, process 719200)
+7B fp16/q12/1: 3600 frames, 100.00% of them in time, 14.65 ms on average, and 0 left out. 3678 tokens/s, 3681 while reading
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798563157.567 to 1798563217.565
+  [1798563151.903] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798563151.903] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563156.280] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798563218.447] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563218.447] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/model-alone/1 (time-sharing, process 719224)
+7B fp16/model-alone/1: 0 frames, 100.00% of them in time, 0.00 ms on average, and 0 left out. 9347 tokens/s, 9346 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563223.641 to 1798563283.624
+
+### 14B fp16/q12/2 (q12, process 719248)
+14B fp16/q12/2: 3600 frames, 100.00% of them in time, 14.65 ms on average, and 0 left out. 1843 tokens/s, 1845 while reading
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798563293.544 to 1798563353.542
+  [1798563284.834] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798563284.834] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563292.252] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798563354.846] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563354.847] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/time-sharing/2 (time-sharing, process 719272)
+7B fp16/time-sharing/2: 1442 frames, 0.00% of them in time, 29.29 ms on average, and 2158 left out. 6023 tokens/s, 6021 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563363.009 to 1798563423.026
+
+### 7B fp16/q12/2 (q12, process 719296)
+7B fp16/q12/2: 3600 frames, 100.00% of them in time, 14.66 ms on average, and 0 left out. 3678 tokens/s, 3676 while reading
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798563430.088 to 1798563490.086
+  [1798563424.350] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798563424.351] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563428.801] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798563491.008] Stopped. Graphics can use all TPCs again.
+
+### 14B fp16/time-sharing/2 (time-sharing, process 719320)
+14B fp16/time-sharing/2: 1211 frames, 0.00% of them in time, 32.48 ms on average, and 2389 left out. 3406 tokens/s, 3402 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563502.480 to 1798563562.467
+
+### 7B fp16/model-alone/2 (time-sharing, process 719352)
+7B fp16/model-alone/2: 0 frames, 100.00% of them in time, 0.00 ms on average, and 0 left out. 9347 tokens/s, 9341 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563568.370 to 1798563628.353
+
+### 14B fp16/redirect-only/2 (redirect-only, process 719374)
+14B fp16/redirect-only/2: 1967 frames, 0.51% of them in time, 17.85 ms on average, and 1633 left out. 3115 tokens/s, 3124 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563638.472 to 1798563698.457
+
+### 7B fp16/redirect-only/2 (redirect-only, process 719396)
+7B fp16/redirect-only/2: 1863 frames, 0.00% of them in time, 18.12 ms on average, and 1737 left out. 6214 tokens/s, 6216 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563705.796 to 1798563765.781
+
+### none/graphics-alone/2 (time-sharing, process 719418)
+none/graphics-alone/2: 3600 frames, 100.00% of them in time, 12.19 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563769.078 to 1798563829.073
+
+### 14B fp16/model-alone/2 (time-sharing, process 719436)
+14B fp16/model-alone/2: 0 frames, 100.00% of them in time, 0.00 ms on average, and 0 left out. 4848 tokens/s, 4847 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563838.266 to 1798563898.249
+
+### 14B fp16/redirect-only/3 (redirect-only, process 719458)
+14B fp16/redirect-only/3: 1975 frames, 0.91% of them in time, 17.84 ms on average, and 1625 left out. 3115 tokens/s, 3116 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563908.859 to 1798563968.844
+
+### 7B fp16/time-sharing/3 (time-sharing, process 719480)
+7B fp16/time-sharing/3: 1440 frames, 0.00% of them in time, 29.36 ms on average, and 2160 left out. 5999 tokens/s, 5998 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563977.763 to 1798564037.767
+
+### 7B fp16/q12/3 (q12, process 719504)
+7B fp16/q12/3: 3600 frames, 100.00% of them in time, 14.61 ms on average, and 0 left out. 3712 tokens/s, 3713 while reading
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798564044.635 to 1798564104.633
+  [1798564038.980] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798564038.980] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564043.344] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798564105.666] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564105.666] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/redirect-only/3 (redirect-only, process 719528)
+7B fp16/redirect-only/3: 1875 frames, 0.05% of them in time, 18.13 ms on average, and 1725 left out. 6180 tokens/s, 6181 while reading
+  Culkan: active,8,off,,
+  Measured from 1798564112.527 to 1798564172.512
+
+### 14B fp16/model-alone/3 (time-sharing, process 719550)
+14B fp16/model-alone/3: 0 frames, 100.00% of them in time, 0.00 ms on average, and 0 left out. 4831 tokens/s, 4832 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564181.330 to 1798564241.313
+
+### 14B fp16/q12/3 (q12, process 719574)
+14B fp16/q12/3: 3600 frames, 100.00% of them in time, 14.66 ms on average, and 0 left out. 1843 tokens/s, 1841 while reading
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798564251.531 to 1798564311.529
+  [1798564242.716] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798564242.717] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564250.237] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798564312.880] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564312.880] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/model-alone/3 (time-sharing, process 719598)
+7B fp16/model-alone/3: 0 frames, 100.00% of them in time, 0.00 ms on average, and 0 left out. 9304 tokens/s, 9298 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564318.030 to 1798564378.013
+
+### 14B fp16/time-sharing/3 (time-sharing, process 719620)
+14B fp16/time-sharing/3: 1264 frames, 0.00% of them in time, 32.03 ms on average, and 2336 left out. 3312 tokens/s, 3315 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564389.970 to 1798564449.955
+
+### none/graphics-alone/3 (time-sharing, process 719642)
+none/graphics-alone/3: 3600 frames, 100.00% of them in time, 12.17 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564453.189 to 1798564513.185
+
+### 14B fp16/model-alone/4 (time-sharing, process 719660)
+14B fp16/model-alone/4: 0 frames, 100.00% of them in time, 0.00 ms on average, and 0 left out. 4831 tokens/s, 4825 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564521.631 to 1798564581.615
+
+### none/graphics-alone/4 (time-sharing, process 719682)
+none/graphics-alone/4: 3600 frames, 100.00% of them in time, 12.18 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564584.932 to 1798564644.927
+
+### 14B fp16/time-sharing/4 (time-sharing, process 719700)
+14B fp16/time-sharing/4: 1252 frames, 0.00% of them in time, 32.11 ms on average, and 2348 left out. 3328 tokens/s, 3326 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564656.552 to 1798564716.556
+
+### 7B fp16/q12/4 (q12, process 719724)
+7B fp16/q12/4: 3600 frames, 100.00% of them in time, 14.60 ms on average, and 0 left out. 3712 tokens/s, 3713 while reading
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798564723.888 to 1798564783.886
+  [1798564718.234] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798564718.235] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564722.601] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798564784.796] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564784.796] Stopped. Graphics can use all TPCs again.
+
+### 14B fp16/redirect-only/4 (redirect-only, process 719748)
+14B fp16/redirect-only/4: 1976 frames, 0.56% of them in time, 17.85 ms on average, and 1624 left out. 3106 tokens/s, 3109 while reading
+  Culkan: active,8,off,,
+  Measured from 1798564794.483 to 1798564854.484
+
+### 7B fp16/time-sharing/4 (time-sharing, process 719770)
+7B fp16/time-sharing/4: 1442 frames, 0.00% of them in time, 29.32 ms on average, and 2158 left out. 6008 tokens/s, 6004 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564863.397 to 1798564923.390
+
+### 14B fp16/q12/4 (q12, process 719794)
+14B fp16/q12/4: 3600 frames, 100.00% of them in time, 14.66 ms on average, and 0 left out. 1843 tokens/s, 1843 while reading
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798564933.646 to 1798564993.644
+  [1798564924.803] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798564924.803] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564932.346] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798564994.947] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564994.947] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/redirect-only/4 (redirect-only, process 719818)
+7B fp16/redirect-only/4: 1860 frames, 0.05% of them in time, 18.16 ms on average, and 1740 left out. 6195 tokens/s, 6203 while reading
+  Culkan: active,8,off,,
+  Measured from 1798565002.377 to 1798565062.378
+
+### 7B fp16/model-alone/4 (time-sharing, process 719840)
+7B fp16/model-alone/4: 0 frames, 100.00% of them in time, 0.00 ms on average, and 0 left out. 9304 tokens/s, 9300 while reading
+  Culkan: off,0,off,,
+  Measured from 1798565068.015 to 1798565127.998
+
+### 7B fp16/redirect-only/5 (redirect-only, process 719862)
+7B fp16/redirect-only/5: 1868 frames, 0.11% of them in time, 18.13 ms on average, and 1732 left out. 6188 tokens/s, 6191 while reading
+  Culkan: active,8,off,,
+  Measured from 1798565135.224 to 1798565195.209
+
+### 7B fp16/model-alone/5 (time-sharing, process 719884)
+7B fp16/model-alone/5: 0 frames, 100.00% of them in time, 0.00 ms on average, and 0 left out. 9304 tokens/s, 9298 while reading
+  Culkan: off,0,off,,
+  Measured from 1798565200.946 to 1798565260.929
+
+### 14B fp16/q12/5 (q12, process 719908)
+14B fp16/q12/5: 3600 frames, 100.00% of them in time, 14.67 ms on average, and 0 left out. 1835 tokens/s, 1838 while reading
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798565271.225 to 1798565331.223
+  [1798565262.246] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798565262.247] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798565269.928] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798565332.347] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798565332.348] Stopped. Graphics can use all TPCs again.
+
+### none/graphics-alone/5 (time-sharing, process 719932)
+none/graphics-alone/5: 3600 frames, 100.00% of them in time, 12.17 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798565335.110 to 1798565395.106
+
+### 7B fp16/q12/5 (q12, process 719952)
+7B fp16/q12/5: 3600 frames, 100.00% of them in time, 14.65 ms on average, and 0 left out. 3687 tokens/s, 3690 while reading
+  Culkan: active,8,active,inter-sm,12
+  Measured from 1798565401.777 to 1798565461.775
+  [1798565396.068] Isolating CUDA from graphics on GA100 at 0000:37:00.0
+  [1798565396.069] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798565400.496] Quota 12: graphics stays off CUDA's 12 TPCs.
+  [1798565462.831] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798565462.831] Stopped. Graphics can use all TPCs again.
+
+### 7B fp16/time-sharing/5 (time-sharing, process 719976)
+7B fp16/time-sharing/5: 1441 frames, 0.00% of them in time, 29.34 ms on average, and 2159 left out. 5998 tokens/s, 5994 while reading
+  Culkan: off,0,off,,
+  Measured from 1798565471.055 to 1798565531.067
+
+### 14B fp16/model-alone/5 (time-sharing, process 719998)
+14B fp16/model-alone/5: 0 frames, 100.00% of them in time, 0.00 ms on average, and 0 left out. 4840 tokens/s, 4835 while reading
+  Culkan: off,0,off,,
+  Measured from 1798565539.897 to 1798565599.881
+
+### 14B fp16/redirect-only/5 (redirect-only, process 720020)
+14B fp16/redirect-only/5: 2006 frames, 0.90% of them in time, 17.78 ms on average, and 1594 left out. 3089 tokens/s, 3093 while reading
+  Culkan: active,8,off,,
+  Measured from 1798565610.217 to 1798565670.218
+
+### 14B fp16/time-sharing/5 (time-sharing, process 720042)
+14B fp16/time-sharing/5: 1244 frames, 0.00% of them in time, 32.16 ms on average, and 2356 left out. 3353 tokens/s, 3350 while reading
+  Culkan: off,0,off,,
+  Measured from 1798565682.587 to 1798565742.591
+
+### look/7B fp16/time-sharing (time-sharing, process 720064)
+look/7B fp16/time-sharing: 960 frames, 0.00% of them in time, 29.31 ms on average, and 1440 left out. 6014 tokens/s, 6018 while reading
+  Culkan: off,0,off,,
+  Measured from 1798565751.519 to 1798565791.534
+Watching GA100 at 0000:37:00.0
+There was no quota on this GPU. The program has to run during this check.
+
+### look/7B fp16/redirect-only (redirect-only, process 720128)
+look/7B fp16/redirect-only: 1251 frames, 0.00% of them in time, 18.08 ms on average, and 1149 left out. 6185 tokens/s, 6196 while reading
+  Culkan: active,8,off,,
+  Measured from 1798565798.797 to 1798565838.782
+Watching GA100 at 0000:37:00.0
+Compute work and graphics both had TPCs in 893 of 1556 samples:
+
+   Quota  Compute TPCs   Share
+      21            21   77.5%
+      21            12    5.0%
+      21             3    2.7%
+      21             2    2.2%
+      21             9    2.1%
+                others   10.4%
+
+The quota works: most often, compute work had 21 TPCs.
+
+### look/14B fp16/time-sharing (time-sharing, process 720192)
+look/14B fp16/time-sharing: 840 frames, 0.00% of them in time, 31.98 ms on average, and 1560 left out. 3315 tokens/s, 3323 while reading
+  Culkan: off,0,off,,
+  Measured from 1798565850.638 to 1798565890.639
+Watching GA100 at 0000:37:00.0
+There was no quota on this GPU. The program has to run during this check.
+
+### look/14B fp16/redirect-only (redirect-only, process 720256)
+look/14B fp16/redirect-only: 1345 frames, 1.04% of them in time, 17.76 ms on average, and 1055 left out. 3086 tokens/s, 3092 while reading
+  Culkan: active,8,off,,
+  Measured from 1798565901.177 to 1798565941.162
+Watching GA100 at 0000:37:00.0
+Compute work and graphics both had TPCs in 934 of 1551 samples:
+
+   Quota  Compute TPCs   Share
+      21            21   68.7%
+      21            19    5.5%
+      21            12    3.1%
+      21             2    3.0%
+      21             5    2.5%
+                others   17.2%
+
+The quota works: most often, compute work had 21 TPCs.
+

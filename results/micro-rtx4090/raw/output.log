@@ -1,0 +1,1404 @@
+### sweep/vertex/time-sharing/1 (time-sharing, process 4038375)
+sweep/vertex/time-sharing/1: graphics 91.6% and CUDA 7.7% of their speed alone (36.95 of 40.35 frames/s, 32.6 of 425.0 kernels/s)
+  Culkan: off,0,off,,
+  Measured from 1798572354.010 to 1798572357.231
+
+### sweep/vertex/redirect-only/1 (redirect-only, process 4038565)
+sweep/vertex/redirect-only/1: graphics 55.9% and CUDA 37.6% of their speed alone (22.54 of 40.35 frames/s, 159.3 of 423.3 kernels/s)
+  Culkan: active,8,off,,
+  Measured from 1798572360.638 to 1798572365.918
+
+### sweep/vertex/q9-one-sided/1 (q9-one-sided, process 4038822)
+sweep/vertex/q9-one-sided/1: graphics 69.6% and CUDA 16.9% of their speed alone (28.10 of 40.35 frames/s, 71.6 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798572369.232 to 1798572373.467
+
+### sweep/vertex/q42-one-sided/1 (q42-one-sided, process 4039132)
+sweep/vertex/q42-one-sided/1: graphics 30.9% and CUDA 63.6% of their speed alone (12.45 of 40.34 frames/s, 269.3 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798572377.096 to 1798572386.655
+
+### sweep/vertex/q1/1 (q1, process 4039642)
+sweep/vertex/q1/1: graphics 55.0% and CUDA 5.2% of their speed alone (22.22 of 40.36 frames/s, 22.2 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,1
+  Measured from 1798572390.051 to 1798572395.407
+  [1798572387.531] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572387.531] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572389.782] Quota 1: graphics stays off CUDA's 1 TPC.
+  [1798572396.068] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q4/1 (q4, process 4039888)
+sweep/vertex/q4/1: graphics 68.7% and CUDA 9.0% of their speed alone (27.73 of 40.35 frames/s, 38.0 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798572399.344 to 1798572403.636
+  [1798572396.806] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572396.807] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572399.061] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798572404.292] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q9/1 (q9, process 4040178)
+sweep/vertex/q9/1: graphics 64.3% and CUDA 17.5% of their speed alone (25.96 of 40.36 frames/s, 74.2 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798572407.538 to 1798572412.122
+  [1798572405.032] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572405.033] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572407.269] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798572412.782] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q15/1 (q15, process 4040587)
+sweep/vertex/q15/1: graphics 56.7% and CUDA 27.4% of their speed alone (22.87 of 40.34 frames/s, 115.9 of 423.2 kernels/s)
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798572416.002 to 1798572421.205
+  [1798572413.517] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572413.517] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572415.749] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798572421.864] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q20/1 (q20, process 4040778)
+sweep/vertex/q20/1: graphics 51.8% and CUDA 35.9% of their speed alone (20.91 of 40.35 frames/s, 152.0 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798572425.141 to 1798572430.832
+  [1798572422.598] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572422.598] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572424.839] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798572431.489] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q26/1 (q26, process 4041039)
+sweep/vertex/q26/1: graphics 58.1% and CUDA 44.9% of their speed alone (23.44 of 40.35 frames/s, 189.9 of 423.2 kernels/s)
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798572434.757 to 1798572439.835
+  [1798572432.230] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572432.230] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572434.448] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798572440.490] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q31/1 (q31, process 4041286)
+sweep/vertex/q31/1: graphics 40.5% and CUDA 52.4% of their speed alone (16.36 of 40.35 frames/s, 220.9 of 421.6 kernels/s)
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798572443.873 to 1798572451.149
+  [1798572441.226] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572441.227] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572443.456] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798572451.806] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q37/1 (q37, process 4041567)
+sweep/vertex/q37/1: graphics 37.1% and CUDA 63.0% of their speed alone (14.98 of 40.35 frames/s, 266.5 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,37
+  Measured from 1798572455.227 to 1798572463.173
+  [1798572452.534] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572452.535] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572454.767] Quota 37: graphics stays off CUDA's 37 TPCs.
+  [1798572463.828] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q42/1 (q42, process 4041925)
+sweep/vertex/q42/1: graphics 31.8% and CUDA 67.1% of their speed alone (12.82 of 40.35 frames/s, 284.0 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798572467.379 to 1798572476.658
+  [1798572464.549] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572464.550] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572466.779] Quota 42: graphics stays off CUDA's 42 TPCs.
+  [1798572477.315] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q48/1 (q48, process 4042257)
+sweep/vertex/q48/1: graphics 23.7% and CUDA 77.8% of their speed alone (9.55 of 40.35 frames/s, 329.2 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,48
+  Measured from 1798572481.174 to 1798572493.633
+  [1798572478.058] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572478.058] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572480.302] Quota 48: graphics stays off CUDA's 48 TPCs.
+  [1798572494.290] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q53/1 (q53, process 4042712)
+sweep/vertex/q53/1: graphics 16.8% and CUDA 87.0% of their speed alone (6.78 of 40.33 frames/s, 368.1 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,53
+  Measured from 1798572498.359 to 1798572515.912
+  [1798572495.030] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572495.031] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572497.263] Quota 53: graphics stays off CUDA's 53 TPCs.
+  [1798572516.570] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/time-sharing/1 (time-sharing, process 4043304)
+sweep/fragment/time-sharing/1: graphics 91.6% and CUDA 7.6% of their speed alone (36.68 of 40.02 frames/s, 32.4 of 425.0 kernels/s)
+  Culkan: off,0,off,,
+  Measured from 1798572519.677 to 1798572522.921
+
+### sweep/fragment/redirect-only/1 (redirect-only, process 4043691)
+sweep/fragment/redirect-only/1: graphics 70.4% and CUDA 26.6% of their speed alone (28.19 of 40.03 frames/s, 112.8 of 423.3 kernels/s)
+  Culkan: active,8,off,,
+  Measured from 1798572526.234 to 1798572530.455
+
+### sweep/fragment/q9-one-sided/1 (q9-one-sided, process 4043892)
+sweep/fragment/q9-one-sided/1: graphics 82.2% and CUDA 15.5% of their speed alone (32.89 of 40.03 frames/s, 65.8 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798572533.730 to 1798572537.348
+
+### sweep/fragment/q42-one-sided/1 (q42-one-sided, process 4044099)
+sweep/fragment/q42-one-sided/1: graphics 67.6% and CUDA 32.0% of their speed alone (27.04 of 40.00 frames/s, 135.4 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798572540.687 to 1798572545.087
+
+### sweep/fragment/q1/1 (q1, process 4044296)
+sweep/fragment/q1/1: graphics 78.4% and CUDA 7.4% of their speed alone (31.36 of 40.02 frames/s, 31.4 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,1
+  Measured from 1798572548.408 to 1798572552.203
+  [1798572545.964] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572545.964] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572548.218] Quota 1: graphics stays off CUDA's 1 TPC.
+  [1798572552.864] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q4/1 (q4, process 4044511)
+sweep/fragment/q4/1: graphics 81.6% and CUDA 7.7% of their speed alone (32.67 of 40.03 frames/s, 32.7 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798572556.056 to 1798572559.698
+  [1798572553.601] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572553.601] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572555.870] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798572560.352] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q9/1 (q9, process 4044715)
+sweep/fragment/q9/1: graphics 76.7% and CUDA 21.8% of their speed alone (30.70 of 40.02 frames/s, 92.1 of 423.2 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798572563.553 to 1798572567.429
+  [1798572561.090] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572561.091] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572563.363] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798572568.089] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q15/1 (q15, process 4044939)
+sweep/fragment/q15/1: graphics 63.2% and CUDA 29.9% of their speed alone (25.29 of 40.02 frames/s, 126.5 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798572571.323 to 1798572576.028
+  [1798572568.826] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572568.827] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572571.081] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798572576.686] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q20/1 (q20, process 4045167)
+sweep/fragment/q20/1: graphics 64.3% and CUDA 36.5% of their speed alone (25.76 of 40.02 frames/s, 154.5 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798572579.892 to 1798572584.513
+  [1798572577.414] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572577.415] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572579.649] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798572585.173] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q26/1 (q26, process 4045429)
+sweep/fragment/q26/1: graphics 48.9% and CUDA 46.0% of their speed alone (19.58 of 40.04 frames/s, 194.5 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798572588.488 to 1798572594.565
+  [1798572585.918] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572585.918] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572588.163] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798572595.220] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q31/1 (q31, process 4045694)
+sweep/fragment/q31/1: graphics 50.1% and CUDA 51.9% of their speed alone (20.05 of 40.02 frames/s, 219.7 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798572598.538 to 1798572604.475
+  [1798572595.953] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572595.953] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572598.217] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798572605.131] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q37/1 (q37, process 4045941)
+sweep/fragment/q37/1: graphics 33.4% and CUDA 62.9% of their speed alone (13.36 of 40.02 frames/s, 266.3 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,37
+  Measured from 1798572608.586 to 1798572617.495
+  [1798572605.860] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572605.861] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572608.097] Quota 37: graphics stays off CUDA's 37 TPCs.
+  [1798572618.158] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q42/1 (q42, process 4046268)
+sweep/fragment/q42/1: graphics 33.6% and CUDA 67.1% of their speed alone (13.46 of 40.04 frames/s, 283.9 of 423.2 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798572621.609 to 1798572630.453
+  [1798572618.888] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572618.889] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572621.122] Quota 42: graphics stays off CUDA's 42 TPCs.
+  [1798572631.110] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q48/1 (q48, process 4046595)
+sweep/fragment/q48/1: graphics 16.7% and CUDA 76.9% of their speed alone (6.69 of 40.04 frames/s, 325.7 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,48
+  Measured from 1798572635.080 to 1798572652.872
+  [1798572631.849] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572631.850] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572634.090] Quota 48: graphics stays off CUDA's 48 TPCs.
+  [1798572653.532] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q53/1 (q53, process 4047185)
+sweep/fragment/q53/1: graphics 16.7% and CUDA 86.3% of their speed alone (6.68 of 40.02 frames/s, 365.2 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,53
+  Measured from 1798572657.462 to 1798572675.286
+  [1798572654.265] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572654.266] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572656.504] Quota 53: graphics stays off CUDA's 53 TPCs.
+  [1798572675.943] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/time-sharing/2 (time-sharing, process 4047739)
+sweep/vertex/time-sharing/2: graphics 91.6% and CUDA 7.7% of their speed alone (36.95 of 40.35 frames/s, 32.6 of 423.3 kernels/s)
+  Culkan: off,0,off,,
+  Measured from 1798572679.053 to 1798572682.273
+
+### sweep/vertex/redirect-only/2 (redirect-only, process 4047904)
+sweep/vertex/redirect-only/2: graphics 56.3% and CUDA 37.5% of their speed alone (22.72 of 40.35 frames/s, 158.7 of 423.3 kernels/s)
+  Culkan: active,8,off,,
+  Measured from 1798572685.690 to 1798572690.927
+
+### sweep/vertex/q9-one-sided/2 (q9-one-sided, process 4048137)
+sweep/vertex/q9-one-sided/2: graphics 66.6% and CUDA 17.2% of their speed alone (26.88 of 40.34 frames/s, 73.0 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798572694.253 to 1798572698.681
+
+### sweep/vertex/q42-one-sided/2 (q42-one-sided, process 4048364)
+sweep/vertex/q42-one-sided/2: graphics 31.2% and CUDA 63.4% of their speed alone (12.60 of 40.35 frames/s, 268.2 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798572702.560 to 1798572712.008
+
+### sweep/vertex/q1/2 (q1, process 4048726)
+sweep/vertex/q1/2: graphics 53.4% and CUDA 5.1% of their speed alone (21.57 of 40.35 frames/s, 21.6 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,1
+  Measured from 1798572715.400 to 1798572720.918
+  [1798572712.885] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572712.885] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572715.134] Quota 1: graphics stays off CUDA's 1 TPC.
+  [1798572721.574] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q4/2 (q4, process 4048982)
+sweep/vertex/q4/2: graphics 81.9% and CUDA 8.6% of their speed alone (33.03 of 40.34 frames/s, 36.4 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798572724.742 to 1798572728.345
+  [1798572722.305] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572722.305] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572724.550] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798572729.003] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q9/2 (q9, process 4049649)
+sweep/vertex/q9/2: graphics 65.4% and CUDA 17.5% of their speed alone (26.40 of 40.35 frames/s, 73.9 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798572732.284 to 1798572736.793
+  [1798572729.778] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572729.778] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572732.015] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798572737.449] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q15/2 (q15, process 4049879)
+sweep/vertex/q15/2: graphics 53.8% and CUDA 27.9% of their speed alone (21.70 of 40.36 frames/s, 118.0 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798572740.691 to 1798572746.176
+  [1798572738.190] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572738.191] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572740.418] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798572746.837] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q20/2 (q20, process 4050215)
+sweep/vertex/q20/2: graphics 49.1% and CUDA 36.3% of their speed alone (19.81 of 40.36 frames/s, 153.8 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798572750.119 to 1798572756.128
+  [1798572747.569] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572747.569] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572749.806] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798572756.786] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q26/2 (q26, process 4050470)
+sweep/vertex/q26/2: graphics 57.8% and CUDA 45.0% of their speed alone (23.34 of 40.34 frames/s, 190.4 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798572760.140 to 1798572765.239
+  [1798572757.527] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572757.528] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572759.758] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798572765.899] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q31/2 (q31, process 4050749)
+sweep/vertex/q31/2: graphics 40.4% and CUDA 52.5% of their speed alone (16.29 of 40.35 frames/s, 222.1 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798572769.254 to 1798572776.557
+  [1798572766.635] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572766.636] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572768.868] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798572777.214] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q37/2 (q37, process 4051095)
+sweep/vertex/q37/2: graphics 36.1% and CUDA 63.1% of their speed alone (14.58 of 40.35 frames/s, 266.1 of 421.6 kernels/s)
+  Culkan: active,8,active,inter-sm,37
+  Measured from 1798572780.718 to 1798572788.877
+  [1798572777.944] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572777.945] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572780.171] Quota 37: graphics stays off CUDA's 37 TPCs.
+  [1798572789.534] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q42/2 (q42, process 4051484)
+sweep/vertex/q42/2: graphics 31.1% and CUDA 67.4% of their speed alone (12.56 of 40.35 frames/s, 285.5 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798572793.043 to 1798572802.514
+  [1798572790.274] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572790.274] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572792.498] Quota 42: graphics stays off CUDA's 42 TPCs.
+  [1798572803.174] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q48/2 (q48, process 4051833)
+sweep/vertex/q48/2: graphics 23.8% and CUDA 77.6% of their speed alone (9.60 of 40.35 frames/s, 328.7 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,48
+  Measured from 1798572806.946 to 1798572819.335
+  [1798572803.908] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572803.908] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572806.147] Quota 48: graphics stays off CUDA's 48 TPCs.
+  [1798572819.992] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q53/2 (q53, process 4052276)
+sweep/vertex/q53/2: graphics 16.8% and CUDA 86.4% of their speed alone (6.78 of 40.36 frames/s, 365.6 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,53
+  Measured from 1798572824.021 to 1798572841.582
+  [1798572820.734] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572820.734] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572822.973] Quota 53: graphics stays off CUDA's 53 TPCs.
+  [1798572842.239] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/time-sharing/2 (time-sharing, process 4052801)
+sweep/fragment/time-sharing/2: graphics 91.7% and CUDA 7.6% of their speed alone (36.69 of 40.01 frames/s, 32.1 of 423.3 kernels/s)
+  Culkan: off,0,off,,
+  Measured from 1798572845.347 to 1798572848.591
+
+### sweep/fragment/redirect-only/2 (redirect-only, process 4052996)
+sweep/fragment/redirect-only/2: graphics 70.7% and CUDA 26.7% of their speed alone (28.30 of 40.05 frames/s, 113.0 of 423.3 kernels/s)
+  Culkan: active,8,off,,
+  Measured from 1798572851.922 to 1798572856.127
+
+### sweep/fragment/q9-one-sided/2 (q9-one-sided, process 4053204)
+sweep/fragment/q9-one-sided/2: graphics 82.2% and CUDA 15.5% of their speed alone (32.88 of 40.02 frames/s, 65.8 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798572859.416 to 1798572863.035
+
+### sweep/fragment/q42-one-sided/2 (q42-one-sided, process 4053384)
+sweep/fragment/q42-one-sided/2: graphics 67.6% and CUDA 31.9% of their speed alone (27.07 of 40.03 frames/s, 134.9 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798572866.372 to 1798572870.768
+
+### sweep/fragment/q1/2 (q1, process 4053588)
+sweep/fragment/q1/2: graphics 78.3% and CUDA 7.4% of their speed alone (31.34 of 40.02 frames/s, 31.3 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,1
+  Measured from 1798572874.095 to 1798572877.892
+  [1798572871.656] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572871.656] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572873.906] Quota 1: graphics stays off CUDA's 1 TPC.
+  [1798572878.550] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q4/2 (q4, process 4053808)
+sweep/fragment/q4/2: graphics 81.5% and CUDA 7.8% of their speed alone (32.64 of 40.03 frames/s, 32.9 of 423.2 kernels/s)
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798572881.733 to 1798572885.380
+  [1798572879.283] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572879.284] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572881.548] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798572886.035] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q9/2 (q9, process 4054025)
+sweep/fragment/q9/2: graphics 76.7% and CUDA 21.6% of their speed alone (30.70 of 40.02 frames/s, 91.6 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798572889.267 to 1798572893.144
+  [1798572886.801] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572886.801] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572889.067] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798572893.799] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q15/2 (q15, process 4054230)
+sweep/fragment/q15/2: graphics 63.2% and CUDA 29.8% of their speed alone (25.32 of 40.05 frames/s, 126.0 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798572897.030 to 1798572901.730
+  [1798572894.534] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572894.534] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572896.788] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798572902.386] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q20/2 (q20, process 4054443)
+sweep/fragment/q20/2: graphics 64.4% and CUDA 36.5% of their speed alone (25.76 of 40.03 frames/s, 154.6 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798572905.612 to 1798572910.231
+  [1798572903.121] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572903.121] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572905.370] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798572910.888] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q26/2 (q26, process 4054684)
+sweep/fragment/q26/2: graphics 49.0% and CUDA 46.2% of their speed alone (19.59 of 40.01 frames/s, 195.4 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798572914.196 to 1798572920.271
+  [1798572911.623] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572911.624] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572913.870] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798572920.931] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q31/2 (q31, process 4054964)
+sweep/fragment/q31/2: graphics 50.1% and CUDA 51.9% of their speed alone (20.04 of 40.03 frames/s, 219.8 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798572924.242 to 1798572930.179
+  [1798572921.670] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572921.671] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572923.921] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798572930.837] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q37/2 (q37, process 4055224)
+sweep/fragment/q37/2: graphics 33.4% and CUDA 62.7% of their speed alone (13.36 of 40.01 frames/s, 265.5 of 423.2 kernels/s)
+  Culkan: active,8,active,inter-sm,37
+  Measured from 1798572934.299 to 1798572943.208
+  [1798572931.571] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572931.572] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572933.808] Quota 37: graphics stays off CUDA's 37 TPCs.
+  [1798572943.870] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q42/2 (q42, process 4055585)
+sweep/fragment/q42/2: graphics 33.6% and CUDA 66.6% of their speed alone (13.45 of 40.02 frames/s, 281.7 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798572947.333 to 1798572956.179
+  [1798572944.605] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572944.605] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572946.847] Quota 42: graphics stays off CUDA's 42 TPCs.
+  [1798572956.836] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q48/2 (q48, process 4055967)
+sweep/fragment/q48/2: graphics 16.7% and CUDA 77.8% of their speed alone (6.69 of 40.03 frames/s, 329.2 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,48
+  Measured from 1798572960.777 to 1798572978.562
+  [1798572957.573] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572957.573] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572959.826] Quota 48: graphics stays off CUDA's 48 TPCs.
+  [1798572979.218] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q53/2 (q53, process 4056491)
+sweep/fragment/q53/2: graphics 16.7% and CUDA 87.0% of their speed alone (6.68 of 40.00 frames/s, 368.3 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,53
+  Measured from 1798572983.169 to 1798573000.996
+  [1798572979.963] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798572979.963] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798572982.214] Quota 53: graphics stays off CUDA's 53 TPCs.
+  [1798573001.651] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/time-sharing/3 (time-sharing, process 4057037)
+sweep/vertex/time-sharing/3: graphics 91.6% and CUDA 7.7% of their speed alone (36.95 of 40.36 frames/s, 32.6 of 425.0 kernels/s)
+  Culkan: off,0,off,,
+  Measured from 1798573004.761 to 1798573007.982
+
+### sweep/vertex/redirect-only/3 (redirect-only, process 4057213)
+sweep/vertex/redirect-only/3: graphics 57.3% and CUDA 37.6% of their speed alone (23.14 of 40.35 frames/s, 159.1 of 423.3 kernels/s)
+  Culkan: active,8,off,,
+  Measured from 1798573011.372 to 1798573016.515
+
+### sweep/vertex/q9-one-sided/3 (q9-one-sided, process 4057464)
+sweep/vertex/q9-one-sided/3: graphics 68.5% and CUDA 17.1% of their speed alone (27.63 of 40.35 frames/s, 72.4 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798573019.883 to 1798573024.190
+
+### sweep/vertex/q42-one-sided/3 (q42-one-sided, process 4057645)
+sweep/vertex/q42-one-sided/3: graphics 31.2% and CUDA 63.5% of their speed alone (12.58 of 40.35 frames/s, 268.8 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798573027.935 to 1798573037.395
+
+### sweep/vertex/q1/3 (q1, process 4057995)
+sweep/vertex/q1/3: graphics 54.5% and CUDA 5.2% of their speed alone (21.97 of 40.35 frames/s, 22.0 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,1
+  Measured from 1798573040.810 to 1798573046.226
+  [1798573038.276] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573038.277] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573040.526] Quota 1: graphics stays off CUDA's 1 TPC.
+  [1798573046.883] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q4/3 (q4, process 4058266)
+sweep/vertex/q4/3: graphics 69.7% and CUDA 9.4% of their speed alone (28.11 of 40.35 frames/s, 39.5 of 421.6 kernels/s)
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798573050.165 to 1798573054.397
+  [1798573047.624] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573047.625] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573049.877] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798573055.062] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q9/3 (q9, process 4058450)
+sweep/vertex/q9/3: graphics 61.7% and CUDA 17.7% of their speed alone (24.90 of 40.35 frames/s, 74.9 of 423.2 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798573058.298 to 1798573063.078
+  [1798573055.807] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573055.808] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573058.045] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798573063.741] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q15/3 (q15, process 4058709)
+sweep/vertex/q15/3: graphics 52.5% and CUDA 27.8% of their speed alone (21.18 of 40.35 frames/s, 117.7 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798573067.024 to 1798573072.641
+  [1798573064.475] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573064.475] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573066.716] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798573073.301] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q20/3 (q20, process 4058968)
+sweep/vertex/q20/3: graphics 48.4% and CUDA 36.2% of their speed alone (19.52 of 40.35 frames/s, 153.2 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798573076.621 to 1798573082.716
+  [1798573074.037] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573074.037] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573076.283] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798573083.373] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q26/3 (q26, process 4059214)
+sweep/vertex/q26/3: graphics 57.3% and CUDA 44.9% of their speed alone (23.14 of 40.35 frames/s, 190.0 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798573086.653 to 1798573091.795
+  [1798573084.106] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573084.106] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573086.328] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798573092.451] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q31/3 (q31, process 4059474)
+sweep/vertex/q31/3: graphics 40.7% and CUDA 52.4% of their speed alone (16.40 of 40.35 frames/s, 221.8 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798573095.840 to 1798573103.095
+  [1798573093.188] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573093.188] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573095.420] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798573103.755] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q37/3 (q37, process 4059788)
+sweep/vertex/q37/3: graphics 36.7% and CUDA 63.2% of their speed alone (14.80 of 40.35 frames/s, 267.5 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,37
+  Measured from 1798573107.158 to 1798573115.200
+  [1798573104.480] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573104.480] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573106.699] Quota 37: graphics stays off CUDA's 37 TPCs.
+  [1798573115.857] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q42/3 (q42, process 4060211)
+sweep/vertex/q42/3: graphics 31.5% and CUDA 67.6% of their speed alone (12.69 of 40.35 frames/s, 286.2 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798573119.377 to 1798573128.753
+  [1798573116.589] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573116.589] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573118.819] Quota 42: graphics stays off CUDA's 42 TPCs.
+  [1798573129.410] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q48/3 (q48, process 4060682)
+sweep/vertex/q48/3: graphics 23.6% and CUDA 77.7% of their speed alone (9.51 of 40.35 frames/s, 328.9 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,48
+  Measured from 1798573133.136 to 1798573145.655
+  [1798573130.145] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573130.145] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573132.367] Quota 48: graphics stays off CUDA's 48 TPCs.
+  [1798573146.313] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q53/3 (q53, process 4061105)
+sweep/vertex/q53/3: graphics 16.8% and CUDA 86.9% of their speed alone (6.78 of 40.36 frames/s, 367.8 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,53
+  Measured from 1798573150.379 to 1798573167.919
+  [1798573147.046] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573147.046] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573149.291] Quota 53: graphics stays off CUDA's 53 TPCs.
+  [1798573168.583] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/time-sharing/3 (time-sharing, process 4061790)
+sweep/fragment/time-sharing/3: graphics 91.5% and CUDA 7.6% of their speed alone (36.67 of 40.06 frames/s, 32.4 of 425.0 kernels/s)
+  Culkan: off,0,off,,
+  Measured from 1798573171.684 to 1798573174.929
+
+### sweep/fragment/redirect-only/3 (redirect-only, process 4061936)
+sweep/fragment/redirect-only/3: graphics 70.5% and CUDA 26.7% of their speed alone (28.22 of 40.01 frames/s, 112.9 of 423.3 kernels/s)
+  Culkan: active,8,off,,
+  Measured from 1798573178.235 to 1798573182.452
+
+### sweep/fragment/q9-one-sided/3 (q9-one-sided, process 4062176)
+sweep/fragment/q9-one-sided/3: graphics 82.2% and CUDA 15.5% of their speed alone (32.89 of 40.03 frames/s, 65.8 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798573185.741 to 1798573189.359
+
+### sweep/fragment/q42-one-sided/3 (q42-one-sided, process 4062419)
+sweep/fragment/q42-one-sided/3: graphics 67.6% and CUDA 31.9% of their speed alone (27.04 of 40.01 frames/s, 135.2 of 423.2 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798573192.687 to 1798573197.088
+
+### sweep/fragment/q1/3 (q1, process 4062712)
+sweep/fragment/q1/3: graphics 78.4% and CUDA 7.4% of their speed alone (31.37 of 40.03 frames/s, 31.4 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,1
+  Measured from 1798573200.412 to 1798573204.205
+  [1798573197.958] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573197.958] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573200.222] Quota 1: graphics stays off CUDA's 1 TPC.
+  [1798573204.862] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q4/3 (q4, process 4062940)
+sweep/fragment/q4/3: graphics 81.7% and CUDA 7.7% of their speed alone (32.67 of 40.00 frames/s, 32.7 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798573208.047 to 1798573211.690
+  [1798573205.597] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573205.597] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573207.862] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798573212.345] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q9/3 (q9, process 4063153)
+sweep/fragment/q9/3: graphics 76.7% and CUDA 21.8% of their speed alone (30.70 of 40.02 frames/s, 92.1 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798573215.526 to 1798573219.403
+  [1798573213.075] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573213.076] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573215.323] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798573220.062] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q15/3 (q15, process 4063373)
+sweep/fragment/q15/3: graphics 63.2% and CUDA 29.9% of their speed alone (25.31 of 40.04 frames/s, 126.6 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798573223.298 to 1798573227.999
+  [1798573220.794] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573220.795] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573223.056] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798573228.656] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q20/3 (q20, process 4063607)
+sweep/fragment/q20/3: graphics 64.4% and CUDA 36.5% of their speed alone (25.77 of 40.03 frames/s, 154.6 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798573231.869 to 1798573236.487
+  [1798573229.388] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573229.388] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573231.628] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798573237.141] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q26/3 (q26, process 4063822)
+sweep/fragment/q26/3: graphics 48.9% and CUDA 46.3% of their speed alone (19.59 of 40.04 frames/s, 195.4 of 421.6 kernels/s)
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798573240.443 to 1798573246.519
+  [1798573237.881] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573237.881] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573240.118] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798573247.171] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q31/3 (q31, process 4064089)
+sweep/fragment/q31/3: graphics 50.0% and CUDA 52.1% of their speed alone (20.02 of 40.05 frames/s, 220.7 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798573250.452 to 1798573256.397
+  [1798573247.895] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573247.895] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573250.131] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798573257.055] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q37/3 (q37, process 4064371)
+sweep/fragment/q37/3: graphics 33.4% and CUDA 62.8% of their speed alone (13.36 of 40.04 frames/s, 265.9 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,37
+  Measured from 1798573260.518 to 1798573269.428
+  [1798573257.787] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573257.788] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573260.029] Quota 37: graphics stays off CUDA's 37 TPCs.
+  [1798573270.083] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q42/3 (q42, process 4064691)
+sweep/fragment/q42/3: graphics 33.6% and CUDA 66.6% of their speed alone (13.45 of 40.03 frames/s, 282.0 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798573273.552 to 1798573282.400
+  [1798573270.820] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573270.820] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573273.066] Quota 42: graphics stays off CUDA's 42 TPCs.
+  [1798573283.063] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q48/3 (q48, process 4065013)
+sweep/fragment/q48/3: graphics 16.7% and CUDA 77.6% of their speed alone (6.69 of 40.02 frames/s, 328.3 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,48
+  Measured from 1798573287.017 to 1798573304.808
+  [1798573283.789] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573283.789] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573286.029] Quota 48: graphics stays off CUDA's 48 TPCs.
+  [1798573305.466] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q53/3 (q53, process 4065577)
+sweep/fragment/q53/3: graphics 16.7% and CUDA 86.7% of their speed alone (6.67 of 40.04 frames/s, 366.8 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,53
+  Measured from 1798573309.423 to 1798573327.253
+  [1798573306.205] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573306.206] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573308.436] Quota 53: graphics stays off CUDA's 53 TPCs.
+  [1798573327.906] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/time-sharing/4 (time-sharing, process 4066116)
+sweep/vertex/time-sharing/4: graphics 91.6% and CUDA 7.7% of their speed alone (36.95 of 40.34 frames/s, 32.6 of 423.3 kernels/s)
+  Culkan: off,0,off,,
+  Measured from 1798573331.018 to 1798573334.239
+
+### sweep/vertex/redirect-only/4 (redirect-only, process 4066295)
+sweep/vertex/redirect-only/4: graphics 53.8% and CUDA 37.7% of their speed alone (21.72 of 40.36 frames/s, 159.5 of 423.3 kernels/s)
+  Culkan: active,8,off,,
+  Measured from 1798573337.638 to 1798573343.118
+
+### sweep/vertex/q9-one-sided/4 (q9-one-sided, process 4066539)
+sweep/vertex/q9-one-sided/4: graphics 70.6% and CUDA 16.8% of their speed alone (28.47 of 40.35 frames/s, 71.3 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798573346.583 to 1798573350.762
+
+### sweep/vertex/q42-one-sided/4 (q42-one-sided, process 4066745)
+sweep/vertex/q42-one-sided/4: graphics 30.4% and CUDA 63.9% of their speed alone (12.26 of 40.35 frames/s, 269.2 of 421.6 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798573354.492 to 1798573364.197
+
+### sweep/vertex/q1/4 (q1, process 4067077)
+sweep/vertex/q1/4: graphics 54.7% and CUDA 5.2% of their speed alone (22.06 of 40.36 frames/s, 22.1 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,1
+  Measured from 1798573367.653 to 1798573373.048
+  [1798573365.092] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573365.093] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573367.357] Quota 1: graphics stays off CUDA's 1 TPC.
+  [1798573373.705] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q4/4 (q4, process 4067331)
+sweep/vertex/q4/4: graphics 76.8% and CUDA 8.9% of their speed alone (30.99 of 40.35 frames/s, 37.5 of 423.2 kernels/s)
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798573376.969 to 1798573380.808
+  [1798573374.442] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573374.442] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573376.683] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798573381.467] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q9/4 (q9, process 4067535)
+sweep/vertex/q9/4: graphics 66.3% and CUDA 17.6% of their speed alone (26.76 of 40.34 frames/s, 74.4 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798573384.700 to 1798573389.148
+  [1798573382.204] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573382.204] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573384.433] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798573389.802] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q15/4 (q15, process 4067776)
+sweep/vertex/q15/4: graphics 54.2% and CUDA 27.7% of their speed alone (21.88 of 40.35 frames/s, 117.1 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798573393.055 to 1798573398.493
+  [1798573390.535] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573390.536] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573392.763] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798573399.152] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q20/4 (q20, process 4068002)
+sweep/vertex/q20/4: graphics 51.6% and CUDA 36.2% of their speed alone (20.82 of 40.35 frames/s, 153.1 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798573402.446 to 1798573408.162
+  [1798573399.881] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573399.882] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573402.118] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798573408.822] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q26/4 (q26, process 4068285)
+sweep/vertex/q26/4: graphics 57.8% and CUDA 45.0% of their speed alone (23.33 of 40.35 frames/s, 190.3 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798573412.143 to 1798573417.244
+  [1798573409.560] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573409.561] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573411.785] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798573417.909] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q31/4 (q31, process 4068520)
+sweep/vertex/q31/4: graphics 40.3% and CUDA 52.4% of their speed alone (16.26 of 40.34 frames/s, 221.8 of 423.2 kernels/s)
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798573421.269 to 1798573428.586
+  [1798573418.648] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573418.648] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573420.888] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798573429.246] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q37/4 (q37, process 4068818)
+sweep/vertex/q37/4: graphics 36.7% and CUDA 63.0% of their speed alone (14.81 of 40.35 frames/s, 266.8 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,37
+  Measured from 1798573432.747 to 1798573440.780
+  [1798573429.987] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573429.987] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573432.221] Quota 37: graphics stays off CUDA's 37 TPCs.
+  [1798573441.436] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q42/4 (q42, process 4069139)
+sweep/vertex/q42/4: graphics 31.5% and CUDA 67.2% of their speed alone (12.71 of 40.34 frames/s, 284.6 of 423.2 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798573445.020 to 1798573454.384
+  [1798573442.180] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573442.180] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573444.396] Quota 42: graphics stays off CUDA's 42 TPCs.
+  [1798573455.041] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q48/4 (q48, process 4069478)
+sweep/vertex/q48/4: graphics 23.8% and CUDA 78.1% of their speed alone (9.60 of 40.35 frames/s, 329.1 of 421.6 kernels/s)
+  Culkan: active,8,active,inter-sm,48
+  Measured from 1798573458.836 to 1798573471.235
+  [1798573455.764] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573455.764] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573458.000] Quota 48: graphics stays off CUDA's 48 TPCs.
+  [1798573471.897] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q53/4 (q53, process 4070119)
+sweep/vertex/q53/4: graphics 16.8% and CUDA 87.1% of their speed alone (6.78 of 40.35 frames/s, 368.6 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,53
+  Measured from 1798573475.997 to 1798573493.538
+  [1798573472.637] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573472.637] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573474.871] Quota 53: graphics stays off CUDA's 53 TPCs.
+  [1798573494.203] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/time-sharing/4 (time-sharing, process 4070680)
+sweep/fragment/time-sharing/4: graphics 91.6% and CUDA 7.6% of their speed alone (36.68 of 40.05 frames/s, 32.4 of 425.0 kernels/s)
+  Culkan: off,0,off,,
+  Measured from 1798573497.317 to 1798573500.562
+
+### sweep/fragment/redirect-only/4 (redirect-only, process 4070860)
+sweep/fragment/redirect-only/4: graphics 70.6% and CUDA 26.7% of their speed alone (28.26 of 40.01 frames/s, 113.0 of 423.2 kernels/s)
+  Culkan: active,8,off,,
+  Measured from 1798573503.886 to 1798573508.097
+
+### sweep/fragment/q9-one-sided/4 (q9-one-sided, process 4071078)
+sweep/fragment/q9-one-sided/4: graphics 82.2% and CUDA 15.5% of their speed alone (32.91 of 40.01 frames/s, 65.8 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798573511.389 to 1798573515.006
+
+### sweep/fragment/q42-one-sided/4 (q42-one-sided, process 4071245)
+sweep/fragment/q42-one-sided/4: graphics 67.6% and CUDA 32.0% of their speed alone (27.05 of 40.04 frames/s, 135.3 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798573518.340 to 1798573522.740
+
+### sweep/fragment/q1/4 (q1, process 4071470)
+sweep/fragment/q1/4: graphics 78.3% and CUDA 7.4% of their speed alone (31.35 of 40.03 frames/s, 31.3 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,1
+  Measured from 1798573526.051 to 1798573529.847
+  [1798573523.617] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573523.617] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573525.862] Quota 1: graphics stays off CUDA's 1 TPC.
+  [1798573530.503] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q4/4 (q4, process 4071677)
+sweep/fragment/q4/4: graphics 81.6% and CUDA 7.7% of their speed alone (32.66 of 40.03 frames/s, 32.7 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798573533.691 to 1798573537.334
+  [1798573531.257] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573531.258] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573533.505] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798573537.987] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q9/4 (q9, process 4071880)
+sweep/fragment/q9/4: graphics 76.7% and CUDA 21.8% of their speed alone (30.71 of 40.03 frames/s, 92.1 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798573541.175 to 1798573545.050
+  [1798573538.721] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573538.722] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573540.975] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798573545.711] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q15/4 (q15, process 4072073)
+sweep/fragment/q15/4: graphics 63.2% and CUDA 29.9% of their speed alone (25.30 of 40.02 frames/s, 126.5 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798573548.931 to 1798573553.635
+  [1798573546.440] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573546.440] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573548.689] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798573554.295] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q20/4 (q20, process 4072321)
+sweep/fragment/q20/4: graphics 64.4% and CUDA 36.5% of their speed alone (25.77 of 40.02 frames/s, 154.6 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798573557.515 to 1798573562.133
+  [1798573555.032] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573555.032] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573557.272] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798573562.791] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q26/4 (q26, process 4072532)
+sweep/fragment/q26/4: graphics 48.9% and CUDA 46.1% of their speed alone (19.58 of 40.02 frames/s, 195.3 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798573566.075 to 1798573572.154
+  [1798573563.518] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573563.518] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573565.749] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798573572.813] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q31/4 (q31, process 4072813)
+sweep/fragment/q31/4: graphics 50.0% and CUDA 51.8% of their speed alone (20.05 of 40.05 frames/s, 219.3 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798573576.119 to 1798573582.055
+  [1798573573.555] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573573.556] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573575.798] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798573582.717] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q37/4 (q37, process 4073082)
+sweep/fragment/q37/4: graphics 33.4% and CUDA 62.6% of their speed alone (13.36 of 40.02 frames/s, 265.0 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,37
+  Measured from 1798573586.178 to 1798573595.086
+  [1798573583.450] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573583.450] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573585.689] Quota 37: graphics stays off CUDA's 37 TPCs.
+  [1798573595.752] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q42/4 (q42, process 4073381)
+sweep/fragment/q42/4: graphics 33.6% and CUDA 67.1% of their speed alone (13.46 of 40.02 frames/s, 284.0 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798573599.231 to 1798573608.073
+  [1798573596.503] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573596.503] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573598.744] Quota 42: graphics stays off CUDA's 42 TPCs.
+  [1798573608.731] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q48/4 (q48, process 4073736)
+sweep/fragment/q48/4: graphics 16.7% and CUDA 77.3% of their speed alone (6.69 of 40.04 frames/s, 327.1 of 423.2 kernels/s)
+  Culkan: active,8,active,inter-sm,48
+  Measured from 1798573612.677 to 1798573630.464
+  [1798573609.459] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573609.459] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573611.691] Quota 48: graphics stays off CUDA's 48 TPCs.
+  [1798573631.121] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q53/4 (q53, process 4074305)
+sweep/fragment/q53/4: graphics 16.7% and CUDA 86.8% of their speed alone (6.68 of 40.02 frames/s, 367.6 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,53
+  Measured from 1798573635.045 to 1798573652.870
+  [1798573631.848] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573631.848] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573634.092] Quota 53: graphics stays off CUDA's 53 TPCs.
+  [1798573653.531] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/time-sharing/5 (time-sharing, process 4074832)
+sweep/vertex/time-sharing/5: graphics 91.6% and CUDA 7.7% of their speed alone (36.95 of 40.35 frames/s, 32.6 of 425.0 kernels/s)
+  Culkan: off,0,off,,
+  Measured from 1798573656.643 to 1798573659.863
+
+### sweep/vertex/redirect-only/5 (redirect-only, process 4075037)
+sweep/vertex/redirect-only/5: graphics 57.7% and CUDA 37.6% of their speed alone (23.27 of 40.35 frames/s, 159.0 of 423.3 kernels/s)
+  Culkan: active,8,off,,
+  Measured from 1798573663.252 to 1798573668.366
+
+### sweep/vertex/q9-one-sided/5 (q9-one-sided, process 4075246)
+sweep/vertex/q9-one-sided/5: graphics 71.6% and CUDA 16.8% of their speed alone (28.89 of 40.35 frames/s, 71.1 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798573671.743 to 1798573675.861
+
+### sweep/vertex/q42-one-sided/5 (q42-one-sided, process 4075445)
+sweep/vertex/q42-one-sided/5: graphics 31.1% and CUDA 63.7% of their speed alone (12.53 of 40.35 frames/s, 269.5 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798573679.490 to 1798573688.987
+
+### sweep/vertex/q1/5 (q1, process 4075804)
+sweep/vertex/q1/5: graphics 53.7% and CUDA 5.1% of their speed alone (21.67 of 40.35 frames/s, 21.7 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,1
+  Measured from 1798573692.417 to 1798573697.909
+  [1798573689.867] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573689.867] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573692.147] Quota 1: graphics stays off CUDA's 1 TPC.
+  [1798573698.567] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q4/5 (q4, process 4076044)
+sweep/vertex/q4/5: graphics 69.8% and CUDA 9.3% of their speed alone (28.17 of 40.33 frames/s, 39.5 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798573701.812 to 1798573706.037
+  [1798573699.305] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573699.306] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573701.549] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798573706.696] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q9/5 (q9, process 4076285)
+sweep/vertex/q9/5: graphics 63.6% and CUDA 17.6% of their speed alone (25.67 of 40.34 frames/s, 74.6 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798573709.931 to 1798573714.567
+  [1798573707.439] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573707.440] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573709.659] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798573715.223] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q15/5 (q15, process 4076480)
+sweep/vertex/q15/5: graphics 54.0% and CUDA 27.7% of their speed alone (21.76 of 40.34 frames/s, 117.4 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798573718.424 to 1798573723.892
+  [1798573715.951] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573715.952] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573718.179] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798573724.553] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q20/5 (q20, process 4076752)
+sweep/vertex/q20/5: graphics 48.4% and CUDA 36.2% of their speed alone (19.51 of 40.35 frames/s, 153.3 of 423.2 kernels/s)
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798573727.843 to 1798573733.942
+  [1798573725.325] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573725.325] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573727.554] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798573734.600] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q26/5 (q26, process 4077016)
+sweep/vertex/q26/5: graphics 58.3% and CUDA 44.8% of their speed alone (23.54 of 40.35 frames/s, 189.5 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798573737.878 to 1798573742.933
+  [1798573735.341] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573735.341] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573737.575] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798573743.590] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q31/5 (q31, process 4077247)
+sweep/vertex/q31/5: graphics 40.6% and CUDA 52.4% of their speed alone (16.38 of 40.34 frames/s, 221.9 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798573746.952 to 1798573754.217
+  [1798573744.326] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573744.326] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573746.564] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798573754.877] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q37/5 (q37, process 4077553)
+sweep/vertex/q37/5: graphics 37.0% and CUDA 63.2% of their speed alone (14.95 of 40.35 frames/s, 267.4 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,37
+  Measured from 1798573758.307 to 1798573766.269
+  [1798573755.605] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573755.606] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573757.832] Quota 37: graphics stays off CUDA's 37 TPCs.
+  [1798573766.928] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q42/5 (q42, process 4077887)
+sweep/vertex/q42/5: graphics 31.8% and CUDA 67.5% of their speed alone (12.82 of 40.35 frames/s, 285.8 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798573770.525 to 1798573779.804
+  [1798573767.659] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573767.660] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573769.904] Quota 42: graphics stays off CUDA's 42 TPCs.
+  [1798573780.458] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q48/5 (q48, process 4078236)
+sweep/vertex/q48/5: graphics 23.8% and CUDA 76.9% of their speed alone (9.59 of 40.34 frames/s, 325.7 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,48
+  Measured from 1798573784.277 to 1798573796.685
+  [1798573781.188] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573781.188] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573783.421] Quota 48: graphics stays off CUDA's 48 TPCs.
+  [1798573797.344] Stopped. Graphics can use all TPCs again.
+
+### sweep/vertex/q53/5 (q53, process 4078654)
+sweep/vertex/q53/5: graphics 16.8% and CUDA 86.6% of their speed alone (6.78 of 40.35 frames/s, 366.7 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,53
+  Measured from 1798573801.393 to 1798573818.936
+  [1798573798.079] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573798.079] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573800.310] Quota 53: graphics stays off CUDA's 53 TPCs.
+  [1798573819.592] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/time-sharing/5 (time-sharing, process 4079197)
+sweep/fragment/time-sharing/5: graphics 91.7% and CUDA 7.6% of their speed alone (36.68 of 40.01 frames/s, 32.4 of 424.9 kernels/s)
+  Culkan: off,0,off,,
+  Measured from 1798573822.709 to 1798573825.953
+
+### sweep/fragment/redirect-only/5 (redirect-only, process 4079375)
+sweep/fragment/redirect-only/5: graphics 70.5% and CUDA 26.6% of their speed alone (28.23 of 40.02 frames/s, 112.7 of 423.3 kernels/s)
+  Culkan: active,8,off,,
+  Measured from 1798573829.271 to 1798573833.486
+
+### sweep/fragment/q9-one-sided/5 (q9-one-sided, process 4079574)
+sweep/fragment/q9-one-sided/5: graphics 82.2% and CUDA 15.5% of their speed alone (32.91 of 40.02 frames/s, 65.5 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798573836.778 to 1798573840.394
+
+### sweep/fragment/q42-one-sided/5 (q42-one-sided, process 4079792)
+sweep/fragment/q42-one-sided/5: graphics 67.5% and CUDA 32.0% of their speed alone (27.03 of 40.02 frames/s, 135.4 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798573843.720 to 1798573848.123
+
+### sweep/fragment/q1/5 (q1, process 4080010)
+sweep/fragment/q1/5: graphics 78.4% and CUDA 7.4% of their speed alone (31.37 of 40.04 frames/s, 31.4 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,1
+  Measured from 1798573851.431 to 1798573855.224
+  [1798573848.999] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573848.999] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573851.242] Quota 1: graphics stays off CUDA's 1 TPC.
+  [1798573855.884] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q4/5 (q4, process 4080216)
+sweep/fragment/q4/5: graphics 81.6% and CUDA 7.7% of their speed alone (32.65 of 40.03 frames/s, 32.6 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798573859.062 to 1798573862.707
+  [1798573856.623] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573856.624] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573858.876] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798573863.362] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q9/5 (q9, process 4080445)
+sweep/fragment/q9/5: graphics 76.8% and CUDA 21.6% of their speed alone (30.74 of 40.03 frames/s, 91.4 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798573866.530 to 1798573870.402
+  [1798573864.093] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573864.094] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573866.326] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798573871.064] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q15/5 (q15, process 4080681)
+sweep/fragment/q15/5: graphics 63.2% and CUDA 29.7% of their speed alone (25.30 of 40.02 frames/s, 125.6 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798573874.283 to 1798573878.987
+  [1798573871.794] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573871.794] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573874.042] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798573879.643] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q20/5 (q20, process 4080906)
+sweep/fragment/q20/5: graphics 64.4% and CUDA 36.5% of their speed alone (25.77 of 40.00 frames/s, 154.6 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798573882.869 to 1798573887.487
+  [1798573880.376] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573880.376] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573882.627] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798573888.146] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q26/5 (q26, process 4081134)
+sweep/fragment/q26/5: graphics 49.0% and CUDA 46.1% of their speed alone (19.58 of 40.01 frames/s, 195.2 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798573891.454 to 1798573897.530
+  [1798573888.880] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573888.881] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573891.126] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798573898.187] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q31/5 (q31, process 4081389)
+sweep/fragment/q31/5: graphics 50.1% and CUDA 51.9% of their speed alone (20.04 of 40.03 frames/s, 219.8 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798573901.490 to 1798573907.428
+  [1798573898.918] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573898.918] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573901.169] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798573908.086] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q37/5 (q37, process 4081658)
+sweep/fragment/q37/5: graphics 33.4% and CUDA 62.9% of their speed alone (13.36 of 39.99 frames/s, 266.0 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,37
+  Measured from 1798573911.551 to 1798573920.459
+  [1798573908.818] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573908.819] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573911.060] Quota 37: graphics stays off CUDA's 37 TPCs.
+  [1798573921.119] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q42/5 (q42, process 4082017)
+sweep/fragment/q42/5: graphics 33.6% and CUDA 66.9% of their speed alone (13.46 of 40.01 frames/s, 283.1 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798573924.578 to 1798573933.418
+  [1798573921.849] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573921.849] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573924.091] Quota 42: graphics stays off CUDA's 42 TPCs.
+  [1798573934.072] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q48/5 (q48, process 4082343)
+sweep/fragment/q48/5: graphics 16.7% and CUDA 76.9% of their speed alone (6.69 of 40.04 frames/s, 325.6 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,48
+  Measured from 1798573938.035 to 1798573955.821
+  [1798573934.811] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573934.811] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573937.052] Quota 48: graphics stays off CUDA's 48 TPCs.
+  [1798573956.487] Stopped. Graphics can use all TPCs again.
+
+### sweep/fragment/q53/5 (q53, process 4082894)
+sweep/fragment/q53/5: graphics 16.7% and CUDA 86.3% of their speed alone (6.68 of 40.03 frames/s, 365.4 of 423.3 kernels/s)
+  Culkan: active,8,active,inter-sm,53
+  Measured from 1798573960.413 to 1798573978.237
+  [1798573957.218] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798573957.218] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798573959.453] Quota 53: graphics stays off CUDA's 53 TPCs.
+  [1798573978.896] Stopped. Graphics can use all TPCs again.
+
+### look/vertex/redirect-only (redirect-only, process 4083597)
+look/vertex/redirect-only: graphics 51.6% and CUDA 37.9% of their speed alone (20.84 of 40.35 frames/s, 160.6 of 423.3 kernels/s)
+  Culkan: active,8,off,,
+  Measured from 1798573982.160 to 1798573989.790
+Watching AD102 at 0000:01:00.0
+Compute work and graphics both had TPCs in 1597 of 1638 samples:
+
+   Quota  Compute TPCs   Share
+      22            22   96.9%
+      22            42    0.4%
+      22             1    0.4%
+      22            21    0.3%
+      22            11    0.2%
+                others    1.8%
+
+The quota works: most often, compute work had 22 TPCs.
+
+### look/fragment/redirect-only (redirect-only, process 4083938)
+look/fragment/redirect-only: graphics 70.5% and CUDA 26.6% of their speed alone (28.24 of 40.04 frames/s, 112.8 of 423.3 kernels/s)
+  Culkan: active,8,off,,
+  Measured from 1798573993.103 to 1798573998.733
+Watching AD102 at 0000:01:00.0
+Compute work and graphics both had TPCs in 1567 of 1639 samples:
+
+   Quota  Compute TPCs   Share
+      22            22   98.0%
+      22             1    0.3%
+      22            20    0.3%
+      22            21    0.2%
+      22            16    0.1%
+                others    1.1%
+
+The quota works: most often, compute work had 22 TPCs.
+
+### where/vertex/q9-one-sided (q9-one-sided, process 4084195)
+where/vertex/q9-one-sided: CUDA ran on 18 SMs. 0.20% of the vertices ran on them, too
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798574002.901 to 1798574005.930
+
+### where/vertex/q9 (q9, process 4084390)
+where/vertex/q9: CUDA ran on 18 SMs. 0.00% of the vertices ran on them, too
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798574010.125 to 1798574013.150
+  [1798574006.809] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798574006.809] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798574007.114] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798574013.816] Stopped. Graphics can use all TPCs again.
+
+### where/vertex/q42-one-sided (q42-one-sided, process 4084594)
+where/vertex/q42-one-sided: CUDA ran on 84 SMs. 11.26% of the vertices ran on them, too
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798574017.856 to 1798574020.916
+
+### where/vertex/q42 (q42, process 4084815)
+where/vertex/q42: CUDA ran on 84 SMs. 0.00% of the vertices ran on them, too
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798574025.146 to 1798574028.215
+  [1798574021.775] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798574021.775] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798574022.100] Quota 42: graphics stays off CUDA's 42 TPCs.
+  [1798574028.859] Stopped. Graphics can use all TPCs again.
+
+### where/fragment/q9-one-sided (q9-one-sided, process 4085006)
+where/fragment/q9-one-sided: CUDA ran on 18 SMs. 3.76% of the pixels ran on them, too
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798574032.872 to 1798574035.886
+
+### where/fragment/q9 (q9, process 4085196)
+where/fragment/q9: CUDA ran on 18 SMs. 0.00% of the pixels ran on them, too
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798574040.107 to 1798574043.133
+  [1798574036.756] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798574036.756] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798574037.098] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798574043.782] Stopped. Graphics can use all TPCs again.
+
+### where/fragment/q42-one-sided (q42-one-sided, process 4085399)
+where/fragment/q42-one-sided: CUDA ran on 84 SMs. 52.44% of the pixels ran on them, too
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798574047.802 to 1798574050.803
+
+### where/fragment/q42 (q42, process 4085618)
+where/fragment/q42: CUDA ran on 84 SMs. 0.00% of the pixels ran on them, too
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798574055.004 to 1798574058.041
+  [1798574051.672] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798574051.672] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798574052.004] Quota 42: graphics stays off CUDA's 42 TPCs.
+  [1798574058.683] Stopped. Graphics can use all TPCs again.
+
+### cost/no CUDA/1 (q20-one-sided, process 4085795)
+cost/no CUDA/1: graphics 99.9% and CUDA nan% of their speed alone (1571.51 of 1572.39 frames/s, nan of nan kernels/s)
+  214 changes, 1.00 us each. The GPU needs 0.628 ms for a frame after a change, and 0.628 ms for others
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798574059.734 to 1798574059.988
+
+### cost/vertex/1 (q20, process 4085879)
+cost/vertex/1: graphics 49.0% and CUDA 36.3% of their speed alone (19.77 of 40.35 frames/s, 153.5 of 423.2 kernels/s)
+  62 changes, 5.65 us each. The GPU needs 50.463 ms for a frame after a change, and 43.650 ms for others
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798574063.401 to 1798574069.420
+  [1798574060.861] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798574060.861] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798574063.100] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798574070.075] Stopped. Graphics can use all TPCs again.
+
+### cost/fragment/1 (q20, process 4086148)
+cost/fragment/1: graphics 64.4% and CUDA 36.5% of their speed alone (25.77 of 40.02 frames/s, 154.6 of 423.3 kernels/s)
+  62 changes, 5.16 us each. The GPU needs 37.974 ms for a frame after a change, and 37.949 ms for others
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798574073.285 to 1798574077.903
+  [1798574070.800] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798574070.800] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798574073.043] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798574078.562] Stopped. Graphics can use all TPCs again.
+
+### cost/no CUDA/2 (q20-one-sided, process 4086360)
+cost/no CUDA/2: graphics 99.6% and CUDA nan% of their speed alone (1565.92 of 1572.15 frames/s, nan of nan kernels/s)
+  214 changes, 0.88 us each. The GPU needs 0.628 ms for a frame after a change, and 0.628 ms for others
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798574079.629 to 1798574079.884
+
+### cost/vertex/2 (q20, process 4086445)
+cost/vertex/2: graphics 49.8% and CUDA 36.2% of their speed alone (20.08 of 40.35 frames/s, 153.0 of 423.3 kernels/s)
+  62 changes, 5.38 us each. The GPU needs 41.078 ms for a frame after a change, and 52.694 ms for others
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798574083.315 to 1798574089.241
+  [1798574080.750] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798574080.751] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798574082.988] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798574089.898] Stopped. Graphics can use all TPCs again.
+
+### cost/fragment/2 (q20, process 4086683)
+cost/fragment/2: graphics 64.4% and CUDA 36.5% of their speed alone (25.76 of 40.01 frames/s, 154.6 of 423.3 kernels/s)
+  62 changes, 5.28 us each. The GPU needs 37.942 ms for a frame after a change, and 37.970 ms for others
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798574093.111 to 1798574097.730
+  [1798574090.631] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798574090.632] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798574092.869] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798574098.387] Stopped. Graphics can use all TPCs again.
+
+### cost/no CUDA/3 (q20-one-sided, process 4086907)
+cost/no CUDA/3: graphics 99.6% and CUDA nan% of their speed alone (1566.57 of 1572.16 frames/s, nan of nan kernels/s)
+  214 changes, 0.95 us each. The GPU needs 0.628 ms for a frame after a change, and 0.628 ms for others
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798574099.450 to 1798574099.705
+
+### cost/vertex/3 (q20, process 4086982)
+cost/vertex/3: graphics 49.7% and CUDA 36.3% of their speed alone (20.03 of 40.34 frames/s, 153.5 of 423.3 kernels/s)
+  62 changes, 4.85 us each. The GPU needs 39.150 ms for a frame after a change, and 51.956 ms for others
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798574103.093 to 1798574109.033
+  [1798574100.569] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798574100.569] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798574102.800] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798574109.692] Stopped. Graphics can use all TPCs again.
+
+### cost/fragment/3 (q20, process 4087259)
+cost/fragment/3: graphics 64.4% and CUDA 36.7% of their speed alone (25.76 of 39.98 frames/s, 154.6 of 421.6 kernels/s)
+  62 changes, 5.27 us each. The GPU needs 37.965 ms for a frame after a change, and 37.950 ms for others
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798574112.912 to 1798574117.531
+  [1798574110.433] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798574110.433] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798574112.670] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798574118.191] Stopped. Graphics can use all TPCs again.
+
+### trace/vertex/quota (q9, process 4087453)
+trace/vertex/quota: graphics 43.4% and CUDA 48.7% of their speed alone (17.52 of 40.34 frames/s, 206.0 of 423.3 kernels/s)
+  5 changes, 6.22 us each. The GPU needs 72.138 ms for a frame after a change, and 53.972 ms for others
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798574121.473 to 1798574129.979
+  [1798574118.926] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798574118.927] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798574121.155] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798574122.368] Quota 42: graphics stays off CUDA's 42 TPCs.
+  [1798574124.847] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798574124.864] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798574126.018] Quota 42: graphics stays off CUDA's 42 TPCs.
+  [1798574128.339] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798574128.357] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798574129.454] Quota 42: graphics stays off CUDA's 42 TPCs.
+  [1798574130.636] Stopped. Graphics can use all TPCs again.
+
+### trace/fragment/quota (q9, process 4088043)
+trace/fragment/quota: graphics 48.9% and CUDA 50.4% of their speed alone (19.57 of 40.01 frames/s, 213.5 of 423.3 kernels/s)
+  5 changes, 6.19 us each. The GPU needs 73.874 ms for a frame after a change, and 31.844 ms for others
+  Culkan: active,8,active,inter-sm,42
+  Measured from 1798574142.727 to 1798574150.339
+  [1798574140.278] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798574140.278] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798574142.526] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798574143.469] Quota 42: graphics stays off CUDA's 42 TPCs.
+  [1798574145.679] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798574145.701] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798574146.667] Quota 42: graphics stays off CUDA's 42 TPCs.
+  [1798574148.878] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798574148.900] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798574149.873] Quota 42: graphics stays off CUDA's 42 TPCs.
+  [1798574150.999] Stopped. Graphics can use all TPCs again.
+
+### trace/vertex/mode (redirect-only, process 539943)
+trace/vertex/mode: graphics 67.1% and CUDA 28.0% of their speed alone (27.09 of 40.36 frames/s, 118.0 of 421.6 kernels/s)
+  5 changes, 6476.97 us each. The GPU needs 44.478 ms for a frame after a change, and 37.391 ms for others
+  Culkan: active,8,active,inter-sm,0
+  Measured from 1798601742.433 to 1798601747.934
+
+### trace/fragment/mode (redirect-only, process 540161)
+trace/fragment/mode: graphics 79.7% and CUDA 17.9% of their speed alone (31.92 of 40.03 frames/s, 75.8 of 423.3 kernels/s)
+  5 changes, 6355.02 us each. The GPU needs 35.324 ms for a frame after a change, and 33.827 ms for others
+  Culkan: active,8,active,inter-sm,0
+  Measured from 1798601751.252 to 1798601755.920
+

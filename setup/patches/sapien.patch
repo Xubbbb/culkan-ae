@@ -1,0 +1,1559 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 4c73389c..53fcd3cd 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -95,7 +95,7 @@ endif ()
+ file(GLOB_RECURSE SAPIEN_SRC "src/*.h" "src/*.cpp" "src/*.cc")
+ add_library(sapien SHARED ${SAPIEN_SRC} ${SAPIEN_CUDA_SRC})
+ if (${SAPIEN_CUDA})
+-    set_target_properties(sapien PROPERTIES CUDA_ARCHITECTURES "60;61;70;75;80;86")
++    set_target_properties(sapien PROPERTIES CUDA_ARCHITECTURES "75;80;86;89")
+ 
+     if (MSVC)
+         target_link_libraries(svulkan2 PRIVATE "$ENV{CUDA_PATH}/lib/x64/cudart_static.lib")
+@@ -127,6 +127,15 @@ target_include_directories(sapien PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+ set_target_properties(sapien PROPERTIES POSITION_INDEPENDENT_CODE TRUE)
+ set_target_properties(sapien PROPERTIES LIBRARY_OUTPUT_DIRECTORY "${CMAKE_CURRENT_BINARY_DIR}/lib")
+ 
++# PhysX dlopen()s libPhysXGpu_64.so by bare name, so it must sit beside
++# libsapien.so in the installed package and be reachable via $ORIGIN.
++set_target_properties(sapien PROPERTIES
++    INSTALL_RPATH "$ORIGIN"
++    BUILD_WITH_INSTALL_RPATH TRUE)
++if(SAPIEN_PHYSXGPU_LIB)
++  install(FILES "${SAPIEN_PHYSXGPU_LIB}" DESTINATION "lib")
++endif()
++
+ if (${SAPIEN_PROFILE})
+     target_compile_definitions(sapien PUBLIC SAPIEN_PROFILE)
+ else ()
+diff --git a/cmake/physx5.cmake b/cmake/physx5.cmake
+index 15db793e..b1d7b4ce 100644
+--- a/cmake/physx5.cmake
++++ b/cmake/physx5.cmake
+@@ -2,100 +2,43 @@ if(TARGET physx5)
+   return()
+ endif()
+ 
+-set(PHYSX_VERSION 105.1-physx-5.3.1.patch0)
+-
+-if (IS_DIRECTORY ${SAPIEN_PHYSX5_DIR})
+-  # Use provided PhysX5
+-  set(physx5_SOURCE_DIR ${SAPIEN_PHYSX5_DIR})
+-else()
+-  # We provide a precompiled physx5 here
+-  include(FetchContent)
+-  if (APPLE)
+-    FetchContent_Declare(
+-      physx5
+-      URL https://github.com/sapien-sim/physx-precompiled/releases/download/${PHYSX_VERSION}/macOS-universal-release.zip
+-      URL_HASH MD5=3156af2509410dffaffa84c84cbae188
+-    )
+-  elseif (UNIX)
+-    if(CMAKE_SYSTEM_PROCESSOR MATCHES "aarch64|arm64")
+-
+-      FetchContent_Declare(
+-        physx5
+-        URL https://github.com/sapien-sim/physx-precompiled/releases/download/${PHYSX_VERSION}/linux-aarch64-release.zip
+-        URL_HASH MD5=21cbdce291de6bfed4eb14832b64087a
+-      )
+-
+-    else ()
+-      if (CMAKE_BUILD_TYPE STREQUAL "Debug")
+-        FetchContent_Declare(
+-          physx5
+-          URL https://github.com/sapien-sim/physx-precompiled/releases/download/${PHYSX_VERSION}/linux-checked.zip
+-          URL_HASH MD5=8379bf7ba4d6a0866404fd8a11cc10c2
+-        )
+-      else ()
+-        FetchContent_Declare(
+-          physx5
+-          URL https://github.com/sapien-sim/physx-precompiled/releases/download/${PHYSX_VERSION}/linux-release.zip
+-          URL_HASH MD5=020222e5441b9ae2779dc05b1f04539c
+-        )
+-      endif ()
+-    endif ()
+-
+-  elseif (WIN32)
+-    FetchContent_Declare(
+-      physx5
+-      URL https://github.com/sapien-sim/physx-precompiled/releases/download/${PHYSX_VERSION}/windows-release.zip
+-      URL_HASH MD5=77299ac291e17df438c090d565167d93
+-    )
+-  endif()
+-  FetchContent_MakeAvailable(physx5)
++# PhysX 5.10.0, built from source out of the sibling checkout and installed by
++# the project build script. Override with -DSAPIEN_PHYSX5_DIR=<install prefix>.
++if(NOT SAPIEN_PHYSX5_DIR)
++  get_filename_component(_sapien_default_physx
++    "${CMAKE_CURRENT_LIST_DIR}/../../build/physx-install" ABSOLUTE)
++  set(SAPIEN_PHYSX5_DIR "${_sapien_default_physx}"
++      CACHE STRING "Directory containing an installed PhysX 5 SDK" FORCE)
+ endif()
+ 
+-add_library(physx5 INTERFACE)
++if(NOT IS_DIRECTORY "${SAPIEN_PHYSX5_DIR}")
++  message(FATAL_ERROR
++    "SAPIEN_PHYSX5_DIR does not exist: ${SAPIEN_PHYSX5_DIR}\n"
++    "Build and install PhysX 5.10 first.")
++endif()
+ 
+-if (APPLE)
+-  if(CMAKE_SYSTEM_NAME MATCHES ".*Darwin.*" OR CMAKE_SYSTEM_NAME MATCHES ".*MacOS.*")
+-    target_link_directories(physx5 INTERFACE $<BUILD_INTERFACE:${physx5_SOURCE_DIR}/bin/universal/release>)
+-  endif()
+-  
+-  target_link_libraries(physx5 INTERFACE
+-    libPhysXCharacterKinematic_static_64.a libPhysXCommon_static_64.a
+-    libPhysXCooking_static_64.a libPhysXExtensions_static_64.a
+-    libPhysXFoundation_static_64.a libPhysXPvdSDK_static_64.a
+-    libPhysX_static_64.a libPhysXVehicle_static_64.a
+-    )
+-  target_include_directories(physx5 SYSTEM INTERFACE $<BUILD_INTERFACE:${physx5_SOURCE_DIR}/include>)
+-elseif(UNIX)
++find_package(PhysX REQUIRED CONFIG
++  PATHS "${SAPIEN_PHYSX5_DIR}/lib/cmake/PhysX" "${SAPIEN_PHYSX5_DIR}"
++  NO_DEFAULT_PATH)
+ 
+-  if(CMAKE_SYSTEM_PROCESSOR MATCHES "aarch64|arm64")
+-    target_link_directories(physx5 INTERFACE $<BUILD_INTERFACE:${physx5_SOURCE_DIR}/bin/linux.aarch64/release>)
+-  else()
+-    if (CMAKE_BUILD_TYPE STREQUAL "Debug")
+-      target_link_directories(physx5 INTERFACE $<BUILD_INTERFACE:${physx5_SOURCE_DIR}/bin/linux.clang/checked>)
+-    else()
+-      target_link_directories(physx5 INTERFACE $<BUILD_INTERFACE:${physx5_SOURCE_DIR}/bin/linux.clang/release>)
+-    endif()
+-  endif()
++message(STATUS "SAPIEN using PhysX ${PhysX_VERSION} from ${SAPIEN_PHYSX5_DIR}")
+ 
+-  target_link_libraries(physx5 INTERFACE
+-    -Wl,--start-group
+-    libPhysXCharacterKinematic_static_64.a libPhysXCommon_static_64.a
+-    libPhysXCooking_static_64.a libPhysXExtensions_static_64.a
+-    libPhysXFoundation_static_64.a libPhysXPvdSDK_static_64.a
+-    libPhysX_static_64.a libPhysXVehicle_static_64.a
+-    -Wl,--end-group)
+-  target_include_directories(physx5 SYSTEM INTERFACE $<BUILD_INTERFACE:${physx5_SOURCE_DIR}/include>)
+-endif()
++add_library(physx5 INTERFACE)
++target_link_libraries(physx5 INTERFACE PhysX::physx_lib)
++target_compile_definitions(physx5 INTERFACE PX_PHYSX_STATIC_LIB)
+ 
+-if (WIN32)
+-  target_include_directories(physx5 SYSTEM INTERFACE $<BUILD_INTERFACE:${physx5_SOURCE_DIR}/include>)
+-  target_link_directories(physx5 INTERFACE $<BUILD_INTERFACE:${physx5_SOURCE_DIR}/bin/win.x86_64.vc143.mt/release>)
+-  target_link_libraries(physx5 INTERFACE
+-    PhysXVehicle2_static_64.lib PhysXExtensions_static_64.lib
+-    PhysXVehicle_static_64.lib PhysX_static_64.lib PhysXPvdSDK_static_64.lib
+-    PhysXCooking_static_64.lib PhysXCommon_static_64.lib
+-    PhysXCharacterKinematic_static_64.lib PhysXFoundation_static_64.lib)
++# The top-level CMakeLists installs headers from here.
++set(physx5_SOURCE_DIR "${SAPIEN_PHYSX5_DIR}" CACHE INTERNAL "PhysX install prefix")
++
++# PhysX dlopen()s its GPU module by bare name at runtime, so the wheel must
++# carry it. Record the path for setup.py's packaging step.
++find_file(SAPIEN_PHYSXGPU_LIB
++  NAMES libPhysXGpu_64.so
++  PATHS "${SAPIEN_PHYSX5_DIR}/lib" "${SAPIEN_PHYSX5_DIR}/bin"
++  NO_DEFAULT_PATH)
++if(SAPIEN_PHYSXGPU_LIB)
++  message(STATUS "SAPIEN found PhysX GPU module: ${SAPIEN_PHYSXGPU_LIB}")
++else()
++  message(WARNING "libPhysXGpu_64.so not found under ${SAPIEN_PHYSX5_DIR}; "
++                  "GPU simulation will fail at runtime.")
+ endif()
+-
+-target_compile_definitions(physx5 INTERFACE PX_PHYSX_STATIC_LIB)
+-target_compile_definitions(physx5 INTERFACE PHYSX_VERSION="${PHYSX_VERSION}")
+diff --git a/cmake/sapienConfig.cmake.in b/cmake/sapienConfig.cmake.in
+index 37e1f17e..60ef2e02 100644
+--- a/cmake/sapienConfig.cmake.in
++++ b/cmake/sapienConfig.cmake.in
+@@ -1,5 +1,12 @@
+-
+ @PACKAGE_INIT@
++include(CMakeFindDependencyMacro)
++
++if (NOT TARGET PhysX::physx_lib)
++  find_dependency(PhysX CONFIG
++    PATHS "@SAPIEN_PHYSX5_DIR@/lib/cmake/PhysX" "@SAPIEN_PHYSX5_DIR@"
++    NO_DEFAULT_PATH)
++endif ()
++
+ if (NOT TARGET sapien)
+   include ("${CMAKE_CURRENT_LIST_DIR}/sapienTargets.cmake")
+ endif ()
+diff --git a/include/sapien/physx/physx_default.h b/include/sapien/physx/physx_default.h
+index 93ad55c6..c2b1e74c 100644
+--- a/include/sapien/physx/physx_default.h
++++ b/include/sapien/physx/physx_default.h
+@@ -21,7 +21,7 @@
+ #include <string>
+ 
+ namespace physx {
+-struct PxgDynamicsMemoryConfig;
++struct PxGpuDynamicsMemoryConfig;
+ };
+ 
+ namespace sapien {
+@@ -67,7 +67,7 @@ public:
+                                  uint32_t foundLostAggregatePairsCapacity,
+                                  uint32_t totalAggregatePairsCapacity,
+                                  uint32_t collisionStackSize);
+-  static ::physx::PxgDynamicsMemoryConfig const &getGpuMemoryConfig();
++  static ::physx::PxGpuDynamicsMemoryConfig const &getGpuMemoryConfig();
+ 
+   static void setSceneConfig(Vec3 gravity, float bounceThreshold, bool enablePCM, bool enableTGS,
+                              bool enableCCD, bool enableEnhancedDeterminism,
+diff --git a/include/sapien/physx/physx_system.h b/include/sapien/physx/physx_system.h
+index 72882c67..cd58be7c 100644
+--- a/include/sapien/physx/physx_system.h
++++ b/include/sapien/physx/physx_system.h
+@@ -285,12 +285,31 @@ private:
+   CudaEvent mCudaEventWait;
+   cudaStream_t mCudaStream{0};
+ 
+-  CudaArray mCudaRigidDynamicScratch;
+-  CudaArray mCudaLinkPoseScratch;
+-  CudaArray mCudaLinkVelScratch;
++  // PhysX 5.10's direct-GPU API is structure-of-arrays: one buffer per
++  // quantity, rather than 5.3's single packed struct per body.
++  CudaArray mCudaRigidDynamicPoseScratch;   // n * sizeof(PxTransform)
++  CudaArray mCudaRigidDynamicLinVelScratch; // n * sizeof(PxVec3)
++  CudaArray mCudaRigidDynamicAngVelScratch; // n * sizeof(PxVec3)
++
++  CudaArray mCudaLinkPoseScratch;   // nArt * maxLinks * sizeof(PxTransform)
++  CudaArray mCudaLinkLinVelScratch; // nArt * maxLinks * sizeof(PxVec3)
++  CudaArray mCudaLinkAngVelScratch; // nArt * maxLinks * sizeof(PxVec3)
++
++  CudaArray mCudaRootPoseScratch;   // nArt * sizeof(PxTransform)
++  CudaArray mCudaRootLinVelScratch; // nArt * sizeof(PxVec3)
++  CudaArray mCudaRootAngVelScratch; // nArt * sizeof(PxVec3)
++
++  // Compacted per-dof staging for sparse articulation applies.
++  CudaArray mCudaArticulationDofScratch; // nArt * maxDof floats
++
++  // GPU indices are plain PxU32 in 5.10 (was the 16-byte PxGpuActorPair).
+   CudaArray mCudaRigidDynamicIndexScratch;
+   CudaArray mCudaArticulationIndexScratch;
+ 
++  // Identity 0..n-1 SAPIEN-slot arrays used by the no-argument apply overloads.
++  CudaArray mCudaRigidDynamicIdentityIndex;
++  CudaArray mCudaArticulationIdentityIndex;
++
+   void allocateCudaBuffers();
+ 
+   // indx buffer for all rigid dynamic bodies
+diff --git a/python/CMakeLists.txt b/python/CMakeLists.txt
+index 8bd5ff0d..d9b06705 100644
+--- a/python/CMakeLists.txt
++++ b/python/CMakeLists.txt
+@@ -38,6 +38,12 @@ find_package(sapien REQUIRED)
+ file(GLOB_RECURSE PYBIND_SRC "pybind/*.cpp")
+ pybind11_add_module(pysapien ${PYBIND_SRC})
+ target_link_libraries(pysapien PRIVATE sapien::sapien eigen)
++
++# The wheel ships libsapien/libsvulkan2/libsimsense beside pysapien, so resolve
++# them relative to the extension rather than from the build tree.
++set_target_properties(pysapien PROPERTIES
++    BUILD_RPATH "$ORIGIN"
++    INSTALL_RPATH "$ORIGIN")
+ target_compile_definitions(pysapien PRIVATE PYBIND11_USE_SMART_HOLDER_AS_DEFAULT)
+ 
+ if (MSVC)
+diff --git a/python/py_package/physx/__init__.py b/python/py_package/physx/__init__.py
+index 14cbba6a..899af54f 100644
+--- a/python/py_package/physx/__init__.py
++++ b/python/py_package/physx/__init__.py
+@@ -33,6 +33,13 @@ def enable_gpu():
+     parent = Path.home() / ".sapien" / "physx" / physx_version
+     parent.mkdir(exist_ok=True, parents=True)
+ 
++    # This build compiles PhysX (including its GPU module) from source and ships
++    # libPhysXGpu_64.so inside the package, so no download is needed. Fall back
++    # to the upstream precompiled release only if that file is absent.
++    _bundled = Path(__file__).parent.parent / (
++        "PhysXGpu_64.dll" if platform.system() == "Windows" else "libPhysXGpu_64.so"
++    )
++
+     if platform.system() == "Windows":
+         dll = parent / "PhysXGpu_64.dll"
+         url = f"https://github.com/sapien-sim/physx-precompiled/releases/download/{physx_version}/windows-dll.zip"
+@@ -45,7 +52,9 @@ def enable_gpu():
+     else:
+         raise RuntimeError("Unsupported platform")
+ 
+-    if not dll.exists():
++    if _bundled.exists():
++        dll = _bundled
++    elif not dll.exists():
+         print(
+             f"Downloading PhysX GPU library to {parent} from Github. This can take several minutes."
+             f" If it fails to download, please manually download f{url} and unzip at {parent}."
+diff --git a/python/pybind/physx.cpp b/python/pybind/physx.cpp
+index 5b52d70c..e777b7a4 100644
+--- a/python/pybind/physx.cpp
++++ b/python/pybind/physx.cpp
+@@ -91,12 +91,6 @@ template <> struct type_caster<::physx::PxArticulationDriveType::Enum> {
+     } else if (name == "acceleration" || name == "acc") {
+       value = ::physx::PxArticulationDriveType::eACCELERATION;
+       return true;
+-    } else if (name == "target") {
+-      value = ::physx::PxArticulationDriveType::eTARGET;
+-      return true;
+-    } else if (name == "velocity") {
+-      value = ::physx::PxArticulationDriveType::eVELOCITY;
+-      return true;
+     } else if (name == "none") {
+       value = ::physx::PxArticulationDriveType::eNONE;
+       return true;
+@@ -111,10 +105,6 @@ template <> struct type_caster<::physx::PxArticulationDriveType::Enum> {
+       return py::str("force").release();
+     case ::physx::PxArticulationDriveType::eACCELERATION:
+       return py::str("acceleration").release();
+-    case ::physx::PxArticulationDriveType::eTARGET:
+-      return py::str("target").release();
+-    case ::physx::PxArticulationDriveType::eVELOCITY:
+-      return py::str("velocity").release();
+     case ::physx::PxArticulationDriveType::eNONE:
+       return py::str("none").release();
+     }
+diff --git a/setup.py b/setup.py
+index c41fb480..eb3000b9 100644
+--- a/setup.py
++++ b/setup.py
+@@ -284,6 +284,22 @@ class CMakeBuild(build_ext):
+                 if f.endswith("dll"):
+                     shutil.copy(os.path.join(bindir, f), extdir)
+ 
++        # PhysX loads its GPU module with dlopen("libPhysXGpu_64.so"), a bare
++        # name resolved by the dynamic loader, so ship it next to libsapien.so.
++        import glob as _glob
++        for _so in _glob.glob(os.path.join(sapien_install_dir, "lib*", "libPhysXGpu_64.so")):
++            shutil.copy(_so, extdir)
++            print(f"packaged PhysX GPU module: {_so}")
++
++        # Make the Linux wheel self-contained: pysapien NEEDs these and would
++        # otherwise resolve them only via a RUNPATH into the build tree.
++        if platform.system() == "Linux":
++            for _name in ("libsapien.so", "libsvulkan2.so", "libsimsense.so"):
++                _src = os.path.join(sapien_install_dir, "lib", _name)
++                if os.path.exists(_src):
++                    shutil.copy(_src, extdir)
++                    print(f"packaged {_name}")
++
+         oidn_library_path = os.path.join(extdir, "oidn_library")
+         if os.path.exists(oidn_library_path):
+             shutil.rmtree(oidn_library_path)
+diff --git a/src/physx/articulation.cpp b/src/physx/articulation.cpp
+index b95c8108..de75023d 100644
+--- a/src/physx/articulation.cpp
++++ b/src/physx/articulation.cpp
+@@ -249,7 +249,7 @@ Eigen::VectorXf PhysxArticulation::getQpos() {
+     (void)once;
+ #ifdef SAPIEN_CUDA
+     auto qpos = std::dynamic_pointer_cast<PhysxSystemGpu>(mScene->getPhysxSystem())
+-                    ->gpuDownloadArticulationQpos(mPxArticulation->getGpuArticulationIndex());
++                    ->gpuDownloadArticulationQpos(mPxArticulation->getGPUIndex());
+     return Eigen::Map<Eigen::VectorXf>(qpos.data(), dof);
+ #else
+     return Eigen::VectorXf();
+@@ -296,7 +296,7 @@ void PhysxArticulation::setQpos(Eigen::VectorXf const &q) {
+     (void)once;
+ #ifdef SAPIEN_CUDA
+     std::dynamic_pointer_cast<PhysxSystemGpu>(mScene->getPhysxSystem())
+-        ->gpuUploadArticulationQpos(mPxArticulation->getGpuArticulationIndex(), q);
++        ->gpuUploadArticulationQpos(mPxArticulation->getGPUIndex(), q);
+ #endif
+     return;
+   }
+@@ -405,14 +405,23 @@ Eigen::VectorXf PhysxArticulation::computePassiveForce(bool gravity, bool coriol
+   f.resize(n);
+   f.setZero();
+ 
++  // PhysX 5.10 renamed these (computeCoriolisAndCentrifugalForce ->
++  // computeCoriolisCompensation, computeGeneralizedGravityForce ->
++  // computeGravityCompensation) AND moved their output out of cache.jointForce
++  // into dedicated cache fields. Reading jointForce here returns stale data.
++  //
++  // The arrays are sized getDofs() + 6. The 5.10 docs claim root DoF terms lead
++  // the array for fixed-base articulations, but a direct measurement against a
++  // known analytic torque (single revolute rod: |tau| = m*g*L/2) shows the joint
++  // DoF terms start at index 0, so the offset is 0.
+   if (coriolisAndCentrifugal) {
+     mPxArticulation->copyInternalStateToCache(*mCache, PxArticulationCacheFlag::eVELOCITY);
+-    mPxArticulation->computeCoriolisAndCentrifugalForce(*mCache);
+-    f += Eigen::Map<Eigen::VectorXf>(mCache->jointForce, n);
++    mPxArticulation->computeCoriolisCompensation(*mCache);
++    f += Eigen::Map<Eigen::VectorXf>(mCache->coriolisForce, n);
+   }
+   if (gravity) {
+-    mPxArticulation->computeGeneralizedGravityForce(*mCache);
+-    f += Eigen::Map<Eigen::VectorXf>(mCache->jointForce, n);
++    mPxArticulation->computeGravityCompensation(*mCache);
++    f += Eigen::Map<Eigen::VectorXf>(mCache->gravityCompensationForce, n);
+   }
+   return f;
+ }
+@@ -514,7 +523,7 @@ PhysxArticulation::~PhysxArticulation() {
+ }
+ 
+ int PhysxArticulation::getGpuIndex() const {
+-  return getPxArticulation()->getGpuArticulationIndex();
++  return getPxArticulation()->getGPUIndex();
+ }
+ 
+ } // namespace physx
+diff --git a/src/physx/joint_component.cpp b/src/physx/joint_component.cpp
+index f5d9d44a..000d7390 100644
+--- a/src/physx/joint_component.cpp
++++ b/src/physx/joint_component.cpp
+@@ -203,7 +203,10 @@ void PhysxDriveComponent::setXTwistDriveProperties(float stiffness, float dampin
+ }
+ void PhysxDriveComponent::setYZSwingDriveProperties(float stiffness, float damping,
+                                                     float forceLimit, DriveMode mode) {
+-  setDrive(PxD6Drive::eSWING, stiffness, damping, forceLimit, mode);
++  // PhysX 5.10 split the combined eSWING drive into eSWING1 (Y) and
++  // eSWING2 (Z). Drive both identically to preserve 5.3 semantics.
++  setDrive(PxD6Drive::eSWING1, stiffness, damping, forceLimit, mode);
++  setDrive(PxD6Drive::eSWING2, stiffness, damping, forceLimit, mode);
+ }
+ void PhysxDriveComponent::setSlerpDriveProperties(float stiffness, float damping, float forceLimit,
+                                                   DriveMode mode) {
+@@ -240,7 +243,9 @@ PhysxDriveComponent::getXTwistDriveProperties() const {
+ }
+ std::tuple<float, float, float, PhysxDriveComponent::DriveMode>
+ PhysxDriveComponent::getYZSwingDriveProperties() const {
+-  auto d = mJoint->getDrive(PxD6Drive::eSWING);
++  // eSWING1 and eSWING2 are always written together by
++  // setYZSwingDriveProperties, so reading either returns the same values.
++  auto d = mJoint->getDrive(PxD6Drive::eSWING1);
+   return {d.stiffness, d.damping, d.forceLimit,
+           d.flags.isSet(PxD6JointDriveFlag::eACCELERATION) ? DriveMode::eACCELERATION
+                                                            : DriveMode::eFORCE};
+diff --git a/src/physx/material.cpp b/src/physx/material.cpp
+index 68539de7..efa97e26 100644
+--- a/src/physx/material.cpp
++++ b/src/physx/material.cpp
+@@ -24,7 +24,8 @@ PhysxMaterial::PhysxMaterial(float staticFriction, float dynamicFriction, float
+     : mEngine(PhysxEngine::Get()) {
+   mMaterial =
+       mEngine->getPxPhysics()->createMaterial(staticFriction, dynamicFriction, restitution);
+-  mMaterial->setFlag(PxMaterialFlag::eIMPROVED_PATCH_FRICTION, true);
++  // PxMaterialFlag::eIMPROVED_PATCH_FRICTION was removed in PhysX 5.10;
++  // improved patch friction is now the engine's only behaviour.
+ }
+ 
+ PhysxMaterial::~PhysxMaterial() { mMaterial->release(); }
+diff --git a/src/physx/physx_default.cpp b/src/physx/physx_default.cpp
+index b9acf08d..bba33905 100644
+--- a/src/physx/physx_default.cpp
++++ b/src/physx/physx_default.cpp
+@@ -31,7 +31,7 @@ static PhysxBodyConfig gBodyConfig{};
+ static PhysxShapeConfig gShapeConfig{};
+ static PhysxSDFShapeConfig gSDFConfig{};
+ 
+-static ::physx::PxgDynamicsMemoryConfig gGpuMemoryConfig{};
++static ::physx::PxGpuDynamicsMemoryConfig gGpuMemoryConfig{};
+ 
+ void PhysxDefault::SetDefaultMaterial(float staticFriction, float dynamicFriction,
+                                       float restitution) {
+@@ -67,7 +67,7 @@ void PhysxDefault::setGpuMemoryConfig(uint32_t tempBufferCapacity, uint32_t maxR
+   gGpuMemoryConfig.collisionStackSize = collisionStackSize;
+ }
+ 
+-::physx::PxgDynamicsMemoryConfig const &PhysxDefault::getGpuMemoryConfig() {
++::physx::PxGpuDynamicsMemoryConfig const &PhysxDefault::getGpuMemoryConfig() {
+   return gGpuMemoryConfig;
+ }
+ 
+@@ -120,7 +120,13 @@ void PhysxDefault::setSDFShapeConfig(PhysxSDFShapeConfig const &c) { gSDFConfig
+ PhysxSDFShapeConfig PhysxDefault::getSDFShapeConfig() { return gSDFConfig; }
+ 
+ bool PhysxDefault::GetGPUEnabled() { return gGPUEnabled; }
+-std::string PhysxDefault::getPhysxVersion() { return PHYSX_VERSION; }
++std::string PhysxDefault::getPhysxVersion() {
++  // The precompiled distribution injected a PHYSX_VERSION macro; a source
++  // build does not, so derive it from the SDK's own version header.
++  return std::to_string(PX_PHYSICS_VERSION_MAJOR) + "." +
++         std::to_string(PX_PHYSICS_VERSION_MINOR) + "." +
++         std::to_string(PX_PHYSICS_VERSION_BUGFIX);
++}
+ 
+ } // namespace physx
+ } // namespace sapien
+diff --git a/src/physx/physx_engine.cpp b/src/physx/physx_engine.cpp
+index 9930bd25..0b3c07c8 100644
+--- a/src/physx/physx_engine.cpp
++++ b/src/physx/physx_engine.cpp
+@@ -101,7 +101,7 @@ PhysxEngine::PhysxEngine(float toleranceLength, float toleranceSpeed) {
+   if (!PhysxDefault::GetGPUEnabled()) {
+     throw std::runtime_error("Using CUDA is not allowed when PhysX GPU is not enabled.");
+   }
+-#if PX_SUPPORT_GPU_PHYSX
++#if PX_SUPPORT_GPU_PHYSX && defined(SAPIEN_CUDA)
+   if (mCudaContextManagers.contains(cudaId)) {
+     return mCudaContextManagers.at(cudaId);
+   }
+diff --git a/src/physx/physx_system.cpp b/src/physx/physx_system.cpp
+index 6797af97..a40e0863 100644
+--- a/src/physx/physx_system.cpp
++++ b/src/physx/physx_system.cpp
+@@ -25,6 +25,8 @@
+ #include "sapien/physx/rigid_component.h"
+ #include "sapien/profiler.h"
+ #include <extensions/PxExtensionsAPI.h>
++#include <algorithm>
++#include <unordered_map>
+ 
+ #ifdef SAPIEN_CUDA
+ #include "./physx_system.cuh"
+@@ -36,6 +38,14 @@ using namespace physx;
+ namespace sapien {
+ namespace physx {
+ 
++// Every buffer stride in the direct-GPU port below assumes these layouts. If
++// PhysX ever pads them differently, a compile error is far preferable to
++// silently wrong physics.
++static_assert(sizeof(::physx::PxTransform) == 28, "PxTransform layout changed");
++static_assert(sizeof(::physx::PxVec3) == 12, "PxVec3 layout changed");
++static_assert(sizeof(::physx::PxRigidDynamicGPUIndex) == 4, "GPU index width changed");
++static_assert(sizeof(::physx::PxArticulationGPUIndex) == 4, "GPU index width changed");
++
+ struct SapienBodyDataTest {
+   Pose pose;
+   Vec3 v;
+@@ -515,8 +525,12 @@ void PhysxSystemGpu::copyContactData() {
+     mCudaContactBuffer = CudaArray({1024, sizeof(PxGpuContactPair)}, "u1");
+   }
+ 
++  auto &gpu = mPxScene->getDirectGPUAPI();
++
+   SAPIEN_PROFILE_BLOCK_BEGIN("fetch contact count");
+-  mPxScene->copyContactData(mCudaContactBuffer.ptr, 0, mCudaContactCount.ptr);
++  // 5.10 signature: copyContactData(data, nbContactPairs, maxPairs, start, finish)
++  // -- the middle two arguments swapped relative to 5.3.
++  gpu.copyContactData(mCudaContactBuffer.ptr, (PxU32 *)mCudaContactCount.ptr, 0);
+   cudaMemcpy(&mContactCount, mCudaContactCount.ptr, sizeof(int), cudaMemcpyDeviceToHost);
+   SAPIEN_PROFILE_BLOCK_END;
+ 
+@@ -526,7 +540,7 @@ void PhysxSystemGpu::copyContactData() {
+     mCudaContactBuffer = CudaArray({size, sizeof(PxGpuContactPair)}, "u1");
+   }
+ 
+-  mPxScene->copyContactData(mCudaContactBuffer.ptr, size, mCudaContactCount.ptr);
++  gpu.copyContactData(mCudaContactBuffer.ptr, (PxU32 *)mCudaContactCount.ptr, size);
+ 
+   mContactUpToDate = true;
+ }
+@@ -573,13 +587,25 @@ void PhysxSystemGpu::gpuFetchRigidDynamicData() {
+   }
+ 
+   ensureCudaDevice();
+-  mPxScene->copyBodyData((PxGpuBodyData *)mCudaRigidDynamicScratch.ptr,
+-                         (PxGpuActorPair *)mCudaRigidDynamicIndexBuffer.ptr,
+-                         mCudaRigidDynamicIndexBuffer.shape.at(0), mCudaEventWait.event);
++  auto &gpu = mPxScene->getDirectGPUAPI();
++  auto *indices = (PxRigidDynamicGPUIndex *)mCudaRigidDynamicIndexBuffer.ptr;
++  const uint32_t count = mCudaRigidDynamicIndexBuffer.shape.at(0);
++
++  // 5.10 splits the old packed PxGpuBodyData into three typed reads. PhysX
++  // serialises them internally, so only the last records the completion event.
++  gpu.getRigidDynamicData(mCudaRigidDynamicPoseScratch.ptr, indices,
++                          PxRigidDynamicGPUAPIReadType::eGLOBAL_POSE, count);
++  gpu.getRigidDynamicData(mCudaRigidDynamicLinVelScratch.ptr, indices,
++                          PxRigidDynamicGPUAPIReadType::eLINEAR_VELOCITY, count);
++  gpu.getRigidDynamicData(mCudaRigidDynamicAngVelScratch.ptr, indices,
++                          PxRigidDynamicGPUAPIReadType::eANGULAR_VELOCITY, count, NULL,
++                          mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+-  body_data_physx_to_sapien(mCudaRigidDynamicHandle.ptr, mCudaRigidDynamicScratch.ptr,
+-                            mCudaRigidDynamicOffsetBuffer.ptr,
+-                            mCudaRigidDynamicIndexBuffer.shape.at(0), mCudaStream);
++
++  body_data_physx_to_sapien(mCudaRigidDynamicHandle.ptr, mCudaRigidDynamicPoseScratch.ptr,
++                            mCudaRigidDynamicLinVelScratch.ptr,
++                            mCudaRigidDynamicAngVelScratch.ptr,
++                            mCudaRigidDynamicOffsetBuffer.ptr, count, mCudaStream);
+ }
+ 
+ void PhysxSystemGpu::gpuFetchArticulationLinkPose() {
+@@ -590,9 +616,10 @@ void PhysxSystemGpu::gpuFetchArticulationLinkPose() {
+   }
+ 
+   ensureCudaDevice();
+-  mPxScene->copyArticulationData(mCudaLinkPoseScratch.ptr, mCudaArticulationIndexBuffer.ptr,
+-                                 PxArticulationGpuDataType::eLINK_TRANSFORM,
+-                                 mCudaArticulationIndexBuffer.shape.at(0), mCudaEventWait.event);
++  mPxScene->getDirectGPUAPI().getArticulationData(
++      mCudaLinkPoseScratch.ptr, (PxArticulationGPUIndex *)mCudaArticulationIndexBuffer.ptr,
++      PxArticulationGPUAPIReadType::eLINK_GLOBAL_POSE,
++      mCudaArticulationIndexBuffer.shape.at(0), NULL, mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+   link_pose_physx_to_sapien(
+       mCudaLinkHandle.ptr, mCudaLinkPoseScratch.ptr, mCudaArticulationOffsetBuffer.ptr,
+@@ -609,13 +636,19 @@ void PhysxSystemGpu::gpuFetchArticulationLinkVel() {
+ 
+   ensureCudaDevice();
+ 
+-  mPxScene->copyArticulationData(mCudaLinkVelScratch.ptr, mCudaArticulationIndexBuffer.ptr,
+-                                 PxArticulationGpuDataType::eLINK_VELOCITY,
+-                                 mCudaArticulationIndexBuffer.shape.at(0), mCudaEventWait.event);
++  auto &gpu = mPxScene->getDirectGPUAPI();
++  auto *idx = (PxArticulationGPUIndex *)mCudaArticulationIndexBuffer.ptr;
++  const uint32_t nArt = mCudaArticulationIndexBuffer.shape.at(0);
++
++  gpu.getArticulationData(mCudaLinkLinVelScratch.ptr, idx,
++                          PxArticulationGPUAPIReadType::eLINK_LINEAR_VELOCITY, nArt);
++  gpu.getArticulationData(mCudaLinkAngVelScratch.ptr, idx,
++                          PxArticulationGPUAPIReadType::eLINK_ANGULAR_VELOCITY, nArt, NULL,
++                          mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+-  link_vel_physx_to_sapien(mCudaLinkHandle.ptr, mCudaLinkVelScratch.ptr,
+-                           mCudaArticulationIndexBuffer.shape.at(0) * mGpuArticulationMaxLinkCount,
+-                           mCudaStream);
++  link_vel_physx_to_sapien(mCudaLinkHandle.ptr, mCudaLinkLinVelScratch.ptr,
++                           mCudaLinkAngVelScratch.ptr,
++                           nArt * mGpuArticulationMaxLinkCount, mCudaStream);
+ }
+ 
+ void PhysxSystemGpu::gpuFetchArticulationQpos() {
+@@ -627,9 +660,10 @@ void PhysxSystemGpu::gpuFetchArticulationQpos() {
+ 
+   ensureCudaDevice();
+ 
+-  mPxScene->copyArticulationData(mCudaQposHandle.ptr, mCudaArticulationIndexBuffer.ptr,
+-                                 PxArticulationGpuDataType::eJOINT_POSITION,
+-                                 mCudaArticulationIndexBuffer.shape.at(0), mCudaEventWait.event);
++  mPxScene->getDirectGPUAPI().getArticulationData(
++      mCudaQposHandle.ptr, (PxArticulationGPUIndex *)mCudaArticulationIndexBuffer.ptr,
++      PxArticulationGPUAPIReadType::eJOINT_POSITION, mCudaArticulationIndexBuffer.shape.at(0), NULL,
++      mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+ }
+ 
+@@ -642,9 +676,10 @@ void PhysxSystemGpu::gpuFetchArticulationQvel() {
+ 
+   ensureCudaDevice();
+ 
+-  mPxScene->copyArticulationData(mCudaQvelHandle.ptr, mCudaArticulationIndexBuffer.ptr,
+-                                 PxArticulationGpuDataType::eJOINT_VELOCITY,
+-                                 mCudaArticulationIndexBuffer.shape.at(0), mCudaEventWait.event);
++  mPxScene->getDirectGPUAPI().getArticulationData(
++      mCudaQvelHandle.ptr, (PxArticulationGPUIndex *)mCudaArticulationIndexBuffer.ptr,
++      PxArticulationGPUAPIReadType::eJOINT_VELOCITY, mCudaArticulationIndexBuffer.shape.at(0), NULL,
++      mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+ }
+ 
+@@ -657,9 +692,10 @@ void PhysxSystemGpu::gpuFetchArticulationQTargetPos() {
+ 
+   ensureCudaDevice();
+ 
+-  mPxScene->copyArticulationData(mCudaQTargetPosHandle.ptr, mCudaArticulationIndexBuffer.ptr,
+-                                 PxArticulationGpuDataType::eJOINT_TARGET_POSITION,
+-                                 mCudaArticulationIndexBuffer.shape.at(0), mCudaEventWait.event);
++  mPxScene->getDirectGPUAPI().getArticulationData(
++      mCudaQTargetPosHandle.ptr, (PxArticulationGPUIndex *)mCudaArticulationIndexBuffer.ptr,
++      PxArticulationGPUAPIReadType::eJOINT_TARGET_POSITION, mCudaArticulationIndexBuffer.shape.at(0), NULL,
++      mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+ }
+ 
+@@ -672,9 +708,10 @@ void PhysxSystemGpu::gpuFetchArticulationQTargetVel() {
+ 
+   ensureCudaDevice();
+ 
+-  mPxScene->copyArticulationData(mCudaQTargetVelHandle.ptr, mCudaArticulationIndexBuffer.ptr,
+-                                 PxArticulationGpuDataType::eJOINT_TARGET_VELOCITY,
+-                                 mCudaArticulationIndexBuffer.shape.at(0), mCudaEventWait.event);
++  mPxScene->getDirectGPUAPI().getArticulationData(
++      mCudaQTargetVelHandle.ptr, (PxArticulationGPUIndex *)mCudaArticulationIndexBuffer.ptr,
++      PxArticulationGPUAPIReadType::eJOINT_TARGET_VELOCITY, mCudaArticulationIndexBuffer.shape.at(0), NULL,
++      mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+ }
+ 
+@@ -687,10 +724,11 @@ void PhysxSystemGpu::gpuFetchArticulationLinkIncomingJointForce() {
+ 
+   ensureCudaDevice();
+ 
+-  mPxScene->copyArticulationData(mCudaArticulationLinkIncomingJointForceBuffer.ptr,
+-                                 mCudaArticulationIndexBuffer.ptr,
+-                                 PxArticulationGpuDataType::eLINK_INCOMING_JOINT_FORCE,
+-                                 mCudaArticulationIndexBuffer.shape.at(0), mCudaEventWait.event);
++  mPxScene->getDirectGPUAPI().getArticulationData(
++      mCudaArticulationLinkIncomingJointForceBuffer.ptr,
++      (PxArticulationGPUIndex *)mCudaArticulationIndexBuffer.ptr,
++      PxArticulationGPUAPIReadType::eLINK_INCOMING_JOINT_FORCE,
++      mCudaArticulationIndexBuffer.shape.at(0), NULL, mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+ }
+ 
+@@ -702,9 +740,10 @@ void PhysxSystemGpu::gpuFetchArticulationQacc() {
+   }
+   ensureCudaDevice();
+ 
+-  mPxScene->copyArticulationData(mCudaQaccHandle.ptr, mCudaArticulationIndexBuffer.ptr,
+-                                 PxArticulationGpuDataType::eJOINT_ACCELERATION,
+-                                 mCudaArticulationIndexBuffer.shape.at(0), mCudaEventWait.event);
++  mPxScene->getDirectGPUAPI().getArticulationData(
++      mCudaQaccHandle.ptr, (PxArticulationGPUIndex *)mCudaArticulationIndexBuffer.ptr,
++      PxArticulationGPUAPIReadType::eJOINT_ACCELERATION, mCudaArticulationIndexBuffer.shape.at(0), NULL,
++      mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+ }
+ 
+@@ -713,11 +752,20 @@ void PhysxSystemGpu::gpuUpdateArticulationKinematics() {
+ 
+   ensureCudaDevice();
+ 
++  if (mGpuArticulationCount == 0) {
++    return;
++  }
++
+   // wait for previous apply to finish
+   checkCudaErrors(cudaDeviceSynchronize());
+ 
+-  // also synchronously wait for the update to finish
+-  mPxScene->updateArticulationsKinematic(nullptr);
++  // PxScene::updateArticulationsKinematic() was removed in 5.10; the equivalent
++  // is a direct-GPU compute op that ignores the data pointer.
++  mPxScene->getDirectGPUAPI().computeArticulationData(
++      NULL, (PxArticulationGPUIndex *)mCudaArticulationIndexBuffer.ptr,
++      PxArticulationGPUAPIComputeType::eUPDATE_KINEMATIC,
++      mCudaArticulationIndexBuffer.shape.at(0));
++  checkCudaErrors(cudaDeviceSynchronize());
+ }
+ 
+ void PhysxSystemGpu::gpuApplyRigidDynamicData() {
+@@ -729,15 +777,24 @@ void PhysxSystemGpu::gpuApplyRigidDynamicData() {
+   }
+ 
+   ensureCudaDevice();
+-  body_data_sapien_to_physx(mCudaRigidDynamicScratch.ptr, mCudaRigidDynamicHandle.ptr,
+-                            mCudaRigidDynamicOffsetBuffer.ptr,
+-                            mCudaRigidDynamicIndexBuffer.shape.at(0), mCudaStream);
+-
++  const uint32_t count = mCudaRigidDynamicIndexBuffer.shape.at(0);
++  body_data_sapien_to_physx(mCudaRigidDynamicPoseScratch.ptr,
++                            mCudaRigidDynamicLinVelScratch.ptr,
++                            mCudaRigidDynamicAngVelScratch.ptr, mCudaRigidDynamicHandle.ptr,
++                            mCudaRigidDynamicOffsetBuffer.ptr, count, mCudaStream);
+   mCudaEventRecord.record(mCudaStream);
+-  mPxScene->applyActorData(mCudaRigidDynamicScratch.ptr,
+-                           (PxGpuActorPair *)mCudaRigidDynamicIndexBuffer.ptr,
+-                           PxActorCacheFlag::eACTOR_DATA, mCudaRigidDynamicIndexBuffer.shape.at(0),
+-                           mCudaEventRecord.event, mCudaEventWait.event);
++
++  auto &gpu = mPxScene->getDirectGPUAPI();
++  auto *indices = (PxRigidDynamicGPUIndex *)mCudaRigidDynamicIndexBuffer.ptr;
++  gpu.setRigidDynamicData(mCudaRigidDynamicPoseScratch.ptr, indices,
++                          PxRigidDynamicGPUAPIWriteType::eGLOBAL_POSE, count,
++                          mCudaEventRecord.event);
++  gpu.setRigidDynamicData(mCudaRigidDynamicLinVelScratch.ptr, indices,
++                          PxRigidDynamicGPUAPIWriteType::eLINEAR_VELOCITY, count,
++                          mCudaEventRecord.event);
++  gpu.setRigidDynamicData(mCudaRigidDynamicAngVelScratch.ptr, indices,
++                          PxRigidDynamicGPUAPIWriteType::eANGULAR_VELOCITY, count,
++                          mCudaEventRecord.event, mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+ }
+ 
+@@ -755,15 +812,26 @@ void PhysxSystemGpu::gpuApplyRigidDynamicData(CudaArrayHandle const &indices) {
+   // gather indices to physx indices
+   // gather sapien poses into physx poses
+   ensureCudaDevice();
+-  body_data_sapien_to_physx(mCudaRigidDynamicScratch.ptr, mCudaRigidDynamicIndexScratch.ptr,
+-                            mCudaRigidDynamicHandle.ptr, mCudaRigidDynamicIndexBuffer.ptr,
+-                            indices.ptr, mCudaRigidDynamicOffsetBuffer.ptr, indices.shape.at(0),
+-                            mCudaStream);
++  const uint32_t count = indices.shape.at(0);
++  body_data_sapien_to_physx(mCudaRigidDynamicPoseScratch.ptr,
++                            mCudaRigidDynamicLinVelScratch.ptr,
++                            mCudaRigidDynamicAngVelScratch.ptr,
++                            mCudaRigidDynamicIndexScratch.ptr, mCudaRigidDynamicHandle.ptr,
++                            mCudaRigidDynamicIndexBuffer.ptr, indices.ptr,
++                            mCudaRigidDynamicOffsetBuffer.ptr, count, mCudaStream);
+   mCudaEventRecord.record(mCudaStream);
+-  mPxScene->applyActorData(mCudaRigidDynamicScratch.ptr,
+-                           (PxGpuActorPair *)mCudaRigidDynamicIndexScratch.ptr,
+-                           PxActorCacheFlag::eACTOR_DATA, indices.shape.at(0),
+-                           mCudaEventRecord.event, mCudaEventWait.event);
++
++  auto &gpu = mPxScene->getDirectGPUAPI();
++  auto *idx = (PxRigidDynamicGPUIndex *)mCudaRigidDynamicIndexScratch.ptr;
++  gpu.setRigidDynamicData(mCudaRigidDynamicPoseScratch.ptr, idx,
++                          PxRigidDynamicGPUAPIWriteType::eGLOBAL_POSE, count,
++                          mCudaEventRecord.event);
++  gpu.setRigidDynamicData(mCudaRigidDynamicLinVelScratch.ptr, idx,
++                          PxRigidDynamicGPUAPIWriteType::eLINEAR_VELOCITY, count,
++                          mCudaEventRecord.event);
++  gpu.setRigidDynamicData(mCudaRigidDynamicAngVelScratch.ptr, idx,
++                          PxRigidDynamicGPUAPIWriteType::eANGULAR_VELOCITY, count,
++                          mCudaEventRecord.event, mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+ }
+ 
+@@ -773,11 +841,17 @@ void PhysxSystemGpu::gpuApplyRigidDynamicForce() {
+   if (mRigidDynamicComponents.empty()) {
+     return;
+   }
++  // SAPIEN stores force at a 4-float (16 byte) stride; 5.10 wants packed PxVec3.
++  ensureCudaDevice();
++  const uint32_t count = mCudaRigidDynamicIndexBuffer.shape.at(0);
++  pack_vec4_to_vec3(mCudaRigidDynamicLinVelScratch.ptr, mCudaRigidDynamicForceHandle.ptr, count,
++                    mCudaStream);
+   mCudaEventRecord.record(mCudaStream);
+-  mPxScene->applyActorData(mCudaRigidDynamicForceHandle.ptr,
+-                           (PxGpuActorPair *)mCudaRigidDynamicIndexBuffer.ptr,
+-                           PxActorCacheFlag::eFORCE, mCudaRigidDynamicIndexBuffer.shape.at(0),
+-                           mCudaEventRecord.event, mCudaEventWait.event);
++  mPxScene->getDirectGPUAPI().setRigidDynamicData(
++      mCudaRigidDynamicLinVelScratch.ptr,
++      (PxRigidDynamicGPUIndex *)mCudaRigidDynamicIndexBuffer.ptr,
++      PxRigidDynamicGPUAPIWriteType::eFORCE, count, mCudaEventRecord.event,
++      mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+ }
+ 
+@@ -787,16 +861,23 @@ void PhysxSystemGpu::gpuApplyRigidDynamicTorque() {
+   if (mRigidDynamicComponents.empty()) {
+     return;
+   }
++  // Same 16-byte-stride repack as force above.
++  ensureCudaDevice();
++  const uint32_t count = mCudaRigidDynamicIndexBuffer.shape.at(0);
++  pack_vec4_to_vec3(mCudaRigidDynamicAngVelScratch.ptr, mCudaRigidDynamicTorqueHandle.ptr, count,
++                    mCudaStream);
+   mCudaEventRecord.record(mCudaStream);
+-  mPxScene->applyActorData(mCudaRigidDynamicTorqueHandle.ptr,
+-                           (PxGpuActorPair *)mCudaRigidDynamicIndexBuffer.ptr,
+-                           PxActorCacheFlag::eTORQUE, mCudaRigidDynamicIndexBuffer.shape.at(0),
+-                           mCudaEventRecord.event, mCudaEventWait.event);
++  mPxScene->getDirectGPUAPI().setRigidDynamicData(
++      mCudaRigidDynamicAngVelScratch.ptr,
++      (PxRigidDynamicGPUIndex *)mCudaRigidDynamicIndexBuffer.ptr,
++      PxRigidDynamicGPUAPIWriteType::eTORQUE, count, mCudaEventRecord.event,
++      mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+ }
+ 
+ void PhysxSystemGpu::gpuApplyArticulationRootPose() {
+-  gpuApplyArticulationRootPose(mCudaArticulationIndexBuffer.handle());
++  // The indexed overload takes SAPIEN articulation slots, not PhysX GPU indices.
++  gpuApplyArticulationRootPose(mCudaArticulationIdentityIndex.handle());
+ }
+ 
+ void PhysxSystemGpu::gpuApplyArticulationRootPose(CudaArrayHandle const &indices) {
+@@ -811,18 +892,22 @@ void PhysxSystemGpu::gpuApplyArticulationRootPose(CudaArrayHandle const &indices
+   }
+   ensureCudaDevice();
+ 
+-  root_pose_sapien_to_physx(mCudaLinkPoseScratch.ptr, mCudaLinkHandle.ptr, indices.ptr,
++  const uint32_t count = indices.shape.at(0);
++  root_pose_sapien_to_physx(mCudaRootPoseScratch.ptr, mCudaArticulationIndexScratch.ptr,
++                            mCudaLinkHandle.ptr, mCudaArticulationIndexBuffer.ptr, indices.ptr,
+                             mCudaArticulationOffsetBuffer.ptr, mGpuArticulationMaxLinkCount,
+-                            indices.shape.at(0), mCudaStream);
++                            count, mCudaStream);
+   mCudaEventRecord.record(mCudaStream);
+-  mPxScene->applyArticulationData(mCudaLinkPoseScratch.ptr, indices.ptr,
+-                                  PxArticulationGpuDataType::eROOT_TRANSFORM, indices.shape.at(0),
+-                                  mCudaEventRecord.event, mCudaEventWait.event);
++  mPxScene->getDirectGPUAPI().setArticulationData(
++      mCudaRootPoseScratch.ptr, (PxArticulationGPUIndex *)mCudaArticulationIndexScratch.ptr,
++      PxArticulationGPUAPIWriteType::eROOT_GLOBAL_POSE, count, mCudaEventRecord.event,
++      mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+ }
+ 
+ void PhysxSystemGpu::gpuApplyArticulationRootVel() {
+-  gpuApplyArticulationRootVel(mCudaArticulationIndexBuffer.handle());
++  // The indexed overload takes SAPIEN articulation slots, not PhysX GPU indices.
++  gpuApplyArticulationRootVel(mCudaArticulationIdentityIndex.handle());
+ }
+ 
+ void PhysxSystemGpu::gpuApplyArticulationRootVel(CudaArrayHandle const &indices) {
+@@ -837,17 +922,27 @@ void PhysxSystemGpu::gpuApplyArticulationRootVel(CudaArrayHandle const &indices)
+   }
+   ensureCudaDevice();
+ 
+-  root_vel_sapien_to_physx(mCudaLinkVelScratch.ptr, mCudaLinkHandle.ptr, indices.ptr,
+-                           mGpuArticulationMaxLinkCount, indices.shape.at(0), mCudaStream);
++  const uint32_t count = indices.shape.at(0);
++  root_vel_sapien_to_physx(mCudaRootLinVelScratch.ptr, mCudaRootAngVelScratch.ptr,
++                           mCudaArticulationIndexScratch.ptr, mCudaLinkHandle.ptr,
++                           mCudaArticulationIndexBuffer.ptr, indices.ptr,
++                           mGpuArticulationMaxLinkCount, count, mCudaStream);
+   mCudaEventRecord.record(mCudaStream);
+-  mPxScene->applyArticulationData(mCudaLinkVelScratch.ptr, indices.ptr,
+-                                  PxArticulationGpuDataType::eROOT_VELOCITY, indices.shape.at(0),
+-                                  mCudaEventRecord.event, mCudaEventWait.event);
++
++  auto &gpu = mPxScene->getDirectGPUAPI();
++  auto *idx = (PxArticulationGPUIndex *)mCudaArticulationIndexScratch.ptr;
++  gpu.setArticulationData(mCudaRootLinVelScratch.ptr, idx,
++                          PxArticulationGPUAPIWriteType::eROOT_LINEAR_VELOCITY, count,
++                          mCudaEventRecord.event);
++  gpu.setArticulationData(mCudaRootAngVelScratch.ptr, idx,
++                          PxArticulationGPUAPIWriteType::eROOT_ANGULAR_VELOCITY, count,
++                          mCudaEventRecord.event, mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+ }
+ 
+ void PhysxSystemGpu::gpuApplyArticulationQpos() {
+-  gpuApplyArticulationQpos(mCudaArticulationIndexBuffer.handle());
++  // The indexed overload takes SAPIEN articulation slots, not PhysX GPU indices.
++  gpuApplyArticulationQpos(mCudaArticulationIdentityIndex.handle());
+ }
+ 
+ void PhysxSystemGpu::gpuApplyArticulationQpos(CudaArrayHandle const &indices) {
+@@ -862,15 +957,24 @@ void PhysxSystemGpu::gpuApplyArticulationQpos(CudaArrayHandle const &indices) {
+   }
+   ensureCudaDevice();
+ 
++  // 5.10 pairs data block x with gpuIndices[x], so a subset must be compacted
++  // on both sides. The 5.3 code passed the full index array with a subset count.
++  const uint32_t count = indices.shape.at(0);
++  gather_dof_blocks(mCudaArticulationDofScratch.ptr, mCudaArticulationIndexScratch.ptr,
++                    mCudaQposHandle.ptr, mCudaArticulationIndexBuffer.ptr, indices.ptr,
++                    mGpuArticulationMaxDof, count, mCudaStream);
+   mCudaEventRecord.record(mCudaStream);
+-  mPxScene->applyArticulationData(mCudaQposHandle.ptr, mCudaArticulationIndexBuffer.ptr,
+-                                  PxArticulationGpuDataType::eJOINT_POSITION, indices.shape.at(0),
+-                                  mCudaEventRecord.event, mCudaEventWait.event);
++  mPxScene->getDirectGPUAPI().setArticulationData(
++      mCudaArticulationDofScratch.ptr,
++      (PxArticulationGPUIndex *)mCudaArticulationIndexScratch.ptr,
++      PxArticulationGPUAPIWriteType::eJOINT_POSITION, count, mCudaEventRecord.event,
++      mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+ }
+ 
+ void PhysxSystemGpu::gpuApplyArticulationQvel() {
+-  gpuApplyArticulationQvel(mCudaArticulationIndexBuffer.handle());
++  // The indexed overload takes SAPIEN articulation slots, not PhysX GPU indices.
++  gpuApplyArticulationQvel(mCudaArticulationIdentityIndex.handle());
+ }
+ 
+ void PhysxSystemGpu::gpuApplyArticulationQvel(CudaArrayHandle const &indices) {
+@@ -885,15 +989,24 @@ void PhysxSystemGpu::gpuApplyArticulationQvel(CudaArrayHandle const &indices) {
+   }
+   ensureCudaDevice();
+ 
++  // 5.10 pairs data block x with gpuIndices[x], so a subset must be compacted
++  // on both sides. The 5.3 code passed the full index array with a subset count.
++  const uint32_t count = indices.shape.at(0);
++  gather_dof_blocks(mCudaArticulationDofScratch.ptr, mCudaArticulationIndexScratch.ptr,
++                    mCudaQvelHandle.ptr, mCudaArticulationIndexBuffer.ptr, indices.ptr,
++                    mGpuArticulationMaxDof, count, mCudaStream);
+   mCudaEventRecord.record(mCudaStream);
+-  mPxScene->applyArticulationData(mCudaQvelHandle.ptr, mCudaArticulationIndexBuffer.ptr,
+-                                  PxArticulationGpuDataType::eJOINT_VELOCITY, indices.shape.at(0),
+-                                  mCudaEventRecord.event, mCudaEventWait.event);
++  mPxScene->getDirectGPUAPI().setArticulationData(
++      mCudaArticulationDofScratch.ptr,
++      (PxArticulationGPUIndex *)mCudaArticulationIndexScratch.ptr,
++      PxArticulationGPUAPIWriteType::eJOINT_VELOCITY, count, mCudaEventRecord.event,
++      mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+ }
+ 
+ void PhysxSystemGpu::gpuApplyArticulationQf() {
+-  gpuApplyArticulationQf(mCudaArticulationIndexBuffer.handle());
++  // The indexed overload takes SAPIEN articulation slots, not PhysX GPU indices.
++  gpuApplyArticulationQf(mCudaArticulationIdentityIndex.handle());
+ }
+ 
+ void PhysxSystemGpu::gpuApplyArticulationQf(CudaArrayHandle const &indices) {
+@@ -908,15 +1021,24 @@ void PhysxSystemGpu::gpuApplyArticulationQf(CudaArrayHandle const &indices) {
+   }
+   ensureCudaDevice();
+ 
++  // 5.10 pairs data block x with gpuIndices[x], so a subset must be compacted
++  // on both sides. The 5.3 code passed the full index array with a subset count.
++  const uint32_t count = indices.shape.at(0);
++  gather_dof_blocks(mCudaArticulationDofScratch.ptr, mCudaArticulationIndexScratch.ptr,
++                    mCudaQfHandle.ptr, mCudaArticulationIndexBuffer.ptr, indices.ptr,
++                    mGpuArticulationMaxDof, count, mCudaStream);
+   mCudaEventRecord.record(mCudaStream);
+-  mPxScene->applyArticulationData(mCudaQfHandle.ptr, mCudaArticulationIndexBuffer.ptr,
+-                                  PxArticulationGpuDataType::eJOINT_FORCE, indices.shape.at(0),
+-                                  mCudaEventRecord.event, mCudaEventWait.event);
++  mPxScene->getDirectGPUAPI().setArticulationData(
++      mCudaArticulationDofScratch.ptr,
++      (PxArticulationGPUIndex *)mCudaArticulationIndexScratch.ptr,
++      PxArticulationGPUAPIWriteType::eJOINT_FORCE, count, mCudaEventRecord.event,
++      mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+ }
+ 
+ void PhysxSystemGpu::gpuApplyArticulationQTargetPos() {
+-  gpuApplyArticulationQTargetPos(mCudaArticulationIndexBuffer.handle());
++  // The indexed overload takes SAPIEN articulation slots, not PhysX GPU indices.
++  gpuApplyArticulationQTargetPos(mCudaArticulationIdentityIndex.handle());
+ }
+ 
+ void PhysxSystemGpu::gpuApplyArticulationQTargetPos(CudaArrayHandle const &indices) {
+@@ -931,16 +1053,24 @@ void PhysxSystemGpu::gpuApplyArticulationQTargetPos(CudaArrayHandle const &indic
+   }
+   ensureCudaDevice();
+ 
++  // 5.10 pairs data block x with gpuIndices[x], so a subset must be compacted
++  // on both sides. The 5.3 code passed the full index array with a subset count.
++  const uint32_t count = indices.shape.at(0);
++  gather_dof_blocks(mCudaArticulationDofScratch.ptr, mCudaArticulationIndexScratch.ptr,
++                    mCudaQTargetPosHandle.ptr, mCudaArticulationIndexBuffer.ptr, indices.ptr,
++                    mGpuArticulationMaxDof, count, mCudaStream);
+   mCudaEventRecord.record(mCudaStream);
+-  mPxScene->applyArticulationData(mCudaQTargetPosHandle.ptr, mCudaArticulationIndexBuffer.ptr,
+-                                  PxArticulationGpuDataType::eJOINT_TARGET_POSITION,
+-                                  indices.shape.at(0), mCudaEventRecord.event,
+-                                  mCudaEventWait.event);
++  mPxScene->getDirectGPUAPI().setArticulationData(
++      mCudaArticulationDofScratch.ptr,
++      (PxArticulationGPUIndex *)mCudaArticulationIndexScratch.ptr,
++      PxArticulationGPUAPIWriteType::eJOINT_TARGET_POSITION, count, mCudaEventRecord.event,
++      mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+ }
+ 
+ void PhysxSystemGpu::gpuApplyArticulationQTargetVel() {
+-  gpuApplyArticulationQTargetVel(mCudaArticulationIndexBuffer.handle());
++  // The indexed overload takes SAPIEN articulation slots, not PhysX GPU indices.
++  gpuApplyArticulationQTargetVel(mCudaArticulationIdentityIndex.handle());
+ }
+ 
+ void PhysxSystemGpu::gpuApplyArticulationQTargetVel(CudaArrayHandle const &indices) {
+@@ -955,11 +1085,18 @@ void PhysxSystemGpu::gpuApplyArticulationQTargetVel(CudaArrayHandle const &indic
+   }
+   ensureCudaDevice();
+ 
++  // 5.10 pairs data block x with gpuIndices[x], so a subset must be compacted
++  // on both sides. The 5.3 code passed the full index array with a subset count.
++  const uint32_t count = indices.shape.at(0);
++  gather_dof_blocks(mCudaArticulationDofScratch.ptr, mCudaArticulationIndexScratch.ptr,
++                    mCudaQTargetVelHandle.ptr, mCudaArticulationIndexBuffer.ptr, indices.ptr,
++                    mGpuArticulationMaxDof, count, mCudaStream);
+   mCudaEventRecord.record(mCudaStream);
+-  mPxScene->applyArticulationData(mCudaQTargetVelHandle.ptr, mCudaArticulationIndexBuffer.ptr,
+-                                  PxArticulationGpuDataType::eJOINT_TARGET_VELOCITY,
+-                                  indices.shape.at(0), mCudaEventRecord.event,
+-                                  mCudaEventWait.event);
++  mPxScene->getDirectGPUAPI().setArticulationData(
++      mCudaArticulationDofScratch.ptr,
++      (PxArticulationGPUIndex *)mCudaArticulationIndexScratch.ptr,
++      PxArticulationGPUAPIWriteType::eJOINT_TARGET_VELOCITY, count, mCudaEventRecord.event,
++      mCudaEventWait.event);
+   mCudaEventWait.wait(mCudaStream);
+ }
+ 
+@@ -1117,29 +1254,33 @@ void PhysxSystemGpu::allocateCudaBuffers() {
+                              mGpuArticulationCount * mGpuArticulationMaxDof * 5};
+ 
+   {
+-    mCudaRigidDynamicIndexBuffer = CudaArray({rigidDynamicCount, 4}, "i4");
+-    mCudaRigidDynamicIndexScratch = CudaArray({rigidDynamicCount, 4}, "i4");
++    mCudaRigidDynamicIndexBuffer = CudaArray({rigidDynamicCount}, "u4");
++    mCudaRigidDynamicIndexScratch = CudaArray({rigidDynamicCount}, "u4");
++    mCudaRigidDynamicIdentityIndex = CudaArray({rigidDynamicCount}, "i4");
+     mCudaRigidDynamicOffsetBuffer = CudaArray({rigidDynamicCount, 3}, "f4");
+ 
+     std::vector<std::array<float, 3>> host_offset;
+-    std::vector<PxGpuActorPair> host_index;
++    std::vector<uint32_t> host_index;
++    std::vector<int> host_identity;
+     auto bodies = getRigidDynamicComponents();
+     for (uint32_t i = 0; i < bodies.size(); ++i) {
+       // body set internal gpu id
+       Vec3 offset = getSceneOffset(bodies[i]->getScene());
+       host_offset.push_back({offset.x, offset.y, offset.z});
+ 
+-      PxGpuActorPair pair;
+-      memset(&pair, 0, sizeof(pair));
+-      pair.srcIndex = i;
+-      pair.nodeIndex = bodies[i]->getPxActor()->getInternalIslandNodeIndex();
+-      host_index.push_back(pair);
++      // PhysX 5.10: output slot x corresponds to gpuIndices[x], so listing the
++      // PhysX GPU index in SAPIEN's own order yields SAPIEN's ordering directly.
++      auto *actor = static_cast<PxRigidDynamic *>(bodies[i]->getPxActor());
++      host_index.push_back(static_cast<uint32_t>(actor->getGPUIndex()));
++      host_identity.push_back(static_cast<int>(i));
+ 
+       bodies[i]->internalSetGpuIndex(i);
+     }
+ 
+     checkCudaErrors(cudaMemcpy(mCudaRigidDynamicIndexBuffer.ptr, host_index.data(),
+-                               host_offset.size() * sizeof(int) * 4, cudaMemcpyHostToDevice));
++                               host_index.size() * sizeof(uint32_t), cudaMemcpyHostToDevice));
++    checkCudaErrors(cudaMemcpy(mCudaRigidDynamicIdentityIndex.ptr, host_identity.data(),
++                               host_identity.size() * sizeof(int), cudaMemcpyHostToDevice));
+     checkCudaErrors(cudaMemcpy(mCudaRigidDynamicOffsetBuffer.ptr, host_offset.data(),
+                                host_offset.size() * sizeof(float) * 3, cudaMemcpyHostToDevice));
+   }
+@@ -1147,8 +1288,28 @@ void PhysxSystemGpu::allocateCudaBuffers() {
+   {
+     mCudaArticulationOffsetBuffer = CudaArray({mGpuArticulationCount, 3}, "f4");
+     std::vector<std::array<float, 3>> host_offset(mGpuArticulationCount, {0.f, 0.f, 0.f});
++
++    // PhysX 5.10 removed getGpuArticulationIndex(), which SAPIEN used as its own
++    // dense slot number and which ManiSkill reads back through gpu_pose_index.
++    // Sorting the scene's articulations on getGPUIndex() reproduces exactly the
++    // numbering 5.3 handed out, so downstream indices do not shift.
++    uint32_t nbArt = mPxScene->getNbArticulations();
++    std::vector<PxArticulationReducedCoordinate *> arts(nbArt);
++    mPxScene->getArticulations(arts.data(), nbArt);
++    std::sort(arts.begin(), arts.end(),
++              [](auto *a, auto *b) { return a->getGPUIndex() < b->getGPUIndex(); });
++
++    std::unordered_map<PxArticulationReducedCoordinate *, int> slotOf;
++    std::vector<uint32_t> host_index(nbArt);
++    std::vector<int> host_identity(nbArt);
++    for (uint32_t i = 0; i < nbArt; ++i) {
++      slotOf[arts[i]] = static_cast<int>(i);
++      host_index[i] = static_cast<uint32_t>(arts[i]->getGPUIndex());
++      host_identity[i] = static_cast<int>(i);
++    }
++
+     for (auto a : getArticulationLinkComponents()) {
+-      uint32_t art_idx = a->getArticulation()->getPxArticulation()->getGpuArticulationIndex();
++      int art_idx = slotOf.at(a->getArticulation()->getPxArticulation());
+       if (a->isRoot()) {
+         Vec3 offset = getSceneOffset(a->getScene());
+         host_offset.at(art_idx) = {offset.x, offset.y, offset.z};
+@@ -1160,24 +1321,34 @@ void PhysxSystemGpu::allocateCudaBuffers() {
+                                host_offset.size() * sizeof(float) * 3, cudaMemcpyHostToDevice));
+ 
+     // index
+-    mCudaArticulationIndexBuffer = CudaArray({mGpuArticulationCount}, "i4");
+-    mCudaArticulationIndexScratch = CudaArray({mGpuArticulationCount}, "i4");
+-    std::vector<int> host_index;
+-    for (int i = 0; i < mGpuArticulationCount; ++i) {
+-      host_index.push_back(i);
+-    }
++    mCudaArticulationIndexBuffer = CudaArray({static_cast<int>(nbArt)}, "u4");
++    mCudaArticulationIndexScratch = CudaArray({static_cast<int>(nbArt)}, "u4");
++    mCudaArticulationIdentityIndex = CudaArray({static_cast<int>(nbArt)}, "i4");
+     checkCudaErrors(cudaMemcpy(mCudaArticulationIndexBuffer.ptr, host_index.data(),
+-                               host_index.size() * sizeof(int), cudaMemcpyHostToDevice));
++                               host_index.size() * sizeof(uint32_t), cudaMemcpyHostToDevice));
++    checkCudaErrors(cudaMemcpy(mCudaArticulationIdentityIndex.ptr, host_identity.data(),
++                               host_identity.size() * sizeof(int), cudaMemcpyHostToDevice));
+   }
+ 
+-  int bodySize = rigidDynamicCount * 16 * sizeof(float);
+-  mCudaRigidDynamicScratch = CudaArray({bodySize}, "u1");
++  // PhysX 5.10 hands back one buffer per quantity; sizes follow the SDK types.
++  constexpr int kTransformBytes = 28; // sizeof(PxTransform): PxQuat(16) + PxVec3(12)
++  constexpr int kVec3Bytes = 12;
++  const int nLinks = mGpuArticulationCount * mGpuArticulationMaxLinkCount;
++
++  mCudaRigidDynamicPoseScratch = CudaArray({rigidDynamicCount * kTransformBytes}, "u1");
++  mCudaRigidDynamicLinVelScratch = CudaArray({rigidDynamicCount * kVec3Bytes}, "u1");
++  mCudaRigidDynamicAngVelScratch = CudaArray({rigidDynamicCount * kVec3Bytes}, "u1");
++
++  mCudaLinkPoseScratch = CudaArray({nLinks * kTransformBytes}, "u1");
++  mCudaLinkLinVelScratch = CudaArray({nLinks * kVec3Bytes}, "u1");
++  mCudaLinkAngVelScratch = CudaArray({nLinks * kVec3Bytes}, "u1");
+ 
+-  int linkPoseSize = mGpuArticulationCount * mGpuArticulationMaxLinkCount * 7 * sizeof(float);
+-  mCudaLinkPoseScratch = CudaArray({linkPoseSize}, "u1");
++  mCudaRootPoseScratch = CudaArray({mGpuArticulationCount * kTransformBytes}, "u1");
++  mCudaRootLinVelScratch = CudaArray({mGpuArticulationCount * kVec3Bytes}, "u1");
++  mCudaRootAngVelScratch = CudaArray({mGpuArticulationCount * kVec3Bytes}, "u1");
+ 
+-  int linkVelSize = mGpuArticulationCount * mGpuArticulationMaxLinkCount * 6 * sizeof(float);
+-  mCudaLinkVelScratch = CudaArray({linkVelSize}, "u1");
++  mCudaArticulationDofScratch =
++      CudaArray({mGpuArticulationCount * mGpuArticulationMaxDof}, "f4");
+ }
+ 
+ void PhysxSystemGpu::ensureCudaDevice() { checkCudaErrors(cudaSetDevice(mDevice->cudaId)); }
+diff --git a/src/physx/physx_system.cu b/src/physx/physx_system.cu
+index 14724970..836af5db 100644
+--- a/src/physx/physx_system.cu
++++ b/src/physx/physx_system.cu
+@@ -22,23 +22,27 @@ namespace sapien {
+ namespace physx {
+ 
+ __global__ void body_data_physx_to_sapien_kernel(SapienBodyData *__restrict__ sapien_data,
+-                                                 PhysxBodyData *__restrict__ physx_data,
++                                                 PhysxPose *__restrict__ physx_pose,
++                                                 Vec3 *__restrict__ physx_linvel,
++                                                 Vec3 *__restrict__ physx_angvel,
+                                                  Vec3 *__restrict__ offset, int count) {
+   int g = blockIdx.x * blockDim.x + threadIdx.x;
+   if (g >= count) {
+     return;
+   }
+ 
++  // PhysX quaternions are (x,y,z,w); SapienBodyData stores (w,x,y,z).
+   sapien_data[g] = {
+-      physx_data[g].pose.p - offset[g],
+-      Quat(physx_data[g].pose.q.w, physx_data[g].pose.q.x, physx_data[g].pose.q.y,
+-           physx_data[g].pose.q.z),
+-      physx_data[g].v,
+-      physx_data[g].w,
++      physx_pose[g].p - offset[g],
++      Quat(physx_pose[g].q.w, physx_pose[g].q.x, physx_pose[g].q.y, physx_pose[g].q.z),
++      physx_linvel[g],
++      physx_angvel[g],
+   };
+ }
+ 
+-__global__ void body_data_sapien_to_physx_kernel(PhysxBodyData *__restrict__ physx_data,
++__global__ void body_data_sapien_to_physx_kernel(PhysxPose *__restrict__ physx_pose,
++                                                 Vec3 *__restrict__ physx_linvel,
++                                                 Vec3 *__restrict__ physx_angvel,
+                                                  SapienBodyData *__restrict__ sapien_data,
+                                                  Vec3 *__restrict__ offset, int count) {
+   int g = blockIdx.x * blockDim.x + threadIdx.x;
+@@ -47,20 +51,18 @@ __global__ void body_data_sapien_to_physx_kernel(PhysxBodyData *__restrict__ phy
+   }
+ 
+   SapienBodyData sd = sapien_data[g];
+-
+-  PhysxBodyData pd;
+-  pd.pose.q = {sd.q.x, sd.q.y, sd.q.z, sd.q.w};
+-  pd.pose.p = sd.p + offset[g];
+-  pd.v = sd.v;
+-  pd.w = sd.w;
+-
+-  physx_data[g] = pd;
++  physx_pose[g].q = {sd.q.x, sd.q.y, sd.q.z, sd.q.w};
++  physx_pose[g].p = sd.p + offset[g];
++  physx_linvel[g] = sd.v;
++  physx_angvel[g] = sd.w;
+ }
+ 
+-__global__ void body_data_sapien_to_physx_kernel(PhysxBodyData *__restrict__ physx_data,
+-                                                 int4 *__restrict__ physx_index,
++__global__ void body_data_sapien_to_physx_kernel(PhysxPose *__restrict__ physx_pose,
++                                                 Vec3 *__restrict__ physx_linvel,
++                                                 Vec3 *__restrict__ physx_angvel,
++                                                 uint32_t *__restrict__ physx_index,
+                                                  SapienBodyData *__restrict__ sapien_data,
+-                                                 int4 *__restrict__ sapien_index,
++                                                 uint32_t *__restrict__ sapien_index,
+                                                  int *__restrict__ apply_index,
+                                                  Vec3 *__restrict__ offset, int count) {
+   int g = blockIdx.x * blockDim.x + threadIdx.x;
+@@ -70,15 +72,13 @@ __global__ void body_data_sapien_to_physx_kernel(PhysxBodyData *__restrict__ phy
+ 
+   int i = apply_index[g];
+ 
++  // PhysX 5.10 is strictly positional: data[g] pairs with gpuIndices[g], so both
++  // the payload and the index are written at the compacted position.
+   SapienBodyData sd = sapien_data[i];
+-
+-  PhysxBodyData pd;
+-  pd.pose.q = {sd.q.x, sd.q.y, sd.q.z, sd.q.w};
+-  pd.pose.p = sd.p + offset[i];
+-  pd.v = sd.v;
+-  pd.w = sd.w;
+-
+-  physx_data[g] = pd;
++  physx_pose[g].q = {sd.q.x, sd.q.y, sd.q.z, sd.q.w};
++  physx_pose[g].p = sd.p + offset[i];
++  physx_linvel[g] = sd.v;
++  physx_angvel[g] = sd.w;
+   physx_index[g] = sapien_index[i];
+ }
+ 
+@@ -99,8 +99,10 @@ __global__ void link_pose_physx_to_sapien_kernel(SapienBodyData *__restrict__ sa
+ }
+ 
+ __global__ void root_pose_sapien_to_physx_kernel(PhysxPose *__restrict__ physx_pose,
++                                                 uint32_t *__restrict__ physx_index,
+                                                  SapienBodyData *__restrict__ sapien_data,
+-                                                 int *__restrict__ index,
++                                                 uint32_t *__restrict__ sapien_index,
++                                                 int *__restrict__ apply_index,
+                                                  Vec3 *__restrict__ offset, int link_count,
+                                                  int count) {
+   int g = blockIdx.x * blockDim.x + threadIdx.x;
+@@ -108,38 +110,80 @@ __global__ void root_pose_sapien_to_physx_kernel(PhysxPose *__restrict__ physx_p
+     return;
+   }
+ 
+-  int ai = index[g]; // ith articulation
+-
++  int ai = apply_index[g]; // SAPIEN articulation slot
+   SapienBodyData sd = sapien_data[ai * link_count];
+ 
+-  physx_pose[ai] = {{sd.q.x, sd.q.y, sd.q.z, sd.q.w}, sd.p + offset[ai]};
++  // Positional contract: data[g] pairs with gpuIndices[g]. The 5.3 code scattered
++  // to physx_pose[ai], which was only correct for identity index sets.
++  physx_pose[g] = {{sd.q.x, sd.q.y, sd.q.z, sd.q.w}, sd.p + offset[ai]};
++  physx_index[g] = sapien_index[ai];
+ }
+ 
+ __global__ void link_vel_physx_to_sapien_kernel(SapienBodyData *__restrict__ sapien_data,
+-                                                PhysxVelocity *__restrict__ physx_vel, int count) {
++                                                Vec3 *__restrict__ physx_linvel,
++                                                Vec3 *__restrict__ physx_angvel, int count) {
+   int g = blockIdx.x * blockDim.x + threadIdx.x;
+   if (g >= count) {
+     return;
+   }
+ 
+-  sapien_data[g].v = physx_vel[g].v;
+-  sapien_data[g].w = physx_vel[g].w;
++  // SapienBodyData: v is linear, w is angular. PhysX 5.3 packed link velocities
++  // angular-first in one block; 5.10 delivers two separate buffers, so the old
++  // flip no longer applies.
++  sapien_data[g].v = physx_linvel[g];
++  sapien_data[g].w = physx_angvel[g];
+ }
+ 
+-__global__ void root_vel_sapien_to_physx_kernel(PhysxVelocity *__restrict__ physx_vel,
++__global__ void root_vel_sapien_to_physx_kernel(Vec3 *__restrict__ physx_linvel,
++                                                Vec3 *__restrict__ physx_angvel,
++                                                uint32_t *__restrict__ physx_index,
+                                                 SapienBodyData *__restrict__ sapien_data,
+-                                                int *__restrict__ index, int link_count,
++                                                uint32_t *__restrict__ sapien_index,
++                                                int *__restrict__ apply_index, int link_count,
+                                                 int count) {
+   int g = blockIdx.x * blockDim.x + threadIdx.x;
+   if (g >= count) {
+     return;
+   }
+ 
+-  int ai = index[g];
++  int ai = apply_index[g];
+   SapienBodyData sd = sapien_data[ai * link_count];
+ 
+-  physx_vel[ai].v = sd.v;
+-  physx_vel[ai].w = sd.w;
++  physx_linvel[g] = sd.v;
++  physx_angvel[g] = sd.w;
++  physx_index[g] = sapien_index[ai];
++}
++
++// PhysX 5.3 took force/torque as padded 16-byte entries; 5.10 wants tightly
++// packed PxVec3, so SAPIEN's (n,4) float buffers must be compacted first.
++__global__ void pack_vec4_to_vec3_kernel(Vec3 *__restrict__ dst,
++                                         const float *__restrict__ src, int count) {
++  int g = blockIdx.x * blockDim.x + threadIdx.x;
++  if (g >= count) {
++    return;
++  }
++  dst[g] = Vec3(src[g * 4 + 0], src[g * 4 + 1], src[g * 4 + 2]);
++}
++
++// Compact per-dof blocks for a sparse articulation apply, emitting the matching
++// compacted GPU index array alongside.
++__global__ void gather_dof_blocks_kernel(float *__restrict__ dst,
++                                         uint32_t *__restrict__ dst_index,
++                                         const float *__restrict__ src,
++                                         const uint32_t *__restrict__ src_index,
++                                         const int *__restrict__ apply_index, int max_dof,
++                                         int count) {
++  int g = blockIdx.x * blockDim.x + threadIdx.x;
++  if (g >= count * max_dof) {
++    return;
++  }
++  int block = g / max_dof;
++  int lane = g % max_dof;
++  int ai = apply_index[block];
++  dst[block * max_dof + lane] = src[ai * max_dof + lane];
++  if (lane == 0) {
++    dst_index[block] = src_index[ai];
++  }
+ }
+ 
+ __device__ int binary_search(ActorPairQuery const *__restrict__ arr, int count, ActorPair x) {
+@@ -261,27 +305,61 @@ __global__ void handle_net_contact_force_kernel(::physx::PxGpuContactPair *__res
+ 
+ constexpr int BLOCK_SIZE = 128;
+ 
+-void body_data_physx_to_sapien(void *sapien_data, void *physx_data, void *offset, int count,
++void body_data_physx_to_sapien(void *sapien_data, void *physx_pose, void *physx_linvel,
++                               void *physx_angvel, void *offset, int count,
+                                cudaStream_t stream) {
++  if (count == 0) {
++    return;
++  }
+   body_data_physx_to_sapien_kernel<<<(count + BLOCK_SIZE - 1) / BLOCK_SIZE, BLOCK_SIZE, 0,
+-                                     stream>>>((SapienBodyData *)sapien_data,
+-                                               (PhysxBodyData *)physx_data, (Vec3 *)offset, count);
++                                     stream>>>(
++      (SapienBodyData *)sapien_data, (PhysxPose *)physx_pose, (Vec3 *)physx_linvel,
++      (Vec3 *)physx_angvel, (Vec3 *)offset, count);
+ }
+ 
+-void body_data_sapien_to_physx(void *physx_data, void *sapien_data, void *offset, int count,
++void body_data_sapien_to_physx(void *physx_pose, void *physx_linvel, void *physx_angvel,
++                               void *sapien_data, void *offset, int count,
+                                cudaStream_t stream) {
++  if (count == 0) {
++    return;
++  }
+   body_data_sapien_to_physx_kernel<<<(count + BLOCK_SIZE - 1) / BLOCK_SIZE, BLOCK_SIZE, 0,
+                                      stream>>>(
+-      (PhysxBodyData *)physx_data, (SapienBodyData *)sapien_data, (Vec3 *)offset, count);
++      (PhysxPose *)physx_pose, (Vec3 *)physx_linvel, (Vec3 *)physx_angvel,
++      (SapienBodyData *)sapien_data, (Vec3 *)offset, count);
+ }
+ 
+-void body_data_sapien_to_physx(void *physx_data, void *physx_index, void *sapien_data,
+-                               void *sapien_index, void *apply_index, void *offset, int count,
++void body_data_sapien_to_physx(void *physx_pose, void *physx_linvel, void *physx_angvel,
++                               void *physx_index, void *sapien_data, void *sapien_index,
++                               void *apply_index, void *offset, int count,
+                                cudaStream_t stream) {
++  if (count == 0) {
++    return;
++  }
+   body_data_sapien_to_physx_kernel<<<(count + BLOCK_SIZE - 1) / BLOCK_SIZE, BLOCK_SIZE, 0,
+-                                     stream>>>((PhysxBodyData *)physx_data, (int4 *)physx_index,
+-                                               (SapienBodyData *)sapien_data, (int4 *)sapien_index,
+-                                               (int *)apply_index, (Vec3 *)offset, count);
++                                     stream>>>(
++      (PhysxPose *)physx_pose, (Vec3 *)physx_linvel, (Vec3 *)physx_angvel,
++      (uint32_t *)physx_index, (SapienBodyData *)sapien_data, (uint32_t *)sapien_index,
++      (int *)apply_index, (Vec3 *)offset, count);
++}
++
++void pack_vec4_to_vec3(void *dst, void *src, int count, cudaStream_t stream) {
++  if (count == 0) {
++    return;
++  }
++  pack_vec4_to_vec3_kernel<<<(count + BLOCK_SIZE - 1) / BLOCK_SIZE, BLOCK_SIZE, 0, stream>>>(
++      (Vec3 *)dst, (const float *)src, count);
++}
++
++void gather_dof_blocks(void *dst, void *dst_index, void *src, void *src_index, void *apply_index,
++                       int max_dof, int count, cudaStream_t stream) {
++  int total = count * max_dof;
++  if (total == 0) {
++    return;
++  }
++  gather_dof_blocks_kernel<<<(total + BLOCK_SIZE - 1) / BLOCK_SIZE, BLOCK_SIZE, 0, stream>>>(
++      (float *)dst, (uint32_t *)dst_index, (const float *)src, (const uint32_t *)src_index,
++      (const int *)apply_index, max_dof, count);
+ }
+ 
+ void link_pose_physx_to_sapien(void *sapien_data, void *physx_pose, void *offset, int link_count,
+@@ -291,25 +369,39 @@ void link_pose_physx_to_sapien(void *sapien_data, void *physx_pose, void *offset
+       (SapienBodyData *)sapien_data, (PhysxPose *)physx_pose, (Vec3 *)offset, link_count, count);
+ }
+ 
+-void root_pose_sapien_to_physx(void *physx_pose, void *sapien_data, void *index, void *offset,
++void root_pose_sapien_to_physx(void *physx_pose, void *physx_index, void *sapien_data,
++                               void *sapien_index, void *apply_index, void *offset,
+                                int link_count, int count, cudaStream_t stream) {
++  if (count == 0) {
++    return;
++  }
+   root_pose_sapien_to_physx_kernel<<<(count + BLOCK_SIZE - 1) / BLOCK_SIZE, BLOCK_SIZE, 0,
+-                                     stream>>>((PhysxPose *)physx_pose,
+-                                               (SapienBodyData *)sapien_data, (int *)index,
+-                                               (Vec3 *)offset, link_count, count);
++                                     stream>>>(
++      (PhysxPose *)physx_pose, (uint32_t *)physx_index, (SapienBodyData *)sapien_data,
++      (uint32_t *)sapien_index, (int *)apply_index, (Vec3 *)offset, link_count, count);
+ }
+ 
+-void link_vel_physx_to_sapien(void *sapien_data, void *physx_vel, int count, cudaStream_t stream) {
++void link_vel_physx_to_sapien(void *sapien_data, void *physx_linvel, void *physx_angvel,
++                              int count, cudaStream_t stream) {
++  if (count == 0) {
++    return;
++  }
+   link_vel_physx_to_sapien_kernel<<<(count + BLOCK_SIZE - 1) / BLOCK_SIZE, BLOCK_SIZE, 0,
+-                                    stream>>>((SapienBodyData *)sapien_data,
+-                                              (PhysxVelocity *)physx_vel, count);
++                                    stream>>>((SapienBodyData *)sapien_data, (Vec3 *)physx_linvel,
++                                              (Vec3 *)physx_angvel, count);
+ }
+ 
+-void root_vel_sapien_to_physx(void *physx_vel, void *sapien_data, void *index, int link_count,
+-                              int count, cudaStream_t stream) {
++void root_vel_sapien_to_physx(void *physx_linvel, void *physx_angvel, void *physx_index,
++                              void *sapien_data, void *sapien_index, void *apply_index,
++                              int link_count, int count, cudaStream_t stream) {
++  if (count == 0) {
++    return;
++  }
+   root_vel_sapien_to_physx_kernel<<<(count + BLOCK_SIZE - 1) / BLOCK_SIZE, BLOCK_SIZE, 0,
+                                     stream>>>(
+-      (PhysxVelocity *)physx_vel, (SapienBodyData *)sapien_data, (int *)index, link_count, count);
++      (Vec3 *)physx_linvel, (Vec3 *)physx_angvel, (uint32_t *)physx_index,
++      (SapienBodyData *)sapien_data, (uint32_t *)sapien_index, (int *)apply_index, link_count,
++      count);
+ }
+ 
+ void handle_contacts(::physx::PxGpuContactPair *contacts, int contact_count, ActorPairQuery *query,
+diff --git a/src/physx/physx_system.cuh b/src/physx/physx_system.cuh
+index 846793d1..ea3d2392 100644
+--- a/src/physx/physx_system.cuh
++++ b/src/physx/physx_system.cuh
+@@ -68,24 +68,6 @@ struct PhysxPose {
+ };
+ static_assert(sizeof(PhysxPose) == 28);
+ 
+-// this is used in physx articulation only
+-// somehow w and v are flipped compared to rigid body
+-struct PhysxVelocity {
+-  Vec3 w{};
+-  Vec3 v{};
+-};
+-static_assert(sizeof(PhysxVelocity) == 24);
+-
+-struct PhysxBodyData {
+-  PhysxPose pose{};
+-  float padding0;
+-  Vec3 v{};
+-  float padding1;
+-  Vec3 w{};
+-  float padding2;
+-};
+-static_assert(sizeof(PhysxBodyData) == 64);
+-
+ struct SapienBodyData {
+   Vec3 p;
+   Quat q;
+@@ -94,22 +76,29 @@ struct SapienBodyData {
+ };
+ static_assert(sizeof(SapienBodyData) == 52);
+ 
+-void body_data_physx_to_sapien(void *sapien_data, void *physx_data, void *offset, int count,
+-                               CUstream_st *);
++void body_data_physx_to_sapien(void *sapien_data, void *physx_pose, void *physx_linvel,
++                               void *physx_angvel, void *offset, int count, CUstream_st *);
+ void link_pose_physx_to_sapien(void *sapien_data, void *physx_pose, void *offset, int link_count,
+                                int count, CUstream_st *);
+-void link_vel_physx_to_sapien(void *sapien_data, void *physx_vel, int count, CUstream_st *);
++void link_vel_physx_to_sapien(void *sapien_data, void *physx_linvel, void *physx_angvel,
++                              int count, CUstream_st *);
+ 
+-void body_data_sapien_to_physx(void *physx_data, void *sapien_data, void *offset, int count,
+-                               CUstream_st *);
+-void body_data_sapien_to_physx(void *physx_data, void *physx_index, void *sapien_data,
+-                               void *sapien_index, void *apply_index, void *offset, int count,
+-                               CUstream_st *);
++void body_data_sapien_to_physx(void *physx_pose, void *physx_linvel, void *physx_angvel,
++                               void *sapien_data, void *offset, int count, CUstream_st *);
++void body_data_sapien_to_physx(void *physx_pose, void *physx_linvel, void *physx_angvel,
++                               void *physx_index, void *sapien_data, void *sapien_index,
++                               void *apply_index, void *offset, int count, CUstream_st *);
+ 
+-void root_pose_sapien_to_physx(void *physx_pose, void *sapien_data, void *index, void *offset,
++void root_pose_sapien_to_physx(void *physx_pose, void *physx_index, void *sapien_data,
++                               void *sapien_index, void *apply_index, void *offset,
+                                int link_count, int count, CUstream_st *);
+-void root_vel_sapien_to_physx(void *physx_vel, void *sapien_data, void *index, int link_count,
+-                              int count, CUstream_st *);
++void root_vel_sapien_to_physx(void *physx_linvel, void *physx_angvel, void *physx_index,
++                              void *sapien_data, void *sapien_index, void *apply_index,
++                              int link_count, int count, CUstream_st *);
++
++void pack_vec4_to_vec3(void *dst, void *src, int count, CUstream_st *);
++void gather_dof_blocks(void *dst, void *dst_index, void *src, void *src_index, void *apply_index,
++                       int max_dof, int count, CUstream_st *);
+ 
+ // fill out_forces with net contact forces per body pair. query stores sorted pairs of
+ // interested actors and their indices corresponding to the out_forces array

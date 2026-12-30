@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-30",
+  "gpu": "NVIDIA Jetson AGX Orin Developer Kit",
+  "driver": "540.4.0",
+  "jetson_linux": "R36 (release), REVISION: 4.7, GCID: 42132812, BOARD: generic, EABI: aarch64, DATE: Thu Sep 18 22:54:44 UTC 2025",
+  "clocks_mhz": {
+    "sm": 1300.5
+  },
+  "culkan": "e944d4a1bd137e13f6e42cbc00eb7863261f13f36ad7860e12b6468d10e11d6c",
+  "culkan_admin": "bfd700601c174fe5ee133ab39367f0bc06535051280cfdd3f737552114b6a7f4",
+  "programs": {
+    "culkan_driving": "bac04f158a67300923354cdf597ea6a51466805eadfd13714ce830208b16f3b7",
+    "culkan_micro": "09671a0607aed7d51a3f3f90e11c2e913edea5e651bb01bd8acb1e223b795a47",
+    "culkan_vr": "6f35605c0b8a908a1c09c5486d598476b24438eb263e5553bf46b9fa1b40fb25",
+    "culkan_where": "17730e6cb021088ef27f7d923211a2dfa6501240de493dbc353a404c140b913d"
+  }
+}

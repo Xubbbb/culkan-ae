@@ -1,0 +1,50 @@
+tag,frames,left_out,seconds,tokens_per_s,tokens_per_s_while_reading,sharing,channels,partition,mode,quota
+14B fp16/time-sharing/1,3600,2355,59.9862,3328.76,3330.01,off,0,off,,
+14B fp16/model-alone/1,3600,0,59.9834,4839.74,4838.36,off,0,off,,
+7B fp16/redirect-only/1,3600,1727,59.9844,6179.74,6183.64,active,8,off,,
+14B fp16/redirect-only/1,3600,1616,60.0010,3097.55,3102.39,active,8,off,,
+7B fp16/time-sharing/1,3600,2155,60.0033,5998.61,5997.26,off,0,off,,
+14B fp16/q12/1,3600,0,59.9984,1843.25,1841.53,active,8,active,inter-sm,12
+none/graphics-alone/1,3600,0,59.9956,0.00,0.00,off,0,off,,
+7B fp16/q12/1,3600,0,59.9981,3677.98,3681.38,active,8,active,inter-sm,12
+7B fp16/model-alone/1,3600,0,59.9834,9346.59,9345.89,off,0,off,,
+14B fp16/q12/2,3600,0,59.9981,1843.26,1844.76,active,8,active,inter-sm,12
+7B fp16/time-sharing/2,3600,2158,60.0166,6022.87,6021.32,off,0,off,,
+7B fp16/q12/2,3600,0,59.9981,3677.99,3676.34,active,8,active,inter-sm,12
+14B fp16/time-sharing/2,3600,2389,59.9865,3405.57,3402.12,off,0,off,,
+7B fp16/model-alone/2,3600,0,59.9834,9346.59,9341.30,off,0,off,,
+14B fp16/redirect-only/2,3600,1633,59.9849,3115.45,3124.11,active,8,off,,
+7B fp16/redirect-only/2,3600,1737,59.9848,6213.85,6216.49,active,8,off,,
+none/graphics-alone/2,3600,0,59.9956,0.00,0.00,off,0,off,,
+14B fp16/model-alone/2,3600,0,59.9834,4848.28,4846.82,off,0,off,,
+14B fp16/redirect-only/3,3600,1625,59.9848,3115.45,3115.54,active,8,off,,
+7B fp16/time-sharing/3,3600,2160,60.0037,5998.56,5998.35,off,0,off,,
+7B fp16/q12/3,3600,0,59.9980,3712.12,3713.06,active,8,active,inter-sm,12
+7B fp16/redirect-only/3,3600,1725,59.9851,6179.67,6180.88,active,8,off,,
+14B fp16/model-alone/3,3600,0,59.9834,4831.20,4831.60,off,0,off,,
+14B fp16/q12/3,3600,0,59.9985,1843.25,1840.82,active,8,active,inter-sm,12
+7B fp16/model-alone/3,3600,0,59.9834,9303.91,9297.97,off,0,off,,
+14B fp16/time-sharing/3,3600,2336,59.9852,3311.75,3315.46,off,0,off,,
+none/graphics-alone/3,3600,0,59.9956,0.00,0.00,off,0,off,,
+14B fp16/model-alone/4,3600,0,59.9834,4831.20,4825.16,off,0,off,,
+none/graphics-alone/4,3600,0,59.9956,0.00,0.00,off,0,off,,
+14B fp16/time-sharing/4,3600,2348,60.0040,3327.78,3326.40,off,0,off,,
+7B fp16/q12/4,3600,0,59.9980,3712.12,3712.52,active,8,active,inter-sm,12
+14B fp16/redirect-only/4,3600,1624,60.0016,3106.05,3109.48,active,8,off,,
+7B fp16/time-sharing/4,3600,2158,59.9933,6008.14,6003.72,off,0,off,,
+14B fp16/q12/4,3600,0,59.9981,1843.26,1842.92,active,8,active,inter-sm,12
+7B fp16/redirect-only/4,3600,1740,60.0016,6195.04,6203.47,active,8,off,,
+7B fp16/model-alone/4,3600,0,59.9834,9303.91,9300.10,off,0,off,,
+7B fp16/redirect-only/5,3600,1732,59.9849,6188.22,6191.14,active,8,off,,
+7B fp16/model-alone/5,3600,0,59.9834,9303.91,9298.39,off,0,off,,
+14B fp16/q12/5,3600,0,59.9982,1834.72,1837.71,active,8,active,inter-sm,12
+none/graphics-alone/5,3600,0,59.9956,0.00,0.00,off,0,off,,
+7B fp16/q12/5,3600,0,59.9982,3686.51,3689.69,active,8,active,inter-sm,12
+7B fp16/time-sharing/5,3600,2159,60.0125,5997.68,5994.13,off,0,off,,
+14B fp16/model-alone/5,3600,0,59.9834,4839.74,4834.75,off,0,off,,
+14B fp16/redirect-only/5,3600,1594,60.0013,3089.00,3093.20,active,8,off,,
+14B fp16/time-sharing/5,3600,2356,60.0036,3353.40,3349.88,off,0,off,,
+look/7B fp16/time-sharing,2400,1440,40.0148,6013.77,6018.19,off,0,off,,
+look/7B fp16/redirect-only,2400,1149,39.9849,6184.73,6196.24,active,8,off,,
+look/14B fp16/time-sharing,2400,1560,40.0019,3315.04,3322.83,off,0,off,,
+look/14B fp16/redirect-only,2400,1055,39.9848,3085.97,3092.19,active,8,off,,

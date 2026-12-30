@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-29",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "driver": "610.43.02",
+  "clocks_mhz": {
+    "sm": 2100,
+    "memory": 10501
+  },
+  "culkan": "fb2057b95e3beeea2869b24061e4825f641de480ca16530cd624988acc43a7ee",
+  "culkan_admin": "f72477bd7546314b26dd3e61746157702e7d208bdb8f388e2daee0249b2060fe",
+  "programs": {
+    "culkan_gaming": "aa980eecee043ab7399ca7d6722a5d2864182f35c6a6e5c40c1033caa0c23fef",
+    "culkan_micro": "d58d0c5562bd2787ba64c00588329f575cf15903e28c39df7f86518aa39e8c1f",
+    "culkan_vr": "ce254b04fb5d5512c338d2a7576e1613608b58ebd0d86509a230943b7ed8b978",
+    "culkan_where": "3225700adf3e47289fddc1c4fddcb655bc82884c74a8bd8acfe57b47299b5ca3"
+  }
+}

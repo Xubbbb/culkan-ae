@@ -1,0 +1,6 @@
+name,quota_wanted,quota_in_gpu,compute_tpcs,share_of_samples,works,sm_clock_mhz,watts
+look/4.6 ms/redirect-only,,22,22,98.7,1,2100,218
+look/6.4 ms/redirect-only,,22,22,99.2,1,2100,232
+look/6.9 ms/redirect-only,,22,22,99.0,1,2100,241
+look/7.2 ms/redirect-only,,22,22,98.9,1,2100,240
+look/8.1 ms/redirect-only,,22,22,98.6,1,2100,245

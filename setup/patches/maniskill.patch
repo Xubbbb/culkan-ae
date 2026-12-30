@@ -1,0 +1,434 @@
+diff --git a/mani_skill/envs/sapien_env.py b/mani_skill/envs/sapien_env.py
+index fdaa43b..adaaade 100644
+--- a/mani_skill/envs/sapien_env.py
++++ b/mani_skill/envs/sapien_env.py
+@@ -207,9 +207,39 @@ class BaseEnv(gym.Env):
+         render_backend: str = "gpu",
+         parallel_in_single_scene: bool = False,
+         enhanced_determinism: bool = False,
++        async_step: bool = False,
++        async_render_stream: str = "dedicated",
+     ):
+         self._enhanced_determinism = enhanced_determinism
+ 
++        # ---- asynchronous physics/render overlap (opt-in, default off) --------
++        # When off, every path below is bypassed and step() is byte-for-byte the
++        # shipped one. When on, step_async()/step_wait() submit the render of
++        # state n before the physics of step n+1, so the Vulkan raster and the
++        # PhysX kernels are in flight together.
++        #
++        # The camera images an async step returns therefore depict state n while
++        # reward, info and proprioception describe state n+1. That is the whole
++        # point: it is what lets the consumer-side ordering edge (E2 below) be
++        # satisfied by a physics block that has already run, instead of by a host
++        # block inside the same step.
++        self._async_step = async_step
++        assert async_render_stream in ("dedicated", "shared")
++        self._async_render_stream_mode = async_render_stream
++        self._async_obs_lag = 1 if async_step else 0
++        self._async_render_stream = None
++        self._async_render_stream_applied = None
++        self._async_render_pending = False
++        self._async_physics_in_flight = False
++        self._async_action = None
++        # Counters, not diagnostics: a pipeline that silently degrades to lag 0
++        # looks exactly like one that works. Anything reporting a number from
++        # this path should assert these against its own step count.
++        self._async_n_render_submits = 0
++        self._async_n_render_consumes = 0
++        self._async_n_step_async = 0
++        self._async_n_step_wait = 0
++
+         self.num_envs = num_envs
+         self.reconfiguration_freq = reconfiguration_freq if reconfiguration_freq is not None else 0
+         self._reconfig_counter = 0
+@@ -239,6 +269,13 @@ class BaseEnv(gym.Env):
+         self.device = self.backend.device
+         self._sim_device = self.backend.sim_device
+         self._render_device = self.backend.render_device
++        # Culkan needs the Vulkan renderer to exist before CUDA creates its first context, which happens below, where
++        # self._elapsed_steps is created. The reference has to stay, because the renderer ends with its last one.
++        if render_utils.can_render(self._render_device):
++            try:
++                self._render_engine = sapien.render.SapienRenderer(self._render_device)
++            except Exception as e:
++                logger.warning(f"Failed to pre-initialize the SAPIEN render engine on device {self._render_device}: {e}")
+         if self.device.type == "cuda":
+             if not physx.is_gpu_enabled():
+                 physx.enable_gpu()
+@@ -567,6 +604,12 @@ class BaseEnv(gym.Env):
+ 
+     def get_sensor_images(self) -> dict[str, dict[str, torch.Tensor]]:
+         """Get image (RGB) visualizations of what sensors currently sense. This function calls self._get_obs_sensor_data() internally which automatically hides objects and updates the render"""
++        assert not (self._async_step and self._async_physics_in_flight), (
++            "get_sensor_images() called between step_async() and step_wait(). It "
++            "would consume the pipelined frame and silently turn the observation "
++            "lag back into a fresh render -- the run would look correct and "
++            "measure something else."
++        )
+         return self.scene.get_sensor_images(self._get_obs_sensor_data())
+ 
+     def get_sensor_params(self) -> dict[str, dict[str, torch.Tensor]]:
+@@ -599,10 +642,33 @@ class BaseEnv(gym.Env):
+                     }
+                 }
+         """
++        if self._async_step:
++            # Normally the submit already happened at the top of step_async(), and
++            # this only consumes it. If it did not -- the first step of an episode,
++            # or a direct call outside the async loop -- submit here, which degrades
++            # that one step to lag 0 rather than returning a stale or absent frame.
++            if not self._async_render_pending:
++                self._async_render_submit()
++            return self._async_render_consume(apply_texture_transforms)
+         for obj in self._hidden_objects:
+             obj.hide_visual()
+         self.scene.update_render(update_sensors=True, update_human_render_cameras=False)
+         self.capture_sensor_data()
++        sensor_obs = self._read_sensor_obs(apply_texture_transforms)
++        # explicitly synchronize and wait for cuda kernels to finish
++        # this prevents the GPU from making poor scheduling decisions when other physx code begins to run
++        if self.backend.render_device.is_cuda():  # pyright: ignore[reportOptionalMemberAccess]
++            torch.cuda.synchronize()
++        return sensor_obs
++
++    def _read_sensor_obs(self, apply_texture_transforms: bool = True) -> dict:
++        """Read back the frame the renderer has produced. No submit, no wait.
++
++        Split out of `_get_obs_sensor_data` so the synchronous path and the async
++        consumer share one readback, and the only difference between them is what
++        orders it: a device-wide `torch.cuda.synchronize()` there, a scoped stream
++        wait here.
++        """
+         sensor_obs = dict()
+         for name, sensor in self.scene.sensors.items():
+             if isinstance(sensor, Camera):
+@@ -619,12 +685,120 @@ class BaseEnv(gym.Env):
+                         albedo=self.obs_mode_struct.visual.albedo,
+                         apply_texture_transforms=apply_texture_transforms
+                     )
+-        # explicitly synchronize and wait for cuda kernels to finish
+-        # this prevents the GPU from making poor scheduling decisions when other physx code begins to run
+-        if self.backend.render_device.is_cuda():  # pyright: ignore[reportOptionalMemberAccess]
+-            torch.cuda.synchronize()
+         return sensor_obs
+ 
++    # -------------------------------------------------------------------------- #
++    # Asynchronous render: submit and consume, separated
++    # -------------------------------------------------------------------------- #
++
++    def _async_render_submit(self):
++        """Submit the render of the CURRENT simulation state and return.
++
++        Blocks the host on nothing except `BatchedCamera::takePicture`'s wait on
++        the PREVIOUS frame, which is one frame deep -- and by the time this is
++        reached that frame was already consumed a step ago.
++        """
++        for obj in self._hidden_objects:
++            obj.hide_visual()
++        if self._async_render_stream is not None:
++            # E1, the FORWARD edge, and it guards two hazards at once.
++            #   poses: `BatchedRenderSystem::update` reads px.cuda_rigid_body_data
++            #     from the render stream; `_gpu_fetch_all` wrote it on the default
++            #     stream. Free while both are stream 0, not free once they differ.
++            #   images: the copy this submit enqueues overwrites the one staging
++            #     buffer per texture that LAST step's consumer read, on the default
++            #     stream. Same wait covers it, because the consumer ran there.
++            # A stream wait, never a host block.
++            self._async_render_stream.wait_stream(torch.cuda.current_stream())
++        self.scene.update_render(update_sensors=True, update_human_render_cameras=False)
++        self.capture_sensor_data()
++        self._async_render_pending = True
++        self._async_n_render_submits += 1
++        self._async_apply_render_stream()
++
++    def _async_render_consume(self, apply_texture_transforms: bool = True) -> dict:
++        """Read back the frame `_async_render_submit` submitted.
++
++        THIS IS WHERE THE DRAIN WENT. The shipped path ends the sensor block with
++        a device-wide `torch.cuda.synchronize()` whose own comment says it is
++        there to stop the GPU co-scheduling the render against the physics that
++        follows -- i.e. it exists to prevent exactly the overlap we want.
++
++        The ordering it provides is real and is not deleted here, only moved onto
++        the stream: the texture transforms must not read the image buffer before
++        the batched copy has written it. On stream 0 that is free, because
++        `takePicture` ends in `cudaWaitExternalSemaphoresAsync` on the same
++        stream. On a dedicated render stream it is E2, restored here as a stream
++        wait -- in the CONSUMER, which on the lag-1 shape is a different step()
++        from the one that submitted. That relocation IS the observation lag, and
++        it is why the edge costs nothing: a whole physics block has run in
++        between.
++        """
++        if self._async_render_stream is not None:
++            torch.cuda.current_stream().wait_stream(self._async_render_stream)  # E2
++        sensor_obs = self._read_sensor_obs(apply_texture_transforms)
++        self._async_render_pending = False
++        self._async_n_render_consumes += 1
++        return sensor_obs
++
++    def _async_apply_render_stream(self):
++        """Put the batched render group on its own CUDA stream.
++
++        `takePicture`'s `cudaWaitExternalSemaphoresAsync` lands on
++        `BatchedRenderSystem::mCudaStream`, which is nullptr -- the legacy default
++        stream -- because nothing in ManiSkill has ever called `set_cuda_stream`;
++        PhysX's own `mCudaStream` is `{0}` for the same reason. While both are
++        stream 0 the driver orders every physics kernel behind the completed
++        Vulkan frame, and no host arrangement can overlap them.
++        `BatchedRenderSystem::setCudaStream` propagates to the camera groups
++        (batched_render_system.cpp:354-357), so one call covers both.
++
++        The group is built lazily inside the first `scene.update_render()`, so
++        this runs after the first submit rather than at construction: the first
++        frame of a process necessarily renders on stream 0.
++
++        The "already applied" test is against the LIVE group object, not a bool:
++        `_reconfigure()` throws the scene and the render system group away and
++        builds new ones, and a bool would leave the new group on stream 0 while
++        still reporting success.
++        """
++        if self._async_render_stream_mode != "dedicated":
++            return
++        rsg = self.scene.render_system_group
++        if rsg is None or not hasattr(rsg, "set_cuda_stream"):
++            return
++        if self._async_render_stream_applied is rsg:
++            return
++        if self._async_render_stream is None:
++            self._async_render_stream = torch.cuda.Stream()
++        rsg.set_cuda_stream(self._async_render_stream.cuda_stream)
++        self.scene._async_render_stream = self._async_render_stream  # arms E3
++        self._async_render_stream_applied = rsg
++
++    def _async_quiesce(self):
++        """Drain the pipeline. Required before reset, reconfigure or close.
++
++        Leaving a PhysX `simulate()` in flight across a reset corrupts the scene;
++        leaving a frame in flight means the next consumer reads a picture of a
++        world that no longer exists. `reset()` additionally runs
++        `gpu_update_articulation_kinematics`, whose SAPIEN body is bracketed by
++        two `cudaDeviceSynchronize()` calls that would drain the render stream
++        anyway -- but at a data-dependent moment rather than a chosen one.
++        """
++        if self._async_physics_in_flight:
++            self.scene.step_finish()
++            self._async_physics_in_flight = False
++            self._after_simulation_step()
++            self._after_control_step()
++            if self.gpu_sim_enabled:
++                self.scene._gpu_fetch_all()
++        if self._async_render_pending:
++            if self._async_render_stream is not None:
++                torch.cuda.current_stream().wait_stream(self._async_render_stream)
++            self._read_sensor_obs()
++            self._async_render_pending = False
++        self._async_action = None
++
+     def _get_obs_with_sensor_data(self, info: dict, apply_texture_transforms: bool = True) -> dict:
+         """Get the observation with sensor data"""
+         return dict(
+@@ -897,6 +1071,10 @@ class BaseEnv(gym.Env):
+         """
+         if options is None:
+             options = dict()
++        if self._async_step:
++            # A reset with a simulate() in flight corrupts the scene, and a frame
++            # in flight would be consumed after the world it depicts is gone.
++            self._async_quiesce()
+         reconfigure = options.get("reconfigure", False)
+         reconfigure = reconfigure or (
+             self._reconfig_counter == 0 and self.reconfiguration_freq != 0
+@@ -1055,6 +1233,71 @@ class BaseEnv(gym.Env):
+         """
+         action = self._step_action(action)
+         self._elapsed_steps += 1
++        return self._build_step_tuple(action)
++
++    def step_async(self, action: Union[None, np.ndarray, torch.Tensor, dict]):
++        """Submit the render that can overlap this step's physics, then submit the physics.
++
++        Does not block the host on the physics result. Must be paired with
++        :func:`step_wait`. Requires ``async_step=True`` at construction.
++
++        Order matters and is not an implementation detail. The render of the
++        PREVIOUS step's state is submitted FIRST, so it is in flight on the Vulkan
++        queue for the whole of this step's physics block. It also has to be
++        submitted before ``simulate()`` for a correctness reason: PhysX forbids
++        every ``PxDirectGPUAPI`` read and write between ``simulate()`` and
++        ``fetchResults()`` and merely logs and ignores the call, so a render
++        submit moved inside that window would silently render stale poses --
++        ``hide_visual()`` alone does an apply and a fetch.
++        """
++        assert self._async_step, (
++            "step_async() requires the env to be constructed with async_step=True. "
++            "The default path is deliberately left unchanged."
++        )
++        assert not self._async_physics_in_flight, (
++            "step_async() called twice with no step_wait() between them"
++        )
++        if self._async_obs_lag == 1 and not self._async_render_pending:
++            self._async_render_submit()
++        self._async_action = self._apply_action(action)
++        for i in range(self._sim_steps_per_control):
++            if self.agent is not None:
++                self.agent.before_simulation_step()
++            self._before_simulation_step()
++            self.scene.step_start()
++            if i < self._sim_steps_per_control - 1:
++                # Sub-step k+1 reads what sub-step k wrote, so only the last one
++                # can be left in flight.
++                self.scene.step_finish()
++                self._after_simulation_step()
++        self._async_physics_in_flight = True
++        self._async_n_step_async += 1
++
++    def step_wait(self):
++        """Complete the physics ``step_async`` submitted and build the same 5-tuple ``step`` returns.
++
++        The camera images in the returned observation depict the state BEFORE
++        this step's physics; reward, info, termination and proprioception all
++        describe the state after it.
++        """
++        assert self._async_step, "step_wait() requires async_step=True"
++        assert self._async_physics_in_flight, (
++            "step_wait() called with no step_async() before it"
++        )
++        self.scene.step_finish()
++        self._async_physics_in_flight = False
++        self._after_simulation_step()
++        self._after_control_step()
++        if self.gpu_sim_enabled:
++            self.scene._gpu_fetch_all()
++        action = self._async_action
++        self._async_action = None
++        self._elapsed_steps += 1
++        self._async_n_step_wait += 1
++        return self._build_step_tuple(action)
++
++    def _build_step_tuple(self, action):
++        """The tail shared by `step` and `step_wait`: info, obs, reward, dones."""
+         info = self.get_info()
+         obs = self.get_obs(info, unflattened=True)
+         reward = self.get_reward(obs=obs, action=action, info=info)
+@@ -1081,6 +1324,27 @@ class BaseEnv(gym.Env):
+     def _step_action(
+         self, action: Union[None, Array, dict[str, Union[np.ndarray, torch.Tensor]]]
+     ) -> Union[None, torch.Tensor, dict[str, torch.Tensor]]:
++        action_tensor = self._apply_action(action)
++        for _ in range(self._sim_steps_per_control):
++            if self.agent is not None:
++                self.agent.before_simulation_step()
++            self._before_simulation_step()
++            self.scene.step()
++            self._after_simulation_step()
++        self._after_control_step()
++        if self.gpu_sim_enabled:
++            self.scene._gpu_fetch_all()
++        return action_tensor
++
++    def _apply_action(
++        self, action: Union[None, Array, dict[str, Union[np.ndarray, torch.Tensor]]]
++    ) -> Union[None, torch.Tensor, dict[str, torch.Tensor]]:
++        """Everything `_step_action` does before the substep loop.
++
++        Extracted verbatim so the shipped loop and the async one share exactly one
++        action path -- if they diverge, the async arm is measuring a different
++        application, not a different schedule.
++        """
+         set_action = False
+         action_is_unbatched = False
+         action_tensor: Union[torch.Tensor, dict[str, torch.Tensor]] = None  # pyright: ignore[reportAssignmentType]
+@@ -1129,15 +1393,6 @@ class BaseEnv(gym.Env):
+                     if self.agent.controller.sets_target_qvel:
+                         self.scene.px.gpu_apply_articulation_target_velocity()  # pyright: ignore[reportAttributeAccessIssue]
+         self._before_control_step()
+-        for _ in range(self._sim_steps_per_control):
+-            if self.agent is not None:
+-                self.agent.before_simulation_step()
+-            self._before_simulation_step()
+-            self.scene.step()
+-            self._after_simulation_step()
+-        self._after_control_step()
+-        if self.gpu_sim_enabled:
+-            self.scene._gpu_fetch_all()
+         return action_tensor
+ 
+     def evaluate(self) -> dict:
+diff --git a/mani_skill/envs/scene.py b/mani_skill/envs/scene.py
+index ad12a3c..253ba78 100644
+--- a/mani_skill/envs/scene.py
++++ b/mani_skill/envs/scene.py
+@@ -103,6 +103,11 @@ class ManiSkillScene:
+         self._needs_fetch = False
+         """Used internally to raise some errors ahead of time of when there may be undefined behaviors"""
+ 
++        self._async_render_stream = None
++        """Set by BaseEnv._async_apply_render_stream when the batched render group is
++        moved off CUDA stream 0. While None, _gpu_fetch_all's E3 edge is a no-op --
++        stream 0's program order already provides it."""
++
+         self.pairwise_contact_queries: dict[
+             str, physx.PhysxGpuContactPairImpulseQuery
+         ] = dict()
+@@ -388,6 +393,22 @@ class ManiSkillScene:
+     def step(self):
+         self.px.step()
+ 
++    def step_start(self):
++        """Issue `PxScene::simulate()` and return without fetching the results.
++
++        SAPIEN has always exposed this (`PhysxSystemGpu::stepStart`); nothing in
++        ManiSkill used it. Note that at `SceneConfig.cpu_workers = 0` -- the
++        shipped default -- `PxDefaultCpuDispatcher` runs the whole PhysX task
++        graph inline on the calling thread, so this does NOT return promptly.
++        It still separates simulate from fetchResults, which is what the async
++        step needs; raise cpu_workers if you also want the host back.
++        """
++        self.px.step_start()
++
++    def step_finish(self):
++        """Block until the `step_start()` in flight has completed."""
++        self.px.step_finish()
++
+     def update_render(
+         self, update_sensors: bool = True, update_human_render_cameras: bool = True
+     ):
+@@ -1022,6 +1043,17 @@ class ManiSkillScene:
+         objects built in the scene.
+         """
+         assert isinstance(self.px, physx.PhysxGpuSystem)
++        # E3, the REVERSE edge. The fetches below overwrite px.cuda_rigid_body_data,
++        # which the renderer reads IN PLACE -- `set_cuda_poses` hands SAPIEN a bare
++        # pointer to it and `update_object_transforms` reads through that pointer,
++        # with no snapshot and no double buffer. While both sides are on stream 0
++        # program order keeps them apart; once the render has its own stream it
++        # must be said explicitly, or the renderer sees some bodies at step n and
++        # some at n+1. That is a torn frame, not an error.
++        # Placed here so a whole physics step separates the read from the write.
++        _render_stream = getattr(self, "_async_render_stream", None)
++        if _render_stream is not None:
++            torch.cuda.current_stream().wait_stream(_render_stream)
+         if len(self.non_static_actors) > 0:
+             self.px.gpu_fetch_rigid_dynamic_data()
+ 
+diff --git a/setup.py b/setup.py
+index 8bb4564..73c5d17 100644
+--- a/setup.py
++++ b/setup.py
+@@ -47,9 +47,12 @@ def get_dependencies():
+         "nvidia-ml-py",  # gpu monitoring
+         "tyro>=0.8.5",  # nice, typed, command line arg parser
+         "huggingface_hub",  # we use HF to version control some assets/datasets more easily
+-        "sapien>=3.0.3;platform_system=='Linux'",
+-        "sapien>=3.0.0.b1;platform_system=='Windows'",
+-        "sapien>=3.0.2;platform_system=='Darwin'",
++        # SAPIEN is installed from the locally built PhysX 5.10 port, whose
++        # version string (3.0.0.dev<date>+<sha>) does not satisfy >=3.0.3. Left
++        # unpinned so pip cannot replace that build with the PyPI wheel.
++        # "sapien>=3.0.3;platform_system=='Linux'",
++        # "sapien>=3.0.0.b1;platform_system=='Windows'",
++        # "sapien>=3.0.2;platform_system=='Darwin'",
+     ]
+     # NOTE (stao): until sapien is uploaded to pypi with mac support, users need to install manually below as so
+     # f"sapien @ https://github.com/haosulab/SAPIEN/releases/download/nightly/sapien-3.0.0.dev20250303+291f6a77-{python_version}-{python_version}-macosx_12_0_universal2.whl;platform_system=='Darwin'"

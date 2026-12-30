@@ -1,0 +1,1246 @@
+### demanding/Qwen2.5-1.5B/time-sharing/1 (time-sharing, process 2738750)
+demanding/Qwen2.5-1.5B/time-sharing/1: 360 frames, 0.00% of them in time, 28.50 ms on average, and 0 left out. 21087 tokens/s, 21087 while reading
+  Culkan: off,0,off,,
+  Measured from 1798562857.972 to 1798562869.627
+
+### demanding/Qwen2.5-1.5B/redirect-only/1 (redirect-only, process 2739334)
+demanding/Qwen2.5-1.5B/redirect-only/1: 360 frames, 36.94% of them in time, 16.65 ms on average, and 0 left out. 8481 tokens/s, 8597 while reading
+  Culkan: active,8,off,,
+  Measured from 1798562872.928 to 1798562878.965
+
+### demanding/Qwen2.5-1.5B/q9/1 (q9, process 2740084)
+demanding/Qwen2.5-1.5B/q9/1: 360 frames, 100.00% of them in time, 15.52 ms on average, and 0 left out. 8876 tokens/s, 8777 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798562882.241 to 1798562888.240
+  [1798562879.937] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798562879.937] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798562880.853] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798562889.001] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/q4/1 (q4, process 2740376)
+demanding/Qwen2.5-1.5B/q4/1: 360 frames, 100.00% of them in time, 15.50 ms on average, and 0 left out. 5462 tokens/s, 5567 while reading
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798562891.994 to 1798562897.993
+  [1798562889.726] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798562889.727] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798562890.606] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798562898.748] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/q15/1 (q15, process 2740627)
+demanding/Qwen2.5-1.5B/q15/1: 360 frames, 0.00% of them in time, 19.31 ms on average, and 0 left out. 11081 tokens/s, 11052 while reading
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798562902.079 to 1798562909.102
+  [1798562899.483] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798562899.483] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798562900.356] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798562909.874] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/q20/1 (q20, process 2740923)
+demanding/Qwen2.5-1.5B/q20/1: 360 frames, 0.00% of them in time, 19.31 ms on average, and 0 left out. 13457 tokens/s, 13508 while reading
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798562913.218 to 1798562920.218
+  [1798562910.611] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798562910.611] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798562911.513] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798562920.987] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/q26/1 (q26, process 2741275)
+demanding/Qwen2.5-1.5B/q26/1: 360 frames, 0.00% of them in time, 25.66 ms on average, and 0 left out. 17009 tokens/s, 17194 while reading
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798562924.879 to 1798562934.151
+  [1798562921.726] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798562921.727] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798562922.613] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798562934.889] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/q31/1 (q31, process 2741723)
+demanding/Qwen2.5-1.5B/q31/1: 360 frames, 0.00% of them in time, 25.64 ms on average, and 0 left out. 18084 tokens/s, 17877 while reading
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798562938.779 to 1798562948.066
+  [1798562935.622] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798562935.622] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798562936.505] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798562948.853] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/alone/1 (time-sharing, process 2742182)
+demanding/Qwen2.5-1.5B/alone/1: 360 frames, 100.00% of them in time, 12.98 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798562951.121 to 1798562957.118
+
+### demanding/Qwen2.5-7B/time-sharing/1 (time-sharing, process 2742495)
+demanding/Qwen2.5-7B/time-sharing/1: 360 frames, 6.39% of them in time, 19.83 ms on average, and 0 left out. 5404 tokens/s, 5458 while reading
+  Culkan: off,0,off,,
+  Measured from 1798562961.403 to 1798562970.120
+
+### demanding/Qwen2.5-7B/redirect-only/1 (redirect-only, process 2742800)
+demanding/Qwen2.5-7B/redirect-only/1: 360 frames, 78.61% of them in time, 16.49 ms on average, and 0 left out. 3996 tokens/s, 3760 while reading
+  Culkan: active,8,off,,
+  Measured from 1798562974.055 to 1798562980.205
+
+### demanding/Qwen2.5-7B/q9/1 (q9, process 2743081)
+demanding/Qwen2.5-7B/q9/1: 360 frames, 100.00% of them in time, 13.32 ms on average, and 0 left out. 3415 tokens/s, 3511 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798562984.134 to 1798562990.132
+  [1798562981.476] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798562981.476] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798562982.838] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798562991.041] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/alone/1 (time-sharing, process 2743342)
+demanding/Qwen2.5-7B/alone/1: 360 frames, 100.00% of them in time, 11.14 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798562993.199 to 1798562999.194
+
+### demanding/Qwen2.5-1.5B/time-sharing/2 (time-sharing, process 2743548)
+demanding/Qwen2.5-1.5B/time-sharing/2: 360 frames, 0.00% of them in time, 28.81 ms on average, and 0 left out. 21080 tokens/s, 21069 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563003.710 to 1798563015.368
+
+### demanding/Qwen2.5-1.5B/redirect-only/2 (redirect-only, process 2744025)
+demanding/Qwen2.5-1.5B/redirect-only/2: 360 frames, 33.33% of them in time, 16.66 ms on average, and 0 left out. 8472 tokens/s, 8619 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563018.701 to 1798563024.745
+
+### demanding/Qwen2.5-1.5B/q9/2 (q9, process 2744335)
+demanding/Qwen2.5-1.5B/q9/2: 360 frames, 100.00% of them in time, 15.52 ms on average, and 0 left out. 8876 tokens/s, 8779 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798563028.033 to 1798563034.032
+  [1798563025.724] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563025.724] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563026.642] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798563034.790] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/q4/2 (q4, process 2744615)
+demanding/Qwen2.5-1.5B/q4/2: 360 frames, 100.00% of them in time, 15.50 ms on average, and 0 left out. 5462 tokens/s, 5559 while reading
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798563037.790 to 1798563043.790
+  [1798563035.520] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563035.520] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563036.401] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798563044.546] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/q15/2 (q15, process 2745029)
+demanding/Qwen2.5-1.5B/q15/2: 360 frames, 0.00% of them in time, 19.31 ms on average, and 0 left out. 11073 tokens/s, 11063 while reading
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798563047.876 to 1798563054.904
+  [1798563045.282] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563045.282] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563046.163] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798563055.678] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/q20/2 (q20, process 2745377)
+demanding/Qwen2.5-1.5B/q20/2: 360 frames, 0.00% of them in time, 19.31 ms on average, and 0 left out. 13487 tokens/s, 13451 while reading
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798563058.985 to 1798563065.970
+  [1798563056.401] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563056.401] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563057.277] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798563066.749] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/q26/2 (q26, process 2745721)
+demanding/Qwen2.5-1.5B/q26/2: 360 frames, 0.00% of them in time, 25.66 ms on average, and 0 left out. 17232 tokens/s, 17200 while reading
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798563070.641 to 1798563079.911
+  [1798563067.485] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563067.486] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563068.361] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798563080.704] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/q31/2 (q31, process 2746306)
+demanding/Qwen2.5-1.5B/q31/2: 360 frames, 0.00% of them in time, 25.65 ms on average, and 0 left out. 18077 tokens/s, 17898 while reading
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798563084.580 to 1798563093.870
+  [1798563081.429] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563081.430] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563082.327] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798563094.658] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/alone/2 (time-sharing, process 2746669)
+demanding/Qwen2.5-1.5B/alone/2: 360 frames, 100.00% of them in time, 12.98 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563096.975 to 1798563102.971
+
+### demanding/Qwen2.5-7B/time-sharing/2 (time-sharing, process 2746942)
+demanding/Qwen2.5-7B/time-sharing/2: 360 frames, 6.39% of them in time, 19.82 ms on average, and 0 left out. 5405 tokens/s, 5459 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563107.265 to 1798563115.981
+
+### demanding/Qwen2.5-7B/redirect-only/2 (redirect-only, process 2747240)
+demanding/Qwen2.5-7B/redirect-only/2: 360 frames, 79.44% of them in time, 16.49 ms on average, and 0 left out. 3986 tokens/s, 3779 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563119.919 to 1798563126.084
+
+### demanding/Qwen2.5-7B/q9/2 (q9, process 2747527)
+demanding/Qwen2.5-7B/q9/2: 360 frames, 100.00% of them in time, 13.33 ms on average, and 0 left out. 3415 tokens/s, 3511 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798563129.976 to 1798563135.974
+  [1798563127.338] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563127.338] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563128.680] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798563136.881] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/alone/2 (time-sharing, process 2747811)
+demanding/Qwen2.5-7B/alone/2: 360 frames, 100.00% of them in time, 11.14 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563138.977 to 1798563144.971
+
+### demanding/Qwen2.5-1.5B/time-sharing/3 (time-sharing, process 2748129)
+demanding/Qwen2.5-1.5B/time-sharing/3: 360 frames, 0.00% of them in time, 28.50 ms on average, and 0 left out. 21087 tokens/s, 21086 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563149.511 to 1798563161.166
+
+### demanding/Qwen2.5-1.5B/redirect-only/3 (redirect-only, process 2748556)
+demanding/Qwen2.5-1.5B/redirect-only/3: 360 frames, 30.56% of them in time, 16.68 ms on average, and 0 left out. 8462 tokens/s, 8642 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563164.466 to 1798563170.517
+
+### demanding/Qwen2.5-1.5B/q9/3 (q9, process 2748899)
+demanding/Qwen2.5-1.5B/q9/3: 360 frames, 100.00% of them in time, 15.52 ms on average, and 0 left out. 8876 tokens/s, 8779 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798563173.749 to 1798563179.748
+  [1798563171.481] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563171.481] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563172.362] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798563180.510] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/q4/3 (q4, process 2749162)
+demanding/Qwen2.5-1.5B/q4/3: 360 frames, 100.00% of them in time, 15.50 ms on average, and 0 left out. 5462 tokens/s, 5542 while reading
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798563183.513 to 1798563189.512
+  [1798563181.250] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563181.250] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563182.124] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798563190.270] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/q15/3 (q15, process 2749493)
+demanding/Qwen2.5-1.5B/q15/3: 360 frames, 0.00% of them in time, 19.31 ms on average, and 0 left out. 11081 tokens/s, 11060 while reading
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798563193.639 to 1798563200.663
+  [1798563191.022] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563191.022] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563191.917] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798563201.433] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/q20/3 (q20, process 2749767)
+demanding/Qwen2.5-1.5B/q20/3: 360 frames, 0.00% of them in time, 19.31 ms on average, and 0 left out. 13477 tokens/s, 13471 while reading
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798563204.807 to 1798563211.797
+  [1798563202.167] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563202.168] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563203.090] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798563212.570] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/q26/3 (q26, process 2750137)
+demanding/Qwen2.5-1.5B/q26/3: 360 frames, 0.00% of them in time, 25.66 ms on average, and 0 left out. 17229 tokens/s, 17204 while reading
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798563216.451 to 1798563225.723
+  [1798563213.307] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563213.308] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563214.179] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798563226.506] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/q31/3 (q31, process 2750520)
+demanding/Qwen2.5-1.5B/q31/3: 360 frames, 0.00% of them in time, 25.65 ms on average, and 0 left out. 18082 tokens/s, 17883 while reading
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798563230.420 to 1798563239.708
+  [1798563227.248] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563227.248] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563228.142] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798563240.490] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/alone/3 (time-sharing, process 2751013)
+demanding/Qwen2.5-1.5B/alone/3: 360 frames, 100.00% of them in time, 12.98 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563242.796 to 1798563248.792
+
+### demanding/Qwen2.5-7B/time-sharing/3 (time-sharing, process 2751416)
+demanding/Qwen2.5-7B/time-sharing/3: 360 frames, 6.39% of them in time, 19.83 ms on average, and 0 left out. 5403 tokens/s, 5458 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563253.057 to 1798563261.774
+
+### demanding/Qwen2.5-7B/redirect-only/3 (redirect-only, process 2751842)
+demanding/Qwen2.5-7B/redirect-only/3: 360 frames, 75.00% of them in time, 16.50 ms on average, and 0 left out. 3996 tokens/s, 3756 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563265.725 to 1798563271.875
+
+### demanding/Qwen2.5-7B/q9/3 (q9, process 2752138)
+demanding/Qwen2.5-7B/q9/3: 360 frames, 100.00% of them in time, 13.32 ms on average, and 0 left out. 3415 tokens/s, 3500 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798563275.837 to 1798563281.834
+  [1798563273.162] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563273.162] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563274.546] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798563282.754] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/alone/3 (time-sharing, process 2752600)
+demanding/Qwen2.5-7B/alone/3: 360 frames, 100.00% of them in time, 11.14 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563284.861 to 1798563290.855
+
+### demanding/Qwen2.5-1.5B/time-sharing/4 (time-sharing, process 2752814)
+demanding/Qwen2.5-1.5B/time-sharing/4: 360 frames, 0.00% of them in time, 28.51 ms on average, and 0 left out. 21085 tokens/s, 21085 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563295.371 to 1798563307.027
+
+### demanding/Qwen2.5-1.5B/redirect-only/4 (redirect-only, process 2753250)
+demanding/Qwen2.5-1.5B/redirect-only/4: 360 frames, 33.06% of them in time, 16.67 ms on average, and 0 left out. 8470 tokens/s, 8623 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563310.337 to 1798563316.382
+
+### demanding/Qwen2.5-1.5B/q9/4 (q9, process 2753542)
+demanding/Qwen2.5-1.5B/q9/4: 360 frames, 100.00% of them in time, 15.52 ms on average, and 0 left out. 8876 tokens/s, 8779 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798563319.615 to 1798563325.614
+  [1798563317.349] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563317.349] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563318.225] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798563326.375] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/alone/4 (time-sharing, process 2753828)
+demanding/Qwen2.5-1.5B/alone/4: 360 frames, 100.00% of them in time, 12.98 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563328.702 to 1798563334.699
+
+### demanding/Qwen2.5-7B/time-sharing/4 (time-sharing, process 2754031)
+demanding/Qwen2.5-7B/time-sharing/4: 360 frames, 6.39% of them in time, 19.83 ms on average, and 0 left out. 5404 tokens/s, 5459 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563339.002 to 1798563347.717
+
+### demanding/Qwen2.5-7B/redirect-only/4 (redirect-only, process 2754398)
+demanding/Qwen2.5-7B/redirect-only/4: 360 frames, 76.94% of them in time, 16.49 ms on average, and 0 left out. 3978 tokens/s, 3805 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563351.660 to 1798563357.838
+
+### demanding/Qwen2.5-7B/q9/4 (q9, process 2754709)
+demanding/Qwen2.5-7B/q9/4: 360 frames, 100.00% of them in time, 13.33 ms on average, and 0 left out. 3415 tokens/s, 3500 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798563361.715 to 1798563367.711
+  [1798563359.081] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563359.081] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563360.419] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798563368.624] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/alone/4 (time-sharing, process 2755105)
+demanding/Qwen2.5-7B/alone/4: 360 frames, 100.00% of them in time, 11.15 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563370.773 to 1798563376.767
+
+### demanding/Qwen2.5-1.5B/time-sharing/5 (time-sharing, process 2755474)
+demanding/Qwen2.5-1.5B/time-sharing/5: 360 frames, 0.00% of them in time, 27.80 ms on average, and 0 left out. 21092 tokens/s, 21091 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563381.322 to 1798563392.974
+
+### demanding/Qwen2.5-1.5B/redirect-only/5 (redirect-only, process 2755943)
+demanding/Qwen2.5-1.5B/redirect-only/5: 360 frames, 33.33% of them in time, 16.66 ms on average, and 0 left out. 8460 tokens/s, 8652 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563396.282 to 1798563402.334
+
+### demanding/Qwen2.5-1.5B/q9/5 (q9, process 2756289)
+demanding/Qwen2.5-1.5B/q9/5: 360 frames, 100.00% of them in time, 15.52 ms on average, and 0 left out. 8876 tokens/s, 8779 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798563405.578 to 1798563411.577
+  [1798563403.300] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563403.300] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563404.191] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798563412.338] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/alone/5 (time-sharing, process 2756586)
+demanding/Qwen2.5-1.5B/alone/5: 360 frames, 100.00% of them in time, 12.98 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563414.613 to 1798563420.610
+
+### demanding/Qwen2.5-7B/time-sharing/5 (time-sharing, process 2757015)
+demanding/Qwen2.5-7B/time-sharing/5: 360 frames, 6.39% of them in time, 19.83 ms on average, and 0 left out. 5404 tokens/s, 5458 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563424.871 to 1798563433.589
+
+### demanding/Qwen2.5-7B/redirect-only/5 (redirect-only, process 2757498)
+demanding/Qwen2.5-7B/redirect-only/5: 360 frames, 75.56% of them in time, 16.50 ms on average, and 0 left out. 3990 tokens/s, 3779 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563437.549 to 1798563443.709
+
+### demanding/Qwen2.5-7B/q9/5 (q9, process 2757891)
+demanding/Qwen2.5-7B/q9/5: 360 frames, 100.00% of them in time, 13.34 ms on average, and 0 left out. 3415 tokens/s, 3489 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798563447.620 to 1798563453.617
+  [1798563444.967] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563444.968] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563446.324] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798563454.541] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/alone/5 (time-sharing, process 2758233)
+demanding/Qwen2.5-7B/alone/5: 360 frames, 100.00% of them in time, 11.14 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563456.645 to 1798563462.640
+
+### demanding/Qwen2.5-1.5B/time-sharing/6 (time-sharing, process 2758533)
+demanding/Qwen2.5-1.5B/time-sharing/6: 360 frames, 0.00% of them in time, 28.50 ms on average, and 0 left out. 21088 tokens/s, 21088 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563467.198 to 1798563478.852
+
+### demanding/Qwen2.5-1.5B/redirect-only/6 (redirect-only, process 2759212)
+demanding/Qwen2.5-1.5B/redirect-only/6: 360 frames, 27.78% of them in time, 16.69 ms on average, and 0 left out. 8463 tokens/s, 8637 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563482.165 to 1798563488.214
+
+### demanding/Qwen2.5-1.5B/q9/6 (q9, process 2759471)
+demanding/Qwen2.5-1.5B/q9/6: 360 frames, 100.00% of them in time, 15.52 ms on average, and 0 left out. 8876 tokens/s, 8777 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798563491.493 to 1798563497.493
+  [1798563489.195] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563489.196] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563490.103] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798563498.254] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/alone/6 (time-sharing, process 2759736)
+demanding/Qwen2.5-1.5B/alone/6: 360 frames, 100.00% of them in time, 12.98 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563500.535 to 1798563506.531
+
+### demanding/Qwen2.5-7B/time-sharing/6 (time-sharing, process 2760022)
+demanding/Qwen2.5-7B/time-sharing/6: 360 frames, 6.39% of them in time, 19.83 ms on average, and 0 left out. 5404 tokens/s, 5459 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563510.786 to 1798563519.502
+
+### demanding/Qwen2.5-7B/redirect-only/6 (redirect-only, process 2760518)
+demanding/Qwen2.5-7B/redirect-only/6: 360 frames, 74.17% of them in time, 16.52 ms on average, and 0 left out. 3990 tokens/s, 3787 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563523.447 to 1798563529.607
+
+### demanding/Qwen2.5-7B/q9/6 (q9, process 2760872)
+demanding/Qwen2.5-7B/q9/6: 360 frames, 100.00% of them in time, 13.33 ms on average, and 0 left out. 3415 tokens/s, 3500 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798563533.510 to 1798563539.506
+  [1798563530.878] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563530.878] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563532.214] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798563540.418] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/alone/6 (time-sharing, process 2761213)
+demanding/Qwen2.5-7B/alone/6: 360 frames, 100.00% of them in time, 11.14 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563542.537 to 1798563548.531
+
+### demanding/Qwen2.5-1.5B/time-sharing/7 (time-sharing, process 2761433)
+demanding/Qwen2.5-1.5B/time-sharing/7: 360 frames, 0.00% of them in time, 28.50 ms on average, and 0 left out. 21087 tokens/s, 21087 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563553.048 to 1798563564.702
+
+### demanding/Qwen2.5-1.5B/redirect-only/7 (redirect-only, process 2762056)
+demanding/Qwen2.5-1.5B/redirect-only/7: 360 frames, 36.39% of them in time, 16.65 ms on average, and 0 left out. 8471 tokens/s, 8627 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563568.005 to 1798563574.049
+
+### demanding/Qwen2.5-1.5B/q9/7 (q9, process 2762328)
+demanding/Qwen2.5-1.5B/q9/7: 360 frames, 100.00% of them in time, 15.52 ms on average, and 0 left out. 8876 tokens/s, 8785 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798563577.287 to 1798563583.286
+  [1798563575.019] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563575.020] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563575.922] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798563584.053] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-1.5B/alone/7 (time-sharing, process 2762635)
+demanding/Qwen2.5-1.5B/alone/7: 360 frames, 100.00% of them in time, 12.98 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563586.378 to 1798563592.374
+
+### demanding/Qwen2.5-7B/time-sharing/7 (time-sharing, process 2762870)
+demanding/Qwen2.5-7B/time-sharing/7: 360 frames, 6.39% of them in time, 19.83 ms on average, and 0 left out. 5405 tokens/s, 5459 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563596.651 to 1798563605.367
+
+### demanding/Qwen2.5-7B/redirect-only/7 (redirect-only, process 2763193)
+demanding/Qwen2.5-7B/redirect-only/7: 360 frames, 75.00% of them in time, 16.51 ms on average, and 0 left out. 3997 tokens/s, 3767 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563609.296 to 1798563615.445
+
+### demanding/Qwen2.5-7B/q9/7 (q9, process 2763509)
+demanding/Qwen2.5-7B/q9/7: 360 frames, 100.00% of them in time, 13.33 ms on average, and 0 left out. 3415 tokens/s, 3500 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798563619.374 to 1798563625.371
+  [1798563616.723] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563616.724] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563618.073] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798563626.297] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/alone/7 (time-sharing, process 2763788)
+demanding/Qwen2.5-7B/alone/7: 360 frames, 100.00% of them in time, 11.14 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563628.411 to 1798563634.406
+
+### lighter/Qwen2.5-1.5B/time-sharing/1 (time-sharing, process 2763992)
+lighter/Qwen2.5-1.5B/time-sharing/1: 360 frames, 78.06% of them in time, 15.02 ms on average, and 0 left out. 21368 tokens/s, 21384 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563637.761 to 1798563644.662
+
+### lighter/Qwen2.5-1.5B/redirect-only/1 (redirect-only, process 2764401)
+lighter/Qwen2.5-1.5B/redirect-only/1: 360 frames, 100.00% of them in time, 10.13 ms on average, and 0 left out. 21527 tokens/s, 21372 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563647.394 to 1798563653.387
+
+### lighter/Qwen2.5-1.5B/q9/1 (q9, process 2764639)
+lighter/Qwen2.5-1.5B/q9/1: 360 frames, 100.00% of them in time, 8.96 ms on average, and 0 left out. 21189 tokens/s, 21347 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798563656.098 to 1798563662.091
+  [1798563654.413] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563654.414] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563655.290] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798563662.847] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/q4/1 (q4, process 2764886)
+lighter/Qwen2.5-1.5B/q4/1: 360 frames, 100.00% of them in time, 8.96 ms on average, and 0 left out. 19480 tokens/s, 19368 while reading
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798563665.293 to 1798563671.286
+  [1798563663.605] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563663.605] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563664.485] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798563672.069] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/q15/1 (q15, process 2765169)
+lighter/Qwen2.5-1.5B/q15/1: 360 frames, 100.00% of them in time, 11.13 ms on average, and 0 left out. 19815 tokens/s, 19811 while reading
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798563674.698 to 1798563680.693
+  [1798563672.806] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563672.806] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563673.706] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798563681.455] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/q20/1 (q20, process 2765426)
+lighter/Qwen2.5-1.5B/q20/1: 360 frames, 100.00% of them in time, 11.13 ms on average, and 0 left out. 21523 tokens/s, 21613 while reading
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798563684.054 to 1798563690.049
+  [1798563682.190] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563682.191] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563683.071] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798563690.793] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/q26/1 (q26, process 2765687)
+lighter/Qwen2.5-1.5B/q26/1: 360 frames, 100.00% of them in time, 14.77 ms on average, and 0 left out. 19119 tokens/s, 19369 while reading
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798563693.786 to 1798563699.784
+  [1798563691.558] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563691.559] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563692.482] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798563700.527] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/q31/1 (q31, process 2765985)
+lighter/Qwen2.5-1.5B/q31/1: 360 frames, 100.00% of them in time, 14.80 ms on average, and 0 left out. 20145 tokens/s, 20041 while reading
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798563703.463 to 1798563709.462
+  [1798563701.271] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563701.272] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563702.160] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798563710.238] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/alone/1 (time-sharing, process 2766247)
+lighter/Qwen2.5-1.5B/alone/1: 360 frames, 100.00% of them in time, 7.50 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563712.054 to 1798563718.045
+
+### lighter/Qwen2.5-7B/time-sharing/1 (time-sharing, process 2766441)
+lighter/Qwen2.5-7B/time-sharing/1: 360 frames, 71.67% of them in time, 16.14 ms on average, and 0 left out. 6396 tokens/s, 6397 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563721.950 to 1798563729.314
+
+### lighter/Qwen2.5-7B/redirect-only/1 (redirect-only, process 2766815)
+lighter/Qwen2.5-7B/redirect-only/1: 360 frames, 100.00% of them in time, 11.28 ms on average, and 0 left out. 5807 tokens/s, 6010 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563732.889 to 1798563738.885
+
+### lighter/Qwen2.5-7B/q9/1 (q9, process 2767035)
+lighter/Qwen2.5-7B/q9/1: 360 frames, 100.00% of them in time, 8.96 ms on average, and 0 left out. 5809 tokens/s, 5589 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798563742.301 to 1798563748.295
+  [1798563740.061] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563740.061] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563741.469] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798563749.323] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/alone/1 (time-sharing, process 2767303)
+lighter/Qwen2.5-7B/alone/1: 360 frames, 100.00% of them in time, 7.50 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563751.125 to 1798563757.116
+
+### lighter/Qwen2.5-1.5B/time-sharing/2 (time-sharing, process 2767508)
+lighter/Qwen2.5-1.5B/time-sharing/2: 360 frames, 75.00% of them in time, 15.02 ms on average, and 0 left out. 21363 tokens/s, 21380 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563760.454 to 1798563767.357
+
+### lighter/Qwen2.5-1.5B/redirect-only/2 (redirect-only, process 2767812)
+lighter/Qwen2.5-1.5B/redirect-only/2: 360 frames, 100.00% of them in time, 10.11 ms on average, and 0 left out. 21528 tokens/s, 21367 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563770.054 to 1798563776.047
+
+### lighter/Qwen2.5-1.5B/q9/2 (q9, process 2768068)
+lighter/Qwen2.5-1.5B/q9/2: 360 frames, 100.00% of them in time, 8.96 ms on average, and 0 left out. 21189 tokens/s, 21304 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798563778.729 to 1798563784.721
+  [1798563777.045] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563777.045] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563777.920] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798563785.490] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/q4/2 (q4, process 2768308)
+lighter/Qwen2.5-1.5B/q4/2: 360 frames, 100.00% of them in time, 8.96 ms on average, and 0 left out. 19480 tokens/s, 19367 while reading
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798563787.905 to 1798563793.897
+  [1798563786.222] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563786.222] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563787.097] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798563794.677] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/q15/2 (q15, process 2768597)
+lighter/Qwen2.5-1.5B/q15/2: 360 frames, 100.00% of them in time, 11.13 ms on average, and 0 left out. 19815 tokens/s, 19812 while reading
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798563797.298 to 1798563803.293
+  [1798563795.433] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563795.434] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563796.306] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798563804.056] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/q20/2 (q20, process 2768867)
+lighter/Qwen2.5-1.5B/q20/2: 360 frames, 100.00% of them in time, 11.13 ms on average, and 0 left out. 21523 tokens/s, 21630 while reading
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798563806.651 to 1798563812.646
+  [1798563804.799] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563804.799] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563805.673] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798563813.391] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/q26/2 (q26, process 2769106)
+lighter/Qwen2.5-1.5B/q26/2: 360 frames, 100.00% of them in time, 14.78 ms on average, and 0 left out. 19461 tokens/s, 19360 while reading
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798563816.371 to 1798563822.369
+  [1798563814.143] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563814.143] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563815.090] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798563823.120] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/q31/2 (q31, process 2769420)
+lighter/Qwen2.5-1.5B/q31/2: 360 frames, 100.00% of them in time, 14.79 ms on average, and 0 left out. 20144 tokens/s, 20029 while reading
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798563826.080 to 1798563832.079
+  [1798563823.864] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563823.864] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563824.781] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798563832.865] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/alone/2 (time-sharing, process 2769689)
+lighter/Qwen2.5-1.5B/alone/2: 360 frames, 100.00% of them in time, 7.50 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563834.643 to 1798563840.634
+
+### lighter/Qwen2.5-7B/time-sharing/2 (time-sharing, process 2769956)
+lighter/Qwen2.5-7B/time-sharing/2: 360 frames, 73.06% of them in time, 16.14 ms on average, and 0 left out. 6396 tokens/s, 6396 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563844.558 to 1798563851.922
+
+### lighter/Qwen2.5-7B/redirect-only/2 (redirect-only, process 2770398)
+lighter/Qwen2.5-7B/redirect-only/2: 360 frames, 100.00% of them in time, 11.28 ms on average, and 0 left out. 5808 tokens/s, 6012 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563855.472 to 1798563861.466
+
+### lighter/Qwen2.5-7B/q9/2 (q9, process 2770700)
+lighter/Qwen2.5-7B/q9/2: 360 frames, 100.00% of them in time, 8.96 ms on average, and 0 left out. 5810 tokens/s, 5597 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798563864.832 to 1798563870.825
+  [1798563862.639] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563862.639] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563864.006] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798563871.859] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/alone/2 (time-sharing, process 2771042)
+lighter/Qwen2.5-7B/alone/2: 360 frames, 100.00% of them in time, 7.51 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563873.636 to 1798563879.627
+
+### lighter/Qwen2.5-1.5B/time-sharing/3 (time-sharing, process 2771255)
+lighter/Qwen2.5-1.5B/time-sharing/3: 360 frames, 72.50% of them in time, 15.02 ms on average, and 0 left out. 21361 tokens/s, 21377 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563882.948 to 1798563889.851
+
+### lighter/Qwen2.5-1.5B/redirect-only/3 (redirect-only, process 2771556)
+lighter/Qwen2.5-1.5B/redirect-only/3: 360 frames, 100.00% of them in time, 10.12 ms on average, and 0 left out. 21528 tokens/s, 21363 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563892.546 to 1798563898.540
+
+### lighter/Qwen2.5-1.5B/q9/3 (q9, process 2771838)
+lighter/Qwen2.5-1.5B/q9/3: 360 frames, 100.00% of them in time, 8.96 ms on average, and 0 left out. 21188 tokens/s, 21306 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798563901.219 to 1798563907.212
+  [1798563899.536] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563899.537] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563900.410] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798563907.978] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/q4/3 (q4, process 2772101)
+lighter/Qwen2.5-1.5B/q4/3: 360 frames, 100.00% of them in time, 8.96 ms on average, and 0 left out. 19480 tokens/s, 19364 while reading
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798563910.408 to 1798563916.400
+  [1798563908.718] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563908.718] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563909.600] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798563917.179] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/q15/3 (q15, process 2772384)
+lighter/Qwen2.5-1.5B/q15/3: 360 frames, 100.00% of them in time, 11.13 ms on average, and 0 left out. 19815 tokens/s, 19824 while reading
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798563919.791 to 1798563925.785
+  [1798563917.923] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563917.923] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563918.801] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798563926.552] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/q20/3 (q20, process 2772652)
+lighter/Qwen2.5-1.5B/q20/3: 360 frames, 100.00% of them in time, 11.13 ms on average, and 0 left out. 21522 tokens/s, 21617 while reading
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798563929.190 to 1798563935.185
+  [1798563927.295] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563927.295] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563928.206] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798563935.931] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/q26/3 (q26, process 2772895)
+lighter/Qwen2.5-1.5B/q26/3: 360 frames, 100.00% of them in time, 14.78 ms on average, and 0 left out. 19120 tokens/s, 19350 while reading
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798563938.864 to 1798563944.863
+  [1798563936.665] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563936.665] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563937.563] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798563945.609] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/q31/3 (q31, process 2773223)
+lighter/Qwen2.5-1.5B/q31/3: 360 frames, 100.00% of them in time, 14.79 ms on average, and 0 left out. 20145 tokens/s, 20051 while reading
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798563948.543 to 1798563954.541
+  [1798563946.345] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563946.346] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563947.239] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798563955.321] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/alone/3 (time-sharing, process 2773623)
+lighter/Qwen2.5-1.5B/alone/3: 360 frames, 100.00% of them in time, 7.50 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563957.103 to 1798563963.094
+
+### lighter/Qwen2.5-7B/time-sharing/3 (time-sharing, process 2773851)
+lighter/Qwen2.5-7B/time-sharing/3: 360 frames, 72.22% of them in time, 16.15 ms on average, and 0 left out. 6392 tokens/s, 6399 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563967.002 to 1798563974.371
+
+### lighter/Qwen2.5-7B/redirect-only/3 (redirect-only, process 2774259)
+lighter/Qwen2.5-7B/redirect-only/3: 360 frames, 100.00% of them in time, 11.29 ms on average, and 0 left out. 5808 tokens/s, 6017 while reading
+  Culkan: active,8,off,,
+  Measured from 1798563977.925 to 1798563983.920
+
+### lighter/Qwen2.5-7B/q9/3 (q9, process 2774541)
+lighter/Qwen2.5-7B/q9/3: 360 frames, 99.72% of them in time, 8.99 ms on average, and 0 left out. 5809 tokens/s, 5581 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798563987.270 to 1798563993.263
+  [1798563985.071] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798563985.071] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798563986.432] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798563994.290] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/alone/3 (time-sharing, process 2774846)
+lighter/Qwen2.5-7B/alone/3: 360 frames, 100.00% of them in time, 7.51 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798563996.072 to 1798564002.063
+
+### lighter/Qwen2.5-1.5B/time-sharing/4 (time-sharing, process 2775099)
+lighter/Qwen2.5-1.5B/time-sharing/4: 360 frames, 69.72% of them in time, 15.03 ms on average, and 0 left out. 21355 tokens/s, 21371 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564005.405 to 1798564012.310
+
+### lighter/Qwen2.5-1.5B/redirect-only/4 (redirect-only, process 2775369)
+lighter/Qwen2.5-1.5B/redirect-only/4: 360 frames, 100.00% of them in time, 10.12 ms on average, and 0 left out. 21527 tokens/s, 21371 while reading
+  Culkan: active,8,off,,
+  Measured from 1798564015.022 to 1798564021.015
+
+### lighter/Qwen2.5-1.5B/q9/4 (q9, process 2775604)
+lighter/Qwen2.5-1.5B/q9/4: 360 frames, 100.00% of them in time, 8.95 ms on average, and 0 left out. 21189 tokens/s, 21325 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798564023.721 to 1798564029.714
+  [1798564022.015] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564022.015] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564022.918] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798564030.479] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/alone/4 (time-sharing, process 2775856)
+lighter/Qwen2.5-1.5B/alone/4: 360 frames, 100.00% of them in time, 7.50 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564032.239 to 1798564038.230
+
+### lighter/Qwen2.5-7B/time-sharing/4 (time-sharing, process 2776060)
+lighter/Qwen2.5-7B/time-sharing/4: 360 frames, 69.17% of them in time, 16.14 ms on average, and 0 left out. 6396 tokens/s, 6396 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564042.138 to 1798564049.503
+
+### lighter/Qwen2.5-7B/redirect-only/4 (redirect-only, process 2776358)
+lighter/Qwen2.5-7B/redirect-only/4: 360 frames, 100.00% of them in time, 11.29 ms on average, and 0 left out. 5807 tokens/s, 6016 while reading
+  Culkan: active,8,off,,
+  Measured from 1798564053.051 to 1798564059.046
+
+### lighter/Qwen2.5-7B/q9/4 (q9, process 2776664)
+lighter/Qwen2.5-7B/q9/4: 360 frames, 100.00% of them in time, 8.96 ms on average, and 0 left out. 5810 tokens/s, 5584 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798564062.404 to 1798564068.397
+  [1798564060.211] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564060.212] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564061.574] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798564069.431] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/alone/4 (time-sharing, process 2777161)
+lighter/Qwen2.5-7B/alone/4: 360 frames, 100.00% of them in time, 7.50 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564071.216 to 1798564077.207
+
+### lighter/Qwen2.5-1.5B/time-sharing/5 (time-sharing, process 2777436)
+lighter/Qwen2.5-1.5B/time-sharing/5: 360 frames, 80.28% of them in time, 15.01 ms on average, and 0 left out. 21373 tokens/s, 21389 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564080.559 to 1798564087.458
+
+### lighter/Qwen2.5-1.5B/redirect-only/5 (redirect-only, process 2777686)
+lighter/Qwen2.5-1.5B/redirect-only/5: 360 frames, 100.00% of them in time, 10.14 ms on average, and 0 left out. 21527 tokens/s, 21362 while reading
+  Culkan: active,8,off,,
+  Measured from 1798564090.158 to 1798564096.152
+
+### lighter/Qwen2.5-1.5B/q9/5 (q9, process 2777968)
+lighter/Qwen2.5-1.5B/q9/5: 360 frames, 100.00% of them in time, 8.96 ms on average, and 0 left out. 21189 tokens/s, 21352 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798564098.851 to 1798564104.844
+  [1798564097.161] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564097.161] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564098.046] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798564105.611] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/alone/5 (time-sharing, process 2778220)
+lighter/Qwen2.5-1.5B/alone/5: 360 frames, 100.00% of them in time, 7.50 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564107.428 to 1798564113.419
+
+### lighter/Qwen2.5-7B/time-sharing/5 (time-sharing, process 2778424)
+lighter/Qwen2.5-7B/time-sharing/5: 360 frames, 72.50% of them in time, 16.16 ms on average, and 0 left out. 6390 tokens/s, 6401 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564117.346 to 1798564124.718
+
+### lighter/Qwen2.5-7B/redirect-only/5 (redirect-only, process 2778857)
+lighter/Qwen2.5-7B/redirect-only/5: 360 frames, 100.00% of them in time, 11.30 ms on average, and 0 left out. 5806 tokens/s, 6014 while reading
+  Culkan: active,8,off,,
+  Measured from 1798564128.235 to 1798564134.231
+
+### lighter/Qwen2.5-7B/q9/5 (q9, process 2779131)
+lighter/Qwen2.5-7B/q9/5: 360 frames, 100.00% of them in time, 8.96 ms on average, and 0 left out. 5810 tokens/s, 5590 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798564137.599 to 1798564143.592
+  [1798564135.380] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564135.381] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564136.780] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798564144.637] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/alone/5 (time-sharing, process 2779461)
+lighter/Qwen2.5-7B/alone/5: 360 frames, 100.00% of them in time, 7.50 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564146.407 to 1798564152.398
+
+### lighter/Qwen2.5-1.5B/time-sharing/6 (time-sharing, process 2779742)
+lighter/Qwen2.5-1.5B/time-sharing/6: 360 frames, 72.78% of them in time, 15.03 ms on average, and 0 left out. 21357 tokens/s, 21373 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564155.728 to 1798564162.632
+
+### lighter/Qwen2.5-1.5B/redirect-only/6 (redirect-only, process 2780091)
+lighter/Qwen2.5-1.5B/redirect-only/6: 360 frames, 100.00% of them in time, 10.13 ms on average, and 0 left out. 21527 tokens/s, 21362 while reading
+  Culkan: active,8,off,,
+  Measured from 1798564165.355 to 1798564171.348
+
+### lighter/Qwen2.5-1.5B/q9/6 (q9, process 2780377)
+lighter/Qwen2.5-1.5B/q9/6: 360 frames, 100.00% of them in time, 8.96 ms on average, and 0 left out. 21189 tokens/s, 21328 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798564174.055 to 1798564180.047
+  [1798564172.358] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564172.358] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564173.246] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798564180.804] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/alone/6 (time-sharing, process 2780710)
+lighter/Qwen2.5-1.5B/alone/6: 360 frames, 100.00% of them in time, 7.50 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564182.580 to 1798564188.571
+
+### lighter/Qwen2.5-7B/time-sharing/6 (time-sharing, process 2780976)
+lighter/Qwen2.5-7B/time-sharing/6: 360 frames, 65.00% of them in time, 16.13 ms on average, and 0 left out. 6398 tokens/s, 6392 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564192.521 to 1798564199.883
+
+### lighter/Qwen2.5-7B/redirect-only/6 (redirect-only, process 2781455)
+lighter/Qwen2.5-7B/redirect-only/6: 360 frames, 100.00% of them in time, 11.29 ms on average, and 0 left out. 5807 tokens/s, 6031 while reading
+  Culkan: active,8,off,,
+  Measured from 1798564203.471 to 1798564209.467
+
+### lighter/Qwen2.5-7B/q9/6 (q9, process 2781838)
+lighter/Qwen2.5-7B/q9/6: 360 frames, 100.00% of them in time, 8.96 ms on average, and 0 left out. 5809 tokens/s, 5589 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798564212.846 to 1798564218.840
+  [1798564210.636] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564210.636] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564212.000] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798564219.846] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/alone/6 (time-sharing, process 2782100)
+lighter/Qwen2.5-7B/alone/6: 360 frames, 100.00% of them in time, 7.50 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564221.622 to 1798564227.613
+
+### lighter/Qwen2.5-1.5B/time-sharing/7 (time-sharing, process 2782319)
+lighter/Qwen2.5-1.5B/time-sharing/7: 360 frames, 74.72% of them in time, 15.02 ms on average, and 0 left out. 21365 tokens/s, 21381 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564230.936 to 1798564237.838
+
+### lighter/Qwen2.5-1.5B/redirect-only/7 (redirect-only, process 2782593)
+lighter/Qwen2.5-1.5B/redirect-only/7: 360 frames, 100.00% of them in time, 10.11 ms on average, and 0 left out. 21527 tokens/s, 21355 while reading
+  Culkan: active,8,off,,
+  Measured from 1798564240.552 to 1798564246.545
+
+### lighter/Qwen2.5-1.5B/q9/7 (q9, process 2782857)
+lighter/Qwen2.5-1.5B/q9/7: 360 frames, 100.00% of them in time, 8.96 ms on average, and 0 left out. 21189 tokens/s, 21315 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798564249.226 to 1798564255.219
+  [1798564247.547] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564247.547] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564248.420] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798564255.980] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-1.5B/alone/7 (time-sharing, process 2783109)
+lighter/Qwen2.5-1.5B/alone/7: 360 frames, 100.00% of them in time, 7.50 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564257.748 to 1798564263.739
+
+### lighter/Qwen2.5-7B/time-sharing/7 (time-sharing, process 2783311)
+lighter/Qwen2.5-7B/time-sharing/7: 360 frames, 68.33% of them in time, 16.14 ms on average, and 0 left out. 6396 tokens/s, 6397 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564267.633 to 1798564274.998
+
+### lighter/Qwen2.5-7B/redirect-only/7 (redirect-only, process 2783652)
+lighter/Qwen2.5-7B/redirect-only/7: 360 frames, 100.00% of them in time, 11.29 ms on average, and 0 left out. 5806 tokens/s, 6011 while reading
+  Culkan: active,8,off,,
+  Measured from 1798564278.534 to 1798564284.530
+
+### lighter/Qwen2.5-7B/q9/7 (q9, process 2783911)
+lighter/Qwen2.5-7B/q9/7: 360 frames, 100.00% of them in time, 8.96 ms on average, and 0 left out. 5809 tokens/s, 5585 while reading
+  Culkan: active,8,active,inter-sm,9
+  Measured from 1798564287.871 to 1798564293.864
+  [1798564285.684] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564285.684] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564287.032] Quota 9: graphics stays off CUDA's 9 TPCs.
+  [1798564294.884] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/alone/7 (time-sharing, process 2784158)
+lighter/Qwen2.5-7B/alone/7: 360 frames, 100.00% of them in time, 7.50 ms on average, and 0 left out. 0 tokens/s, 0 while reading
+  Culkan: off,0,off,,
+  Measured from 1798564296.664 to 1798564302.655
+
+### look/Qwen2.5-1.5B/redirect-only (redirect-only, process 2784428)
+look/Qwen2.5-1.5B/redirect-only: 900 frames, 34.44% of them in time, 16.65 ms on average, and 0 left out. 8541 tokens/s, 8615 while reading
+  Culkan: active,8,off,,
+  Measured from 1798564305.785 to 1798564320.891
+Watching AD102 at 0000:01:00.0
+Compute work and graphics both had TPCs in 1539 of 1559 samples:
+
+   Quota  Compute TPCs   Share
+      22            22   83.0%
+      22            21    3.6%
+      22             1    2.1%
+      22             2    1.5%
+      22             4    1.4%
+                others    8.4%
+
+The quota works: most often, compute work had 22 TPCs.
+
+### look/Qwen2.5-7B/redirect-only (redirect-only, process 2784991)
+look/Qwen2.5-7B/redirect-only: 900 frames, 75.00% of them in time, 16.50 ms on average, and 0 left out. 3859 tokens/s, 3772 while reading
+  Culkan: active,8,off,,
+  Measured from 1798564324.685 to 1798564340.078
+Watching AD102 at 0000:01:00.0
+Compute work and graphics both had TPCs in 1512 of 1557 samples:
+
+   Quota  Compute TPCs   Share
+      22            22   79.9%
+      22            21    9.5%
+      22            20    2.8%
+      22             1    1.1%
+      22            62    1.1%
+                others    5.6%
+
+The quota works: most often, compute work had 22 TPCs.
+
+### demanding/Qwen2.5-7B/q4/1 (q4, process 2787465)
+demanding/Qwen2.5-7B/q4/1: 360 frames, 100.00% of them in time, 13.34 ms on average, and 0 left out. 2732 tokens/s, 2669 while reading
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798564409.096 to 1798564415.093
+  [1798564406.469] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564406.470] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564407.828] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798564416.052] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/q15/1 (q15, process 2787770)
+demanding/Qwen2.5-7B/q15/1: 360 frames, 99.17% of them in time, 16.57 ms on average, and 0 left out. 2656 tokens/s, 2915 while reading
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798564419.661 to 1798564425.830
+  [1798564416.784] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564416.785] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564418.156] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798564426.727] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/q20/1 (q20, process 2788140)
+demanding/Qwen2.5-7B/q20/1: 360 frames, 96.94% of them in time, 16.59 ms on average, and 0 left out. 4182 tokens/s, 3948 while reading
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798564430.335 to 1798564436.701
+  [1798564427.464] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564427.464] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564428.808] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798564437.759] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/q26/1 (q26, process 2788489)
+demanding/Qwen2.5-7B/q26/1: 360 frames, 0.00% of them in time, 22.20 ms on average, and 0 left out. 4538 tokens/s, 4503 while reading
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798564441.833 to 1798564449.957
+  [1798564438.488] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564438.489] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564439.846] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798564450.979] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/q31/1 (q31, process 2788872)
+demanding/Qwen2.5-7B/q31/1: 360 frames, 0.00% of them in time, 22.13 ms on average, and 0 left out. 4596 tokens/s, 4515 while reading
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798564455.043 to 1798564463.063
+  [1798564451.720] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564451.720] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564453.078] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798564464.128] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/q4/2 (q4, process 2789500)
+demanding/Qwen2.5-7B/q4/2: 360 frames, 100.00% of them in time, 13.33 ms on average, and 0 left out. 2732 tokens/s, 2669 while reading
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798564467.502 to 1798564473.499
+  [1798564464.865] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564464.865] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564466.234] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798564474.456] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/q15/2 (q15, process 2789933)
+demanding/Qwen2.5-7B/q15/2: 360 frames, 98.06% of them in time, 16.58 ms on average, and 0 left out. 2657 tokens/s, 2917 while reading
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798564478.068 to 1798564484.234
+  [1798564475.188] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564475.188] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564476.563] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798564485.128] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/q20/2 (q20, process 2790236)
+demanding/Qwen2.5-7B/q20/2: 360 frames, 93.89% of them in time, 16.60 ms on average, and 0 left out. 3907 tokens/s, 3820 while reading
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798564488.790 to 1798564495.080
+  [1798564485.863] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564485.863] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564487.265] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798564496.050] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/q26/2 (q26, process 2790501)
+demanding/Qwen2.5-7B/q26/2: 360 frames, 0.00% of them in time, 22.22 ms on average, and 0 left out. 4546 tokens/s, 4490 while reading
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798564500.139 to 1798564508.248
+  [1798564496.774] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564496.774] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564498.151] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798564509.281] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/q31/2 (q31, process 2790852)
+demanding/Qwen2.5-7B/q31/2: 360 frames, 0.00% of them in time, 22.13 ms on average, and 0 left out. 4592 tokens/s, 4521 while reading
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798564513.357 to 1798564521.385
+  [1798564510.014] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564510.015] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564511.396] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798564522.444] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/q4/3 (q4, process 2791156)
+demanding/Qwen2.5-7B/q4/3: 360 frames, 100.00% of them in time, 13.33 ms on average, and 0 left out. 2732 tokens/s, 2655 while reading
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798564525.791 to 1798564531.789
+  [1798564523.175] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564523.175] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564524.523] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798564532.756] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/q15/3 (q15, process 2791445)
+demanding/Qwen2.5-7B/q15/3: 360 frames, 98.33% of them in time, 16.58 ms on average, and 0 left out. 2656 tokens/s, 2914 while reading
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798564536.343 to 1798564542.512
+  [1798564533.482] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564533.483] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564534.831] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798564543.402] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/q20/3 (q20, process 2791751)
+demanding/Qwen2.5-7B/q20/3: 360 frames, 94.17% of them in time, 16.60 ms on average, and 0 left out. 3894 tokens/s, 3871 while reading
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798564547.031 to 1798564553.342
+  [1798564544.136] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564544.137] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564545.506] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798564554.282] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/q26/3 (q26, process 2792012)
+demanding/Qwen2.5-7B/q26/3: 360 frames, 0.00% of them in time, 22.20 ms on average, and 0 left out. 4542 tokens/s, 4501 while reading
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798564558.395 to 1798564566.511
+  [1798564555.016] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564555.017] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564556.400] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798564567.530] Stopped. Graphics can use all TPCs again.
+
+### demanding/Qwen2.5-7B/q31/3 (q31, process 2792310)
+demanding/Qwen2.5-7B/q31/3: 360 frames, 0.00% of them in time, 22.12 ms on average, and 0 left out. 4589 tokens/s, 4522 while reading
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798564571.587 to 1798564579.620
+  [1798564568.260] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564568.260] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564569.620] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798564580.665] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/q4/1 (q4, process 2792648)
+lighter/Qwen2.5-7B/q4/1: 360 frames, 100.00% of them in time, 8.95 ms on average, and 0 left out. 5810 tokens/s, 5562 while reading
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798564583.649 to 1798564589.642
+  [1798564581.398] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564581.399] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564582.765] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798564590.702] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/q15/1 (q15, process 2792914)
+lighter/Qwen2.5-7B/q15/1: 360 frames, 100.00% of them in time, 11.14 ms on average, and 0 left out. 5125 tokens/s, 5228 while reading
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798564593.868 to 1798564599.863
+  [1798564591.428] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564591.428] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564592.823] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798564600.766] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/q20/1 (q20, process 2793189)
+lighter/Qwen2.5-7B/q20/1: 360 frames, 100.00% of them in time, 11.15 ms on average, and 0 left out. 5808 tokens/s, 5590 while reading
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798564603.896 to 1798564609.891
+  [1798564601.499] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564601.499] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564602.879] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798564610.917] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/q26/1 (q26, process 2793424)
+lighter/Qwen2.5-7B/q26/1: 360 frames, 99.72% of them in time, 14.84 ms on average, and 0 left out. 4439 tokens/s, 4565 while reading
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798564614.416 to 1798564620.414
+  [1798564611.643] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564611.644] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564613.035] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798564621.377] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/q31/1 (q31, process 2793708)
+lighter/Qwen2.5-7B/q31/1: 360 frames, 99.72% of them in time, 14.88 ms on average, and 0 left out. 4780 tokens/s, 4747 while reading
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798564624.855 to 1798564630.853
+  [1798564622.114] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564622.115] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564623.492] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798564631.900] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/q4/2 (q4, process 2794009)
+lighter/Qwen2.5-7B/q4/2: 360 frames, 100.00% of them in time, 8.96 ms on average, and 0 left out. 5810 tokens/s, 5548 while reading
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798564634.884 to 1798564640.877
+  [1798564632.642] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564632.643] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564634.002] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798564641.942] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/q15/2 (q15, process 2794265)
+lighter/Qwen2.5-7B/q15/2: 360 frames, 100.00% of them in time, 11.13 ms on average, and 0 left out. 5125 tokens/s, 5229 while reading
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798564645.081 to 1798564651.076
+  [1798564642.675] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564642.675] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564644.034] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798564651.975] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/q20/2 (q20, process 2794523)
+lighter/Qwen2.5-7B/q20/2: 360 frames, 100.00% of them in time, 11.15 ms on average, and 0 left out. 5808 tokens/s, 5590 while reading
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798564655.080 to 1798564661.074
+  [1798564652.714] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564652.714] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564654.058] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798564662.104] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/q26/2 (q26, process 2794832)
+lighter/Qwen2.5-7B/q26/2: 360 frames, 99.72% of them in time, 14.84 ms on average, and 0 left out. 4439 tokens/s, 4565 while reading
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798564665.652 to 1798564671.651
+  [1798564662.872] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564662.873] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564664.274] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798564672.607] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/q31/2 (q31, process 2795083)
+lighter/Qwen2.5-7B/q31/2: 360 frames, 99.72% of them in time, 14.87 ms on average, and 0 left out. 4780 tokens/s, 4774 while reading
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798564676.058 to 1798564682.057
+  [1798564673.347] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564673.347] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564674.696] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798564683.094] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/q4/3 (q4, process 2795338)
+lighter/Qwen2.5-7B/q4/3: 360 frames, 100.00% of them in time, 8.96 ms on average, and 0 left out. 5810 tokens/s, 5565 while reading
+  Culkan: active,8,active,inter-sm,4
+  Measured from 1798564686.072 to 1798564692.064
+  [1798564683.838] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564683.838] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564685.190] Quota 4: graphics stays off CUDA's 4 TPCs.
+  [1798564693.123] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/q15/3 (q15, process 2795636)
+lighter/Qwen2.5-7B/q15/3: 360 frames, 100.00% of them in time, 11.14 ms on average, and 0 left out. 5124 tokens/s, 5220 while reading
+  Culkan: active,8,active,inter-sm,15
+  Measured from 1798564696.283 to 1798564702.278
+  [1798564693.862] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564693.863] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564695.242] Quota 15: graphics stays off CUDA's 15 TPCs.
+  [1798564703.179] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/q20/3 (q20, process 2795885)
+lighter/Qwen2.5-7B/q20/3: 360 frames, 100.00% of them in time, 11.13 ms on average, and 0 left out. 5807 tokens/s, 5613 while reading
+  Culkan: active,8,active,inter-sm,20
+  Measured from 1798564706.312 to 1798564712.308
+  [1798564703.925] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564703.925] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564705.297] Quota 20: graphics stays off CUDA's 20 TPCs.
+  [1798564713.326] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/q26/3 (q26, process 2796136)
+lighter/Qwen2.5-7B/q26/3: 360 frames, 99.72% of them in time, 14.84 ms on average, and 0 left out. 4439 tokens/s, 4565 while reading
+  Culkan: active,8,active,inter-sm,26
+  Measured from 1798564716.811 to 1798564722.809
+  [1798564714.054] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564714.054] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564715.428] Quota 26: graphics stays off CUDA's 26 TPCs.
+  [1798564723.767] Stopped. Graphics can use all TPCs again.
+
+### lighter/Qwen2.5-7B/q31/3 (q31, process 2796476)
+lighter/Qwen2.5-7B/q31/3: 360 frames, 99.72% of them in time, 14.87 ms on average, and 0 left out. 4780 tokens/s, 4753 while reading
+  Culkan: active,8,active,inter-sm,31
+  Measured from 1798564727.232 to 1798564733.231
+  [1798564724.495] Isolating CUDA from graphics on AD102 at 0000:01:00.0
+  [1798564724.496] Waiting until exactly one program uses Culkan, and runs CUDA and graphics at the same time with a quota. Graphics can use all TPCs.
+  [1798564725.879] Quota 31: graphics stays off CUDA's 31 TPCs.
+  [1798564734.280] Stopped. Graphics can use all TPCs again.
+
