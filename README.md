@@ -31,7 +31,7 @@ One of these GPUs. Each of them reproduces its own part of the paper, and you do
 | --- | --- | --- | --- |
 | GeForce RTX 4090 | driver 610.43.02, CUDA 13.3, Ubuntu 24.04 | `micro`, `simulation`, `gaming`, `vr` | 4 hours |
 | A800, 80 GB | driver 610.57.04, CUDA 13.3, Ubuntu 22.04 | `simulation`, `gaming`, `gaming-quotas` | 2.5 hours |
-| Jetson AGX Orin, 64 GB | Jetson Linux 36.4, CUDA 12.6 | `driving` | 1.5 hours |
+| Jetson AGX Orin, 64 GB | JetPack 6.2.1, with Jetson Linux 36.4, CUDA 12.6 and TensorRT 10.3 | `driving` | 1.5 hours |
 
 It has to be the only NVIDIA GPU that the computer or container shows, and nothing else should use it. Other drivers from
 version 535 on should work, too, but we have not tried them. You also need:
